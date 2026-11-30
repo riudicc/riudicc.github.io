@@ -2,7 +2,7 @@
    - Para añadir una convocatoria, copia una entrada existente, cámbiala y súbela (ver README.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-11-24.
+   Última revisión: 2026-11-30.
    - tipo_registro "programa": becas y movilidades que abren cada año. No tienen fecha_limite;
      el campo "apertura" dice cuándo suelen abrir. Revisarlas una vez al año. */
 window.OFERTAS=[
@@ -367,6 +367,46 @@ window.OFERTAS=[
   "apoyos_inclusion": false
  },
  {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-mapp-2027",
+  "titulo": "Mundus MAPP – Máster Erasmus Mundus en Políticas Públicas, cohorte 2027-2029",
+  "entidad": "Consorcio Mundus MAPP (coordinado por Central European University) – Erasmus Mundus",
+  "pais": "Varios países europeos (consorcio Mundus MAPP)",
+  "area": "Políticas públicas",
+  "fecha_limite": "2026-12-01",
+  "cubre": "Beca Erasmus Mundus: exención total de matrícula y 1,400 € al mes (hasta 33,600 € en 24 meses). También hay becas institucionales del 50 % de la matrícula, sin estipendio.",
+  "descripcion": "Postulación abierta para la cohorte 2027-2029. Para optar a ayuda financiera hay que enviar la solicitud antes del 1 de diciembre de 2026 a las 23:59 (hora central europea, CET). Abierta a personas de dentro y fuera de la UE. Requisitos: título de grado de al menos tres años y promedio mínimo de 3.17/4.0 o equivalente; no admite títulos de grado en ciencias naturales o ingeniería. No pueden pedir la beca quienes ya tuvieron una beca Erasmus Mundus.",
+  "enlace": "https://www.mundusmapp.org/admissions-calendar/"
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-noha-2027",
+  "titulo": "NOHA – Máster Conjunto Erasmus Mundus en Acción Humanitaria Internacional, cohorte 2027-2029",
+  "entidad": "Red NOHA (Network on Humanitarian Action) – Erasmus Mundus",
+  "pais": "Varios países europeos (consorcio NOHA)",
+  "area": "Acción humanitaria, ciencias sociales, derecho, salud pública",
+  "fecha_limite": "2026-12-15",
+  "cubre": "Beca Erasmus Mundus de 1,400 € al mes durante 24 meses (viaje, visado, instalación y manutención).",
+  "descripcion": "Postulación abierta para la cohorte 2027-2029. El plazo para pedir la beca Erasmus Mundus cierra el 15 de diciembre de 2026 a las 23:59 (GMT). Solo pueden pedir beca quienes ya tengan el título de grado antes del cierre y estudien a tiempo completo; no pueden quienes ya tuvieron una beca de máster Erasmus Mundus. Abierta a candidaturas de cualquier país (cupos para países del programa, países asociados y regiones prioritarias). Sin beca se puede postular hasta el 1 de abril de 2027. Se postula en línea en apply.nohanet.org.",
+  "enlace": "https://www.nohanet.org/masters"
+ },
+ {
   "id": "prog-erasmus-movilidad",
   "estado": "Aprobada",
   "tipo_registro": "programa",
@@ -577,14 +617,14 @@ window.OFERTAS=[
   "modalidad": "Presencial",
   "area": "Todas",
   "fecha_limite": "",
-  "apertura": "Suele abrir a mediados de noviembre y cerrar el 15 de enero.",
+  "apertura": "Suele abrir a mediados de noviembre y cerrar el 15 de enero. El 26 de noviembre de 2026 la web oficial anunció que la convocatoria 2027/2028 «abrirá pronto», sin fecha aún.",
   "plazas": "",
   "cubre": "Matrícula, mensualidad, alojamiento y seguro médico.",
   "descripcion": "Grado, maestría y doctorado. Solo pueden postular nacionales de los países socios; la República Dominicana figura entre ellos. Algunos países iberoamericanos postulan en el marco de la SEGIB: la guía oficial explica qué marco elegir.",
   "enlace": "https://stipendiumhungaricum.hu/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-30"
  },
  {
   "id": "prog-turkiye-burslari",
