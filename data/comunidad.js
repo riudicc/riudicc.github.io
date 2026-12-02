@@ -720,6 +720,14 @@ window.COMUNIDAD={
  "menciones": [
   {
    "red": "linkedin",
+   "autor": "Universidad del Azuay",
+   "fecha": "2026-12-01",
+   "titulo": "Jornada de intercambio con autoridades y docentes de Humanidades de la USAC en la Universidad del Azuay",
+   "imagen": "img/menciones/linkedin-uda-visita-usac-humanidades.jpg",
+   "url": "https://www.linkedin.com/posts/docentes-erasmus-udainternacional-ugcPost-7533638269327192064-fFs-/"
+  },
+  {
+   "red": "linkedin",
    "autor": "RIUDICC",
    "fecha": "2026-11-16",
    "titulo": "Encuentro «Ciencia sin fronteras: Europa y América Latina conectadas por las Ciencias Sociales» en la UCM",
