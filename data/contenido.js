@@ -728,20 +728,59 @@ window.RIUDICC={
  ],
  "noticias": [
   {
-   "slug": "prueba",
-   "fecha": "2026-11-21",
-   "pais": "República Dominicana",
-   "paisCode": "DO",
-   "ciudad": "Santo Domingo",
-   "tags": [],
-   "imagenes": [],
+   "slug": "usac-humanidades-visita-universidad-del-azuay",
+   "fecha": "2026-12-02",
+   "pais": "Ecuador",
+   "paisCode": "EC",
+   "ciudad": "Cuenca",
+   "tags": [
+    "movilidad académica",
+    "cooperación internacional",
+    "visita institucional",
+    "universidad del azuay",
+    "universidad de san carlos de guatemala",
+    "humanidades",
+    "inglés"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/usac-uda-visita-humanidades-1.jpg",
+     "alt": "Profesores de la Facultad de Humanidades de la USAC y equipo de la Universidad del Azuay posan juntos en un auditorio de la UDA, frente a la pantalla y las banderas."
+    },
+    {
+     "url": "img/noticias/usac-uda-visita-humanidades-2.jpg",
+     "alt": "La delegación de la USAC y sus anfitriones posan en las escaleras de entrada del edificio Campus Tech, en Cuenca."
+    },
+    {
+     "url": "img/noticias/usac-uda-visita-humanidades-3.jpg",
+     "alt": "Foto de grupo de la delegación frente a la fachada de vidrio y ladrillo del edificio Campus Tech."
+    }
+   ],
    "enlaces": [],
-   "instituciones": [],
+   "instituciones": [
+    "universidad_del_azuay",
+    "universidad_san_carlos_guatemala"
+   ],
    "textos": {
     "es": {
-     "title": "Prueba",
-     "contentDescription": "Prueba",
-     "content": "<p>Prueba</p>"
+     "title": "Profesores de Humanidades de la USAC visitan la Universidad del Azuay",
+     "contentDescription": "Una delegación de la Facultad de Humanidades de la Universidad de San Carlos de Guatemala fue recibida en la Universidad del Azuay, en Cuenca, y exploró una colaboración en el área de inglés y carreras afines.",
+     "content": "<p>Una delegación de profesores de la Facultad de Humanidades de la Universidad de San Carlos de Guatemala (USAC) fue recibida en la Universidad del Azuay (UDA), en Cuenca, Ecuador. Durante la visita, ambos equipos compartieron experiencias en una agenda organizada por la universidad anfitriona.</p><p>Desde la USAC se agradeció a la UDA, en especial a Marcelo Calle, director de Relaciones Internacionales, a Genoveva Malo y a Sofía Cordero, y a todo el personal que hizo posible la agenda. Según informaron los participantes, hay interés en establecer una colaboración específica en el área de inglés y en otras carreras afines.</p><p>Ambas universidades forman parte de RIUDICC. Encuentros como este muestran cómo la red abre nuevas sinergias entre sus instituciones.</p>"
+    },
+    "en": {
+     "title": "USAC Humanities faculty visit the Universidad del Azuay",
+     "contentDescription": "A delegation from the Faculty of Humanities of the Universidad de San Carlos de Guatemala was welcomed at the Universidad del Azuay in Cuenca and explored a collaboration in English and related programmes.",
+     "content": "<p>A delegation of lecturers from the Faculty of Humanities of the Universidad de San Carlos de Guatemala (USAC) was welcomed at the Universidad del Azuay (UDA) in Cuenca, Ecuador. During the visit, both teams shared experiences through an agenda organised by the host university.</p><p>USAC thanked UDA, especially Marcelo Calle, Director of International Relations, Genoveva Malo and Sofía Cordero, and all the staff who made the agenda possible. According to the participants, there is interest in establishing a specific collaboration in English and other related programmes.</p><p>Both universities are members of RIUDICC. Meetings like this show how the network opens up new synergies among its institutions.</p>"
+    },
+    "it": {
+     "title": "Docenti di Scienze umane della USAC in visita all'Universidad del Azuay",
+     "contentDescription": "Una delegazione della Facoltà di Scienze umane dell'Universidad de San Carlos de Guatemala è stata accolta all'Universidad del Azuay, a Cuenca, e ha esplorato una collaborazione nell'area dell'inglese e dei corsi affini.",
+     "content": "<p>Una delegazione di docenti della Facoltà di Scienze umane dell'Universidad de San Carlos de Guatemala (USAC) è stata accolta all'Universidad del Azuay (UDA), a Cuenca, in Ecuador. Durante la visita, i due gruppi hanno condiviso esperienze in un programma organizzato dall'università ospitante.</p><p>La USAC ha ringraziato la UDA, in particolare Marcelo Calle, direttore delle Relazioni internazionali, Genoveva Malo e Sofía Cordero, e tutto il personale che ha reso possibile il programma. Secondo i partecipanti, c'è interesse a stabilire una collaborazione specifica nell'area dell'inglese e in altri corsi affini.</p><p>Entrambe le università fanno parte di RIUDICC. Incontri come questo mostrano come la rete apra nuove sinergie tra le sue istituzioni.</p>"
+    },
+    "fr": {
+     "title": "Des enseignants de Lettres et sciences humaines de l'USAC en visite à l'Universidad del Azuay",
+     "contentDescription": "Une délégation de la Faculté de Lettres et sciences humaines de l'Universidad de San Carlos de Guatemala a été reçue à l'Universidad del Azuay, à Cuenca, et a exploré une collaboration dans le domaine de l'anglais et des filières apparentées.",
+     "content": "<p>Une délégation d'enseignants de la Faculté de Lettres et sciences humaines de l'Universidad de San Carlos de Guatemala (USAC) a été reçue à l'Universidad del Azuay (UDA), à Cuenca, en Équateur. Pendant la visite, les deux équipes ont partagé leurs expériences lors d'un programme organisé par l'université d'accueil.</p><p>L'USAC a remercié l'UDA, en particulier Marcelo Calle, directeur des Relations internationales, Genoveva Malo et Sofía Cordero, ainsi que tout le personnel qui a rendu ce programme possible. Selon les participants, il existe un intérêt pour établir une collaboration spécifique dans le domaine de l'anglais et d'autres filières apparentées.</p><p>Les deux universités font partie de RIUDICC. Des rencontres comme celle-ci montrent comment le réseau ouvre de nouvelles synergies entre ses institutions.</p>"
     }
    }
   },
