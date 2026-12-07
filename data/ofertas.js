@@ -2,7 +2,7 @@
    - Para añadir una convocatoria, copia una entrada existente, cámbiala y súbela (ver README.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-11-24.
+   Última revisión: 2026-12-07.
    - tipo_registro "programa": becas y movilidades que abren cada año. No tienen fecha_limite;
      el campo "apertura" dice cuándo suelen abrir. Revisarlas una vez al año. */
 window.OFERTAS=[
@@ -367,6 +367,106 @@ window.OFERTAS=[
   "apoyos_inclusion": false
  },
  {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-noha-2027",
+  "titulo": "NOHA – Máster Conjunto Erasmus Mundus en Acción Humanitaria Internacional, cohorte 2027-2029",
+  "entidad": "Red NOHA (Network on Humanitarian Action) – Erasmus Mundus",
+  "pais": "Varios países europeos (consorcio NOHA)",
+  "area": "Acción humanitaria, ciencias sociales, derecho, salud pública",
+  "fecha_limite": "2026-12-15",
+  "cubre": "Beca Erasmus Mundus de 1,400 € al mes durante 24 meses (viaje, visado, instalación y manutención).",
+  "descripcion": "Postulación abierta para la cohorte 2027-2029. El plazo para pedir la beca Erasmus Mundus cierra el 15 de diciembre de 2026 a las 23:59 (GMT). Solo pueden pedir beca quienes ya tengan el título de grado antes del cierre y estudien a tiempo completo; no pueden quienes ya tuvieron una beca de máster Erasmus Mundus. Abierta a candidaturas de cualquier país (cupos para países del programa, países asociados y regiones prioritarias). Sin beca se puede postular hasta el 1 de abril de 2027. Se postula en línea en apply.nohanet.org.",
+  "enlace": "https://www.nohanet.org/masters"
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-emmir-2027",
+  "titulo": "EMMIR – Máster Europeo en Migración y Relaciones Interculturales (Erasmus Mundus), edición 14, 2027-2029",
+  "entidad": "Consorcio EMMIR (coordinado por la Universidad de Oldenburg) – Erasmus Mundus",
+  "pais": "Varios países (consorcio EMMIR, Europa y África)",
+  "area": "Migración, relaciones interculturales, ciencias sociales",
+  "fecha_limite": "2026-12-20",
+  "cubre": "Becas Erasmus Mundus y plazas autofinanciadas sin matrícula; los importes están en la página «Cost and Funding» del programa.",
+  "descripcion": "Edición 14 (inicio en septiembre de 2027). El plazo para pedir beca Erasmus Mundus o plaza autofinanciada sin matrícula cierra el 20 de diciembre de 2026 a las 23:59 (CET); las plazas autofinanciadas con matrícula siguen abiertas hasta el 15 de julio de 2027. Abierta a personas de cualquier país. Requisitos: título de grado en un área afín y dominio del inglés. Se postula en línea desde emmir.org con CV, carta de motivación, documentos académicos y certificado de inglés; algunos documentos pueden requerir traducción oficial.",
+  "enlace": "https://www.emmir.org/applications"
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-ilspsd-2027",
+  "titulo": "ILSPSD – Máster Erasmus Mundus en Derecho Internacional de la Seguridad, la Paz y el Desarrollo Sostenible, ingreso 2027",
+  "entidad": "Consorcio ILSPSD (Universidad de Glasgow y socios) – Erasmus Mundus",
+  "pais": "Varios países europeos (consorcio ILSPSD)",
+  "area": "Derecho internacional, paz y seguridad, desarrollo sostenible",
+  "fecha_limite": "2027-01-04",
+  "cubre": "Beca Erasmus Mundus; los importes y requisitos están en la web del consorcio ILSPSD.",
+  "descripcion": "Ingreso en septiembre de 2027. El plazo para pedir la beca Erasmus Mundus cierra el lunes 4 de enero de 2027 (la página no indica la hora); sin beca se puede postular hasta el 31 de marzo de 2027. Las solicitudes las tramita la Universidad Leuphana de Lüneburg siguiendo la guía de postulación del consorcio, donde también están los requisitos de admisión y de inglés.",
+  "enlace": "https://www.gla.ac.uk/postgraduate/taught/international-law-of-security-peace/"
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "plazas": "10-15 becas Erasmus Mundus (previstas)",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-journalism-2027",
+  "titulo": "Mundus Journalism – Máster Erasmus Mundus en Periodismo, Medios y Globalización, cohorte 2027-2029",
+  "entidad": "Consorcio Mundus Journalism (coordinado por la Universidad de Aarhus) – Erasmus Mundus",
+  "pais": "Dinamarca y otros países europeos (consorcio Mundus Journalism)",
+  "area": "Periodismo y comunicación",
+  "fecha_limite": "2027-01-10",
+  "cubre": "Beca Erasmus Mundus: exención total de matrícula, 1,400 € al mes hasta 24 meses y seguro médico y de responsabilidad civil. Sin beca, se prevé una ayuda Erasmus+ de hasta 6,000 € para el segundo año.",
+  "descripcion": "Postulación abierta del 1 de noviembre de 2026 al 10 de enero de 2027 a las 13:00 (CET); la misma solicitud sirve para la admisión y la beca. Becas abiertas a todas las nacionalidades. Requisitos: título de grado terminado antes del 1 de agosto de 2027 (se puede postular antes de graduarse), inglés nivel C1 o superior, experiencia profesional, tres muestras de trabajo y dos referencias firmadas. Se postula en línea con una cuenta de la Universidad de Aarhus. Resultados hacia el 1 de marzo; el primer año se cursa en Aarhus.",
+  "enlace": "https://mundusjournalism.com/admissions/application-process"
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-euroculture-2027",
+  "titulo": "Euroculture – Máster Erasmus Mundus en Europa en el contexto global, cohorte 2027-2029",
+  "entidad": "Consorcio Euroculture (coordinado por la Universidad de Groninga) – Erasmus Mundus",
+  "pais": "Varios países europeos (consorcio Euroculture)",
+  "area": "Estudios europeos, humanidades, ciencias sociales",
+  "fecha_limite": "2027-01-15",
+  "cubre": "Beca Erasmus Mundus: 1,400 € al mes durante 24 meses, exención total de matrícula y seguro médico.",
+  "descripcion": "Postulación abierta desde el 15 de octubre de 2026. Para optar a la beca Erasmus Mundus hay que enviar la solicitud completa antes del 15 de enero de 2027 (la página no indica la hora; consultar en euroculture@rug.nl). Requisitos: título de grado de al menos tres años obtenido antes de esa fecha, certificado de inglés (IELTS, TOEFL iBT, Cambridge, PTE o LanguageCert) o exención, un trabajo académico escrito de al menos 2,000 palabras y dos referencias (una académica). No pueden pedir la beca quienes ya tuvieron una beca Erasmus Mundus de máster o doctorado. Se postula en la Online Application Tool (OAT). Resultados a finales de marzo de 2027.",
+  "enlace": "https://www.euroculturemaster.eu/application-procedure"
+ },
+ {
   "id": "prog-erasmus-movilidad",
   "estado": "Aprobada",
   "tipo_registro": "programa",
@@ -474,7 +574,7 @@ window.OFERTAS=[
   "enlace": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-12-07"
  },
  {
   "id": "prog-eiffel",
@@ -577,14 +677,14 @@ window.OFERTAS=[
   "modalidad": "Presencial",
   "area": "Todas",
   "fecha_limite": "",
-  "apertura": "Suele abrir a mediados de noviembre y cerrar el 15 de enero.",
+  "apertura": "Suele abrir a mediados de noviembre y cerrar el 15 de enero. El 26 de noviembre de 2026 la web oficial anunció que la convocatoria 2027/2028 «abrirá pronto», sin fecha aún. Al 7 de diciembre seguía sin abrir.",
   "plazas": "",
   "cubre": "Matrícula, mensualidad, alojamiento y seguro médico.",
   "descripcion": "Grado, maestría y doctorado. Solo pueden postular nacionales de los países socios; la República Dominicana figura entre ellos. Algunos países iberoamericanos postulan en el marco de la SEGIB: la guía oficial explica qué marco elegir.",
   "enlace": "https://stipendiumhungaricum.hu/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-12-07"
  },
  {
   "id": "prog-turkiye-burslari",
