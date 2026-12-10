@@ -84,6 +84,12 @@ Copia una entrada existente, pégala justo después de `window.OFERTAS=[` y camb
  "url": "https://enlace-a-la-publicacion"}
 ```
 
+Para una publicación de Instagram de la que no tienes la imagen ni el título, basta con el enlace: el sitio muestra la publicación incrustada (foto y cuenta) y un enlace «Ver en Instagram».
+
+```json
+{"red": "instagram", "fecha": "AAAA-MM-DD", "url": "https://www.instagram.com/p/CODIGO/", "embed": true}
+```
+
 - En `red` va `linkedin`, `facebook` o `instagram`.
 - Solo se muestran las menciones que tienen título e imagen.
 - La imagen va en `img/menciones/`. Una captura de la publicación sirve.
