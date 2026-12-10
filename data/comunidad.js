@@ -811,25 +811,34 @@ window.COMUNIDAD={
    "red": "instagram",
    "fecha": "2026-11-14",
    "url": "https://www.instagram.com/p/DfusUK-CG4M/",
-   "embed": true
+   "autor": "UPChiapas",
+   "titulo": "Convocatoria de Becas 2026-2027 RIUDICC: primera formación para Ingeniería Ambiental y Sustentabilidad",
+   "imagen": "img/menciones/instagram-upchiapas-convocatoria-becas-riudicc.jpg"
   },
   {
    "red": "instagram",
    "fecha": "2026-12-01",
    "url": "https://www.instagram.com/p/Dga5_XAGwYL/",
-   "embed": true
+   "autor": "Relaciones Internacionales UDA y RIUDICC",
+   "titulo": "La Universidad del Azuay recibe a 36 docentes de Humanidades de la USAC",
+   "imagen": "img/menciones/instagram-uda-visita-usac-humanidades.jpg",
+   "posicion": "center 40%"
   },
   {
    "red": "instagram",
    "fecha": "2026-12-04",
    "url": "https://www.instagram.com/p/Dgil0TrJjv3/",
-   "embed": true
+   "autor": "Relaciones Internacionales UDA",
+   "titulo": "Algo viene en camino: segunda convocatoria de Becas RIUDICC en la UDA",
+   "imagen": "img/menciones/instagram-uda-segunda-convocatoria-becas.jpg"
   },
   {
    "red": "instagram",
    "fecha": "2026-12-09",
    "url": "https://www.instagram.com/p/Dgu6pNFkeOr/",
-   "embed": true
+   "autor": "RIUDICC",
+   "titulo": "La UNICACH visita la Universidad Politécnica de Chiapas",
+   "imagen": "img/menciones/instagram-riudicc-unicach-visita-upchiapas.jpg"
   }
  ]
 };

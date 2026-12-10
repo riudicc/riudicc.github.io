@@ -824,7 +824,7 @@ window.RIUDICC={
   },
   {
    "slug": "usac-humanidades-visita-universidad-del-azuay",
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-01",
    "pais": "Ecuador",
    "paisCode": "EC",
    "ciudad": "Cuenca",
@@ -860,22 +860,64 @@ window.RIUDICC={
     "es": {
      "title": "Profesores de Humanidades de la USAC visitan la Universidad del Azuay",
      "contentDescription": "Una delegación de la Facultad de Humanidades de la Universidad de San Carlos de Guatemala fue recibida en la Universidad del Azuay, en Cuenca, y exploró una colaboración en el área de inglés y carreras afines.",
-     "content": "<p>Una delegación de profesores de la Facultad de Humanidades de la Universidad de San Carlos de Guatemala (USAC) fue recibida en la Universidad del Azuay (UDA), en Cuenca, Ecuador. Durante la visita, ambos equipos compartieron experiencias en una agenda organizada por la universidad anfitriona.</p><p>Desde la USAC se agradeció a la UDA, en especial a Marcelo Calle, director de Relaciones Internacionales, a Genoveva Malo y a Sofía Cordero, y a todo el personal que hizo posible la agenda. Según informaron los participantes, hay interés en establecer una colaboración específica en el área de inglés y en otras carreras afines.</p><p>Ambas universidades forman parte de RIUDICC. Encuentros como este muestran cómo la red abre nuevas sinergias entre sus instituciones.</p>"
+     "content": "<p>Una delegación de 36 docentes de la Facultad de Humanidades de la Universidad de San Carlos de Guatemala (USAC) fue recibida en la Universidad del Azuay (UDA), en Cuenca, Ecuador. Durante la visita, ambos equipos compartieron experiencias en una agenda organizada por la universidad anfitriona.</p><p>Desde la USAC se agradeció a la UDA, en especial a Marcelo Calle, director de Relaciones Internacionales, a la vicerrectora académica, Genoveva Malo, y a Sofía Cordero, y a todo el personal que hizo posible la agenda. Según informaron los participantes, hay interés en establecer una colaboración específica en el área de inglés y en otras carreras afines.</p><p>Ambas universidades forman parte de RIUDICC. Encuentros como este muestran cómo la red abre nuevas sinergias entre sus instituciones.</p>"
     },
     "en": {
      "title": "USAC Humanities faculty visit the Universidad del Azuay",
      "contentDescription": "A delegation from the Faculty of Humanities of the Universidad de San Carlos de Guatemala was welcomed at the Universidad del Azuay in Cuenca and explored a collaboration in English and related programmes.",
-     "content": "<p>A delegation of lecturers from the Faculty of Humanities of the Universidad de San Carlos de Guatemala (USAC) was welcomed at the Universidad del Azuay (UDA) in Cuenca, Ecuador. During the visit, both teams shared experiences through an agenda organised by the host university.</p><p>USAC thanked UDA, especially Marcelo Calle, Director of International Relations, Genoveva Malo and Sofía Cordero, and all the staff who made the agenda possible. According to the participants, there is interest in establishing a specific collaboration in English and other related programmes.</p><p>Both universities are members of RIUDICC. Meetings like this show how the network opens up new synergies among its institutions.</p>"
+     "content": "<p>A delegation of 36 lecturers from the Faculty of Humanities of the Universidad de San Carlos de Guatemala (USAC) was welcomed at the Universidad del Azuay (UDA) in Cuenca, Ecuador. During the visit, both teams shared experiences through an agenda organised by the host university.</p><p>USAC thanked UDA, especially Marcelo Calle, Director of International Relations, Academic Vice-Rector Genoveva Malo and Sofía Cordero, and all the staff who made the agenda possible. According to the participants, there is interest in establishing a specific collaboration in English and other related programmes.</p><p>Both universities are members of RIUDICC. Meetings like this show how the network opens up new synergies among its institutions.</p>"
     },
     "it": {
      "title": "Docenti di Scienze umane della USAC in visita all'Universidad del Azuay",
      "contentDescription": "Una delegazione della Facoltà di Scienze umane dell'Universidad de San Carlos de Guatemala è stata accolta all'Universidad del Azuay, a Cuenca, e ha esplorato una collaborazione nell'area dell'inglese e dei corsi affini.",
-     "content": "<p>Una delegazione di docenti della Facoltà di Scienze umane dell'Universidad de San Carlos de Guatemala (USAC) è stata accolta all'Universidad del Azuay (UDA), a Cuenca, in Ecuador. Durante la visita, i due gruppi hanno condiviso esperienze in un programma organizzato dall'università ospitante.</p><p>La USAC ha ringraziato la UDA, in particolare Marcelo Calle, direttore delle Relazioni internazionali, Genoveva Malo e Sofía Cordero, e tutto il personale che ha reso possibile il programma. Secondo i partecipanti, c'è interesse a stabilire una collaborazione specifica nell'area dell'inglese e in altri corsi affini.</p><p>Entrambe le università fanno parte di RIUDICC. Incontri come questo mostrano come la rete apra nuove sinergie tra le sue istituzioni.</p>"
+     "content": "<p>Una delegazione di 36 docenti della Facoltà di Scienze umane dell'Universidad de San Carlos de Guatemala (USAC) è stata accolta all'Universidad del Azuay (UDA), a Cuenca, in Ecuador. Durante la visita, i due gruppi hanno condiviso esperienze in un programma organizzato dall'università ospitante.</p><p>La USAC ha ringraziato la UDA, in particolare Marcelo Calle, direttore delle Relazioni internazionali, la prorettrice accademica Genoveva Malo e Sofía Cordero, e tutto il personale che ha reso possibile il programma. Secondo i partecipanti, c'è interesse a stabilire una collaborazione specifica nell'area dell'inglese e in altri corsi affini.</p><p>Entrambe le università fanno parte di RIUDICC. Incontri come questo mostrano come la rete apra nuove sinergie tra le sue istituzioni.</p>"
     },
     "fr": {
      "title": "Des enseignants de Lettres et sciences humaines de l'USAC en visite à l'Universidad del Azuay",
      "contentDescription": "Une délégation de la Faculté de Lettres et sciences humaines de l'Universidad de San Carlos de Guatemala a été reçue à l'Universidad del Azuay, à Cuenca, et a exploré une collaboration dans le domaine de l'anglais et des filières apparentées.",
-     "content": "<p>Une délégation d'enseignants de la Faculté de Lettres et sciences humaines de l'Universidad de San Carlos de Guatemala (USAC) a été reçue à l'Universidad del Azuay (UDA), à Cuenca, en Équateur. Pendant la visite, les deux équipes ont partagé leurs expériences lors d'un programme organisé par l'université d'accueil.</p><p>L'USAC a remercié l'UDA, en particulier Marcelo Calle, directeur des Relations internationales, Genoveva Malo et Sofía Cordero, ainsi que tout le personnel qui a rendu ce programme possible. Selon les participants, il existe un intérêt pour établir une collaboration spécifique dans le domaine de l'anglais et d'autres filières apparentées.</p><p>Les deux universités font partie de RIUDICC. Des rencontres comme celle-ci montrent comment le réseau ouvre de nouvelles synergies entre ses institutions.</p>"
+     "content": "<p>Une délégation de 36 enseignants de la Faculté de Lettres et sciences humaines de l'Universidad de San Carlos de Guatemala (USAC) a été reçue à l'Universidad del Azuay (UDA), à Cuenca, en Équateur. Pendant la visite, les deux équipes ont partagé leurs expériences lors d'un programme organisé par l'université d'accueil.</p><p>L'USAC a remercié l'UDA, en particulier Marcelo Calle, directeur des Relations internationales, la vice-rectrice académique Genoveva Malo et Sofía Cordero, ainsi que tout le personnel qui a rendu ce programme possible. Selon les participants, il existe un intérêt pour établir une collaboration spécifique dans le domaine de l'anglais et d'autres filières apparentées.</p><p>Les deux universités font partie de RIUDICC. Des rencontres comme celle-ci montrent comment le réseau ouvre de nouvelles synergies entre ses institutions.</p>"
+    }
+   }
+  },
+  {
+   "slug": "uda-iii-encuentro-internacional-internacionalizacion",
+   "fecha": "2026-10-27",
+   "pais": "Ecuador",
+   "paisCode": "EC",
+   "ciudad": "Cuenca",
+   "tags": [
+    "internacionalización",
+    "encuentro internacional",
+    "universidad del azuay",
+    "erasmus+",
+    "objetivos de desarrollo sostenible"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/uda-iii-encuentro-internacionalizacion.jpg",
+     "alt": "Participantes del III Encuentro Internacional Universitario de Internacionalización de RIUDICC en el auditorio de la Universidad del Azuay.",
+     "url_original": "https://www.uazuay.edu.ec/sites/default/files/public/uazuay-RIUDICC.webp"
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_del_azuay"
+   ],
+   "fuente": {
+    "nombre": "Universidad del Azuay",
+    "autor": "Andrea Vega M.",
+    "url": "https://www.uazuay.edu.ec/noticias/iii-encuentro-internacional-universitario-internacionalizacion"
+   },
+   "textos": {
+    "es": {
+     "title": "La Universidad del Azuay inaugura el III Encuentro Internacional Universitario de Internacionalización",
+     "contentDescription": "Autoridades, docentes, estudiantes y representantes de la red RIUDICC se reunieron en Cuenca para abrir tres días de trabajo sobre una internacionalización más inclusiva.",
+     "content": "<p>La Universidad del Azuay, en Cuenca (Ecuador), acogió el 27 de octubre de 2026 la inauguración del III Encuentro Internacional Universitario de Internacionalización, organizado en el marco de RIUDICC y alineado con los Objetivos de Desarrollo Sostenible. Participaron autoridades, docentes y estudiantes de la UDA, representantes de las universidades de la red, ponentes nacionales e internacionales y público en general.</p><p>En la apertura, el rector de la Universidad del Azuay, Francisco Salgado, subrayó el valor de la cooperación académica internacional en el marco de Erasmus+ y describió a las universidades de la red como comunidades vivas que, colaborando, pueden imaginar y construir un futuro mejor.</p><p>Ximena Córdova, presidenta del Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES) de Ecuador, presentó la internacionalización como un componente esencial de la calidad educativa, por las oportunidades de movilidad e intercambio que abre a los estudiantes.</p><p>La vicerrectora académica de la UDA, Genoveva Malo, celebró el encuentro, destacó el papel de la ciencia, la cultura y el arte en la vida universitaria y el de las redes de colaboración, e invitó a aprovechar estos días para un diálogo profundo que contribuya a un mundo más humano.</p><p>El encuentro continuó los días 28 y 29 de octubre con sesiones de trabajo de la red.</p>"
+    },
+    "en": {
+     "title": "Universidad del Azuay opens the III International University Meeting on Internationalisation",
+     "contentDescription": "Authorities, lecturers, students and representatives of the RIUDICC network met in Cuenca to open three days of work on a more inclusive internationalisation.",
+     "content": "<p>On 27 October 2026, the Universidad del Azuay in Cuenca (Ecuador) hosted the opening of the III International University Meeting on Internationalisation, organised within RIUDICC and aligned with the Sustainable Development Goals. Authorities, lecturers and students of the UDA, representatives of the network's universities, national and international speakers and the general public took part.</p><p>Opening the event, UDA rector Francisco Salgado underlined the value of international academic cooperation under Erasmus+ and described the network's universities as living communities that, by working together, can imagine and build a better future.</p><p>Ximena Córdova, president of Ecuador's Higher Education Quality Assurance Council (CACES), presented internationalisation as an essential part of educational quality, given the mobility and exchange opportunities it opens for students.</p><p>UDA vice-rector for academic affairs Genoveva Malo welcomed the meeting, highlighted the role of science, culture and the arts in university life and of collaboration networks, and encouraged participants to use these days for in-depth dialogue towards a more humane world.</p><p>The meeting continued on 28 and 29 October with working sessions of the network.</p>"
     }
    }
   },
@@ -1385,48 +1427,6 @@ window.RIUDICC={
      "title": "RIUDICC promeut l'internationalisation inclusive de l'enseignement supérieur au Guatemala",
      "contentDescription": "RIUDICC organisera son deuxième événement international",
      "content": "<p>L'internationalisation de l'enseignement supérieur est un pilier essentiel du développement de compétences mondiales chez les étudiants, les enseignants et le personnel administratif. Elle renforce la collaboration entre établissements et promeut des valeurs fondamentales comme l'inclusion et la diversité.</p><p>Dans ce contexte, le Guatemala accueillera la deuxième rencontre du Réseau international d'universités pour le développement inclusif et l'échange scientifique et culturel (RIUDICC), cofinancée par l'Union européenne. L'événement vise à renforcer un réseau de collaboration durable qui encourage les bonnes pratiques d'internationalisation, favorise les alliances stratégiques et accroît les possibilités de financement des programmes de mobilité académique.</p><p>Le choix du Guatemala revêt une signification particulière. Pays situé au carrefour de cultures, de traditions et de réalités sociales diverses, il offre un cadre riche pour le dialogue interculturel et l'échange académique régional.</p><p>Cette rencontre marque une étape importante : c'est le premier événement de RIUDICC cofinancé par l'Union européenne, qui s'affirme comme une plateforme à fort impact pour l'internationalisation inclusive de l'enseignement supérieur.</p><p>Elle cherche aussi à renforcer les bonnes pratiques de gestion de la coopération internationale, en mettant l'accent sur l'inclusion, la durabilité et le respect de la diversité culturelle. Ces actions s'inscrivent dans les Objectifs de développement durable (ODD) des Nations unies, qui reconnaissent l'éducation comme moteur de démocratie, d'équité et de transformation sociale.</p>"
-    }
-   }
-  },
-  {
-   "slug": "uda-iii-encuentro-internacional-internacionalizacion",
-   "fecha": "2026-10-27",
-   "pais": "Ecuador",
-   "paisCode": "EC",
-   "ciudad": "Cuenca",
-   "tags": [
-    "internacionalización",
-    "encuentro internacional",
-    "universidad del azuay",
-    "erasmus+",
-    "objetivos de desarrollo sostenible"
-   ],
-   "imagenes": [
-    {
-     "url": "img/noticias/uda-iii-encuentro-internacionalizacion.jpg",
-     "alt": "Participantes del III Encuentro Internacional Universitario de Internacionalización de RIUDICC en el auditorio de la Universidad del Azuay.",
-     "url_original": "https://www.uazuay.edu.ec/sites/default/files/public/uazuay-RIUDICC.webp"
-    }
-   ],
-   "enlaces": [],
-   "instituciones": [
-    "universidad_del_azuay"
-   ],
-   "fuente": {
-    "nombre": "Universidad del Azuay",
-    "autor": "Andrea Vega M.",
-    "url": "https://www.uazuay.edu.ec/noticias/iii-encuentro-internacional-universitario-internacionalizacion"
-   },
-   "textos": {
-    "es": {
-     "title": "La Universidad del Azuay inaugura el III Encuentro Internacional Universitario de Internacionalización",
-     "contentDescription": "Autoridades, docentes, estudiantes y representantes de la red RIUDICC se reunieron en Cuenca para abrir tres días de trabajo sobre una internacionalización más inclusiva.",
-     "content": "<p>La Universidad del Azuay, en Cuenca (Ecuador), acogió el 27 de octubre de 2026 la inauguración del III Encuentro Internacional Universitario de Internacionalización, organizado en el marco de RIUDICC y alineado con los Objetivos de Desarrollo Sostenible. Participaron autoridades, docentes y estudiantes de la UDA, representantes de las universidades de la red, ponentes nacionales e internacionales y público en general.</p><p>En la apertura, el rector de la Universidad del Azuay, Francisco Salgado, subrayó el valor de la cooperación académica internacional en el marco de Erasmus+ y describió a las universidades de la red como comunidades vivas que, colaborando, pueden imaginar y construir un futuro mejor.</p><p>Ximena Córdova, presidenta del Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES) de Ecuador, presentó la internacionalización como un componente esencial de la calidad educativa, por las oportunidades de movilidad e intercambio que abre a los estudiantes.</p><p>La vicerrectora académica de la UDA, Genoveva Malo, celebró el encuentro, destacó el papel de la ciencia, la cultura y el arte en la vida universitaria y el de las redes de colaboración, e invitó a aprovechar estos días para un diálogo profundo que contribuya a un mundo más humano.</p><p>El encuentro continuó los días 28 y 29 de octubre con sesiones de trabajo de la red.</p>"
-    },
-    "en": {
-     "title": "Universidad del Azuay opens the III International University Meeting on Internationalisation",
-     "contentDescription": "Authorities, lecturers, students and representatives of the RIUDICC network met in Cuenca to open three days of work on a more inclusive internationalisation.",
-     "content": "<p>On 27 October 2026, the Universidad del Azuay in Cuenca (Ecuador) hosted the opening of the III International University Meeting on Internationalisation, organised within RIUDICC and aligned with the Sustainable Development Goals. Authorities, lecturers and students of the UDA, representatives of the network's universities, national and international speakers and the general public took part.</p><p>Opening the event, UDA rector Francisco Salgado underlined the value of international academic cooperation under Erasmus+ and described the network's universities as living communities that, by working together, can imagine and build a better future.</p><p>Ximena Córdova, president of Ecuador's Higher Education Quality Assurance Council (CACES), presented internationalisation as an essential part of educational quality, given the mobility and exchange opportunities it opens for students.</p><p>UDA vice-rector for academic affairs Genoveva Malo welcomed the meeting, highlighted the role of science, culture and the arts in university life and of collaboration networks, and encouraged participants to use these days for in-depth dialogue towards a more humane world.</p><p>The meeting continued on 28 and 29 October with working sessions of the network.</p>"
     }
    }
   }
