@@ -845,7 +845,8 @@ window.COMUNIDAD={
    "autor": "UNICACH",
    "fecha": "2026-12-10",
    "url": "https://www.facebook.com/Unicach.Press/photos/d41d8cd9/1634996488658918/",
-   "embed": true
+   "titulo": "Impulsa UNICACH la internacionalización de su comunidad: recibe el paquete de becas RIUDICC 2026-2027",
+   "imagen": "img/menciones/facebook-unicach-entrega-becas.jpg"
   }
  ]
 };

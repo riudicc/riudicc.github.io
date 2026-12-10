@@ -728,6 +728,113 @@ window.RIUDICC={
  ],
  "noticias": [
   {
+   "slug": "unicach-recibe-paquete-becas-riudicc-2026-2027",
+   "fecha": "2026-12-10",
+   "pais": "México",
+   "paisCode": "MX",
+   "ciudad": "Chiapa de Corzo",
+   "tags": [
+    "becas",
+    "internacionalización en casa",
+    "formación en línea",
+    "unicach",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/unicach-entrega-becas-riudicc-2026.jpg",
+     "alt": "La rectora de la UNICACH, Fanny López Jiménez, sostiene el cartel de la entrega de becas RIUDICC 2026-2027, rodeada de directivos y del equipo RIUDICC, en una sala de juntas con el escudo de la universidad."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_ciencias_artes_chiapas"
+   ],
+   "fuente": {
+    "nombre": "UNICACH",
+    "autor": "Facebook",
+    "url": "https://www.facebook.com/Unicach.Press/posts/pfbid02kWCdm81H5Hz77uR5GBuuFUdtVZkZ1fuULtRX7ncMBkX9LLAwdjM5ugzoL8Th1cvBl"
+   },
+   "textos": {
+    "es": {
+     "title": "La UNICACH recibe el paquete de becas RIUDICC 2026-2027 para su comunidad",
+     "contentDescription": "La rectora Fanny López Jiménez recibió las becas y licencias de formación en línea que RIUDICC pone al alcance de estudiantes, docentes y personal administrativo de la UNICACH.",
+     "content": "<p>La Universidad de Ciencias y Artes de Chiapas (UNICACH) recibió de forma simbólica el paquete de becas 2026-2027 de RIUDICC, junto con licencias de herramientas tecnológicas para el desarrollo académico. Elizabeth Céspedes Ochoa, representante de la universidad ante la red, hizo la entrega a la rectora, Fanny López Jiménez, en el marco de la estrategia «UNICACH sin Fronteras: Talento Universitario con Proyección Global 2026-2027».</p><p>La rectora señaló que la internacionalización debe ser un proceso integral, transversal e inclusivo, que acerque la formación y la cooperación internacional a toda la comunidad universitaria. Destacó que las iniciativas de RIUDICC, red a la que la UNICACH se integró en 2025, ayudan a democratizar el acceso a experiencias formativas de vanguardia.</p><p>Las becas, financiadas por RIUDICC, se asignarán a través de la Coordinación de Relaciones Interinstitucionales e Internacionalización. Permitirán a estudiantes, docentes y personal administrativo tomar cursos de instituciones de reconocimiento mundial y obtener certificaciones internacionales. El coordinador, Saúl Zenteno Bueno, recordó que RIUDICC nace de un proyecto cofinanciado por la Unión Europea a través de Erasmus+ y coordinado por la Universidad Complutense de Madrid, e invitó a la comunidad a estar pendiente de la convocatoria.</p><p>Durante el encuentro también se presentó el micrositio de RIUDICC en la UNICACH, que dará visibilidad a la internacionalización de la universidad.</p>"
+    },
+    "en": {
+     "title": "UNICACH receives the RIUDICC 2026-2027 scholarship package for its community",
+     "contentDescription": "Rector Fanny López Jiménez received the online training scholarships and licences that RIUDICC makes available to UNICACH students, teaching staff and administrative staff.",
+     "content": "<p>The Universidad de Ciencias y Artes de Chiapas (UNICACH) symbolically received the RIUDICC 2026-2027 scholarship package, together with licences for technology tools for academic development. Elizabeth Céspedes Ochoa, the university's representative in the network, handed it over to the rector, Fanny López Jiménez, as part of the strategy “UNICACH without Borders: University Talent with a Global Outlook 2026-2027”.</p><p>The rector said that internationalisation must be a comprehensive, cross-cutting and inclusive process that brings international training and cooperation to the whole university community. She stressed that the initiatives of RIUDICC, the network UNICACH joined in 2025, help democratise access to cutting-edge learning experiences.</p><p>The scholarships, funded by RIUDICC, will be awarded through the Office for Inter-institutional Relations and Internationalisation. They will allow students, teaching staff and administrative staff to take courses from world-renowned institutions and earn international certificates. The office's coordinator, Saúl Zenteno Bueno, recalled that RIUDICC comes from a project co-funded by the European Union through Erasmus+ and coordinated by the Complutense University of Madrid, and invited the community to watch for the call.</p><p>The meeting also presented RIUDICC's microsite at UNICACH, which will showcase the university's internationalisation.</p>"
+    },
+    "it": {
+     "title": "L'UNICACH riceve il pacchetto di borse RIUDICC 2026-2027 per la sua comunità",
+     "contentDescription": "La rettrice Fanny López Jiménez ha ricevuto le borse e le licenze di formazione online che RIUDICC mette a disposizione di studenti, docenti e personale amministrativo dell'UNICACH.",
+     "content": "<p>L'Universidad de Ciencias y Artes de Chiapas (UNICACH) ha ricevuto simbolicamente il pacchetto di borse 2026-2027 di RIUDICC, insieme a licenze di strumenti tecnologici per lo sviluppo accademico. Elizabeth Céspedes Ochoa, rappresentante dell'università nella rete, lo ha consegnato alla rettrice Fanny López Jiménez, nell'ambito della strategia «UNICACH senza frontiere: talento universitario con proiezione globale 2026-2027».</p><p>La rettrice ha sottolineato che l'internazionalizzazione deve essere un processo integrale, trasversale e inclusivo, che avvicini la formazione e la cooperazione internazionale a tutta la comunità universitaria. Ha ricordato che le iniziative di RIUDICC, rete a cui l'UNICACH ha aderito nel 2025, aiutano a democratizzare l'accesso a esperienze formative d'avanguardia.</p><p>Le borse, finanziate da RIUDICC, saranno assegnate dal Coordinamento delle Relazioni interistituzionali e dell'Internazionalizzazione. Permetteranno a studenti, docenti e personale amministrativo di seguire corsi di istituzioni di fama mondiale e ottenere certificazioni internazionali. Il coordinatore, Saúl Zenteno Bueno, ha ricordato che RIUDICC nasce da un progetto cofinanziato dall'Unione europea tramite Erasmus+ e coordinato dall'Università Complutense di Madrid, e ha invitato la comunità a seguire il bando.</p><p>Durante l'incontro è stato presentato anche il microsito di RIUDICC all'UNICACH, che darà visibilità all'internazionalizzazione dell'università.</p>"
+    },
+    "fr": {
+     "title": "L'UNICACH reçoit le lot de bourses RIUDICC 2026-2027 pour sa communauté",
+     "contentDescription": "La rectrice Fanny López Jiménez a reçu les bourses et licences de formation en ligne que RIUDICC met à la disposition des étudiants, des enseignants et du personnel administratif de l'UNICACH.",
+     "content": "<p>L'Universidad de Ciencias y Artes de Chiapas (UNICACH) a reçu symboliquement le lot de bourses 2026-2027 de RIUDICC, ainsi que des licences d'outils technologiques pour le développement académique. Elizabeth Céspedes Ochoa, représentante de l'université au sein du réseau, l'a remis à la rectrice, Fanny López Jiménez, dans le cadre de la stratégie « UNICACH sans frontières : talent universitaire à portée mondiale 2026-2027 ».</p><p>La rectrice a souligné que l'internationalisation doit être un processus global, transversal et inclusif, qui rapproche la formation et la coopération internationales de toute la communauté universitaire. Elle a rappelé que les initiatives de RIUDICC, réseau que l'UNICACH a rejoint en 2025, contribuent à démocratiser l'accès à des expériences de formation de pointe.</p><p>Les bourses, financées par RIUDICC, seront attribuées par la Coordination des relations interinstitutionnelles et de l'internationalisation. Elles permettront aux étudiants, aux enseignants et au personnel administratif de suivre des cours d'institutions de renommée mondiale et d'obtenir des certifications internationales. Le coordinateur, Saúl Zenteno Bueno, a rappelé que RIUDICC est issu d'un projet cofinancé par l'Union européenne dans le cadre d'Erasmus+ et coordonné par l'Université Complutense de Madrid, et a invité la communauté à suivre l'appel.</p><p>La rencontre a aussi été l'occasion de présenter le microsite de RIUDICC à l'UNICACH, qui donnera de la visibilité à l'internationalisation de l'université.</p>"
+    }
+   }
+  },
+  {
+   "slug": "unicach-visita-universidad-politecnica-chiapas",
+   "fecha": "2026-12-08",
+   "pais": "México",
+   "paisCode": "MX",
+   "ciudad": "Suchiapa",
+   "tags": [
+    "cooperación interinstitucional",
+    "visita institucional",
+    "unicach",
+    "upchiapas",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/unicach-visita-upchiapas-1.jpg",
+     "alt": "Cinco integrantes de la UNICACH y de la UPChiapas posan juntos frente a la sala de juntas de la Universidad Politécnica de Chiapas."
+    },
+    {
+     "url": "img/noticias/unicach-visita-upchiapas-2.jpg",
+     "alt": "Reunión de trabajo alrededor de una mesa redonda en una oficina de la UPChiapas, con estantes de archivadores y un pequeño árbol de Navidad."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_ciencias_artes_chiapas",
+    "universidad_politecnica_chiapas"
+   ],
+   "fuente": {
+    "nombre": "RIUDICC",
+    "autor": "Instagram",
+    "url": "https://www.instagram.com/p/Dgu6pNFkeOr/"
+   },
+   "textos": {
+    "es": {
+     "title": "La UNICACH visita la Universidad Politécnica de Chiapas para estrechar la colaboración en RIUDICC",
+     "contentDescription": "Ramiro Cortés Pon y Hugo Rojas, de la UNICACH, se reunieron con el equipo de la UPChiapas para reforzar la vinculación entre las dos universidades chiapanecas de la red.",
+     "content": "<p>Ramiro Cortés Pon y Hugo Rojas, de la Universidad de Ciencias y Artes de Chiapas (UNICACH), visitaron las instalaciones de la Universidad Politécnica de Chiapas (UPChiapas), donde se reunieron con el equipo del Departamento de Egresados y Emprendimiento Universitario.</p><p>Claudia Madariaga, jefa de ese departamento, destacó que alianzas como esta fortalecen la vinculación interinstitucional en beneficio de la comunidad universitaria y de los sectores con los que ambas universidades trabajan a diario a través de RIUDICC, también en torno a la tecnología para el buen vivir.</p><p>Las dos universidades son socias de RIUDICC en México. Encuentros como este muestran que la red también se construye de cerca, entre instituciones vecinas que comparten retos y avanzan juntas.</p>"
+    },
+    "en": {
+     "title": "UNICACH visits the Polytechnic University of Chiapas to strengthen collaboration within RIUDICC",
+     "contentDescription": "Ramiro Cortés Pon and Hugo Rojas, from UNICACH, met the UPChiapas team to strengthen ties between the network's two universities in Chiapas.",
+     "content": "<p>Ramiro Cortés Pon and Hugo Rojas, from the Universidad de Ciencias y Artes de Chiapas (UNICACH), visited the Polytechnic University of Chiapas (UPChiapas), where they met the team of the Department of Alumni and University Entrepreneurship.</p><p>Claudia Madariaga, head of the department, said that partnerships like this strengthen inter-institutional ties for the benefit of the university community and of the sectors both universities work with every day through RIUDICC, including technology for good living (buen vivir).</p><p>Both universities are RIUDICC partners in Mexico. Meetings like this show that the network is also built close to home, between neighbouring institutions that share challenges and move forward together.</p>"
+    },
+    "it": {
+     "title": "L'UNICACH visita l'Universidad Politécnica de Chiapas per rafforzare la collaborazione in RIUDICC",
+     "contentDescription": "Ramiro Cortés Pon e Hugo Rojas, dell'UNICACH, hanno incontrato il gruppo dell'UPChiapas per rafforzare il legame tra le due università della rete in Chiapas.",
+     "content": "<p>Ramiro Cortés Pon e Hugo Rojas, dell'Universidad de Ciencias y Artes de Chiapas (UNICACH), hanno visitato l'Universidad Politécnica de Chiapas (UPChiapas), dove hanno incontrato il gruppo del Dipartimento Laureati e Imprenditorialità universitaria.</p><p>Claudia Madariaga, responsabile del dipartimento, ha sottolineato che alleanze come questa rafforzano il legame interistituzionale a beneficio della comunità universitaria e dei settori con cui entrambe le università lavorano ogni giorno attraverso RIUDICC, anche nell'ambito della tecnologia per il buen vivir.</p><p>Le due università sono partner di RIUDICC in Messico. Incontri come questo mostrano che la rete si costruisce anche da vicino, tra istituzioni vicine che condividono sfide e avanzano insieme.</p>"
+    },
+    "fr": {
+     "title": "L'UNICACH rend visite à l'Universidad Politécnica de Chiapas pour renforcer la collaboration au sein de RIUDICC",
+     "contentDescription": "Ramiro Cortés Pon et Hugo Rojas, de l'UNICACH, ont rencontré l'équipe de l'UPChiapas pour renforcer les liens entre les deux universités du réseau au Chiapas.",
+     "content": "<p>Ramiro Cortés Pon et Hugo Rojas, de l'Universidad de Ciencias y Artes de Chiapas (UNICACH), ont visité l'Universidad Politécnica de Chiapas (UPChiapas), où ils ont rencontré l'équipe du Département des diplômés et de l'entrepreneuriat universitaire.</p><p>Claudia Madariaga, cheffe du département, a souligné que de tels partenariats renforcent les liens interinstitutionnels au bénéfice de la communauté universitaire et des secteurs avec lesquels les deux universités travaillent chaque jour grâce à RIUDICC, notamment autour de la technologie au service du bien-vivre.</p><p>Les deux universités sont partenaires de RIUDICC au Mexique. Ce type de rencontre montre que le réseau se construit aussi de près, entre institutions voisines qui partagent des défis et avancent ensemble.</p>"
+    }
+   }
+  },
+  {
    "slug": "unicach-becas-coursera-2026-2027",
    "fecha": "2026-12-10",
    "pais": "México",
