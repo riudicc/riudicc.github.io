@@ -728,6 +728,101 @@ window.RIUDICC={
  ],
  "noticias": [
   {
+   "slug": "unicach-becas-coursera-2026-2027",
+   "fecha": "2026-12-10",
+   "pais": "México",
+   "paisCode": "MX",
+   "ciudad": "Tuxtla Gutiérrez",
+   "tags": [
+    "becas",
+    "coursera",
+    "internacionalización en casa",
+    "formación en línea",
+    "unicach",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/unicach-becas-coursera-2026.jpg",
+     "alt": "Cartel de la Convocatoria de Becas 2026-2027 de la UNICACH y RIUDICC para cursos en Coursera, con fotos de estudiantes en el campus, de un estudiante frente a una computadora y de un grupo junto al letrero de Bogotá."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_ciencias_artes_chiapas"
+   ],
+   "textos": {
+    "es": {
+     "title": "La UNICACH ofrece becas completas en Coursera a su comunidad, de la mano de RIUDICC",
+     "contentDescription": "La UNICACH abrió su convocatoria de becas 2026-2027 para que estudiantes, docentes y personal administrativo accedan, con beca completa, a cursos internacionales en Coursera.",
+     "content": "<p>La Universidad Autónoma de Ciencias y Artes de Chiapas (UNICACH) abrió su Convocatoria de Becas 2026-2027, que permite a su comunidad acceder a cursos internacionales a través de la plataforma Coursera con una beca completa. La iniciativa forma parte del proyecto RIUDICC, financiado por la Unión Europea.</p><p>La convocatoria está dirigida a estudiantes, personal docente y personal administrativo de la UNICACH. Quienes participen podrán cursar programas de instituciones internacionales y obtener certificaciones e insignias complementarias que fortalezcan su perfil académico y profesional.</p><p>Las personas interesadas pueden pedir información en la Coordinación de Relaciones Interinstitucionales e Internacionalización de la UNICACH (<a href=\"mailto:saul.zenteno@unicach.mx\">saul.zenteno@unicach.mx</a> y <a href=\"mailto:dorian.ruiz@unicach.mx\">dorian.ruiz@unicach.mx</a>). Con iniciativas como esta, los resultados de RIUDICC empiezan a llegar a las aulas: la red abre oportunidades de formación internacional sin necesidad de salir del país.</p>"
+    },
+    "en": {
+     "title": "UNICACH offers its community full scholarships on Coursera, with RIUDICC",
+     "contentDescription": "UNICACH has opened its 2026-2027 scholarship call so that students, teaching staff and administrative staff can take international courses on Coursera with a full scholarship.",
+     "content": "<p>The Universidad Autónoma de Ciencias y Artes de Chiapas (UNICACH) has opened its 2026-2027 Scholarship Call, which gives its community access to international courses on the Coursera platform with a full scholarship. The initiative is part of the RIUDICC project, funded by the European Union.</p><p>The call is open to UNICACH students, teaching staff and administrative staff. Participants will be able to take programmes from international institutions and earn certificates and complementary badges that strengthen their academic and professional profile.</p><p>Those interested can request information from UNICACH's Office of Inter-institutional Relations and Internationalisation (<a href=\"mailto:saul.zenteno@unicach.mx\">saul.zenteno@unicach.mx</a> and <a href=\"mailto:dorian.ruiz@unicach.mx\">dorian.ruiz@unicach.mx</a>). With initiatives like this, RIUDICC's results are starting to reach the classroom: the network opens up international training opportunities without having to leave the country.</p>"
+    },
+    "it": {
+     "title": "L'UNICACH offre alla sua comunità borse di studio complete su Coursera, insieme a RIUDICC",
+     "contentDescription": "L'UNICACH ha aperto il bando di borse di studio 2026-2027 affinché studenti, docenti e personale amministrativo possano seguire corsi internazionali su Coursera con una borsa completa.",
+     "content": "<p>L'Universidad Autónoma de Ciencias y Artes de Chiapas (UNICACH) ha aperto il Bando di Borse di Studio 2026-2027, che permette alla sua comunità di accedere a corsi internazionali sulla piattaforma Coursera con una borsa di studio completa. L'iniziativa fa parte del progetto RIUDICC, finanziato dall'Unione europea.</p><p>Il bando è rivolto a studenti, personale docente e personale amministrativo dell'UNICACH. I partecipanti potranno seguire programmi di istituzioni internazionali e ottenere certificazioni e badge complementari che rafforzano il loro profilo accademico e professionale.</p><p>Gli interessati possono chiedere informazioni al Coordinamento delle Relazioni Interistituzionali e dell'Internazionalizzazione dell'UNICACH (<a href=\"mailto:saul.zenteno@unicach.mx\">saul.zenteno@unicach.mx</a> e <a href=\"mailto:dorian.ruiz@unicach.mx\">dorian.ruiz@unicach.mx</a>). Con iniziative come questa, i risultati di RIUDICC iniziano ad arrivare nelle aule: la rete apre opportunità di formazione internazionale senza dover lasciare il proprio paese.</p>"
+    },
+    "fr": {
+     "title": "L'UNICACH offre à sa communauté des bourses complètes sur Coursera, avec RIUDICC",
+     "contentDescription": "L'UNICACH a ouvert son appel à bourses 2026-2027 pour que les étudiants, les enseignants et le personnel administratif suivent des cours internationaux sur Coursera grâce à une bourse complète.",
+     "content": "<p>L'Universidad Autónoma de Ciencias y Artes de Chiapas (UNICACH) a ouvert son Appel à bourses 2026-2027, qui permet à sa communauté d'accéder à des cours internationaux sur la plateforme Coursera grâce à une bourse complète. L'initiative fait partie du projet RIUDICC, financé par l'Union européenne.</p><p>L'appel s'adresse aux étudiants, au personnel enseignant et au personnel administratif de l'UNICACH. Les participants pourront suivre des programmes d'institutions internationales et obtenir des certifications et des badges complémentaires qui renforcent leur profil académique et professionnel.</p><p>Les personnes intéressées peuvent se renseigner auprès de la Coordination des relations interinstitutionnelles et de l'internationalisation de l'UNICACH (<a href=\"mailto:saul.zenteno@unicach.mx\">saul.zenteno@unicach.mx</a> et <a href=\"mailto:dorian.ruiz@unicach.mx\">dorian.ruiz@unicach.mx</a>). Avec des initiatives comme celle-ci, les résultats de RIUDICC commencent à arriver dans les salles de classe : le réseau ouvre des possibilités de formation internationale sans avoir à quitter le pays.</p>"
+    }
+   }
+  },
+  {
+   "slug": "upchiapas-becas-coursera-ia-generativa-docentes-2026",
+   "fecha": "2026-12-10",
+   "pais": "México",
+   "paisCode": "MX",
+   "ciudad": "Suchiapa",
+   "tags": [
+    "becas",
+    "coursera",
+    "internacionalización en casa",
+    "inteligencia artificial",
+    "formación docente",
+    "upchiapas",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/upchiapas-becas-coursera-ia-docentes-2026.jpg",
+     "alt": "Cartel de la Convocatoria de Becas 2026-2027 RIUDICC del Departamento de Internacionalización de la UPChiapas, con CognosOnline y Coursera, para el curso «Inteligencia Artificial Generativa para Docentes» de la Universidad Anáhuac."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_politecnica_chiapas"
+   ],
+   "textos": {
+    "es": {
+     "title": "La UPChiapas abre becas para el curso «Inteligencia Artificial Generativa para Docentes»",
+     "contentDescription": "El Departamento de Internacionalización de la UPChiapas ofrece, dentro de la convocatoria de becas RIUDICC 2026-2027, un curso en línea de la Universidad Anáhuac para su profesorado de tiempo completo.",
+     "content": "<p>El Departamento de Internacionalización de la Universidad Politécnica de Chiapas (UPChiapas) abrió la Convocatoria de Becas 2026-2027 de RIUDICC, bajo el lema «Internacionalización en casa: experiencias que nos acercan». La convocatoria se ofrece junto con CognosOnline y Coursera.</p><p>La oferta incluye el curso en línea «Inteligencia Artificial Generativa para Docentes», de la Universidad Anáhuac, dirigido a docentes de tiempo completo. La convocatoria está vigente del 5 de diciembre de 2026 al 5 de enero de 2027. Para más información se puede escribir a <a href=\"mailto:cmadariaga@upchiapas.edu.mx\">cmadariaga@upchiapas.edu.mx</a>.</p><p>La internacionalización en casa es una de las líneas de trabajo de RIUDICC, proyecto cofinanciado por la Unión Europea: lleva la formación internacional a quienes no pueden viajar, para que más personas de la comunidad universitaria se beneficien de la red.</p>"
+    },
+    "en": {
+     "title": "UPChiapas opens scholarships for the course “Generative Artificial Intelligence for Teachers”",
+     "contentDescription": "As part of the RIUDICC 2026-2027 scholarship call, the UPChiapas Department of Internationalisation is offering an online course from Universidad Anáhuac to its full-time teaching staff.",
+     "content": "<p>The Department of Internationalisation of the Universidad Politécnica de Chiapas (UPChiapas) has opened the RIUDICC 2026-2027 Scholarship Call under the motto “Internationalisation at home: experiences that bring us closer”. The call is offered together with CognosOnline and Coursera.</p><p>The offer includes the online course “Generative Artificial Intelligence for Teachers” by Universidad Anáhuac, aimed at full-time teaching staff. The call is open from 5 December 2026 to 5 January 2027. For more information, write to <a href=\"mailto:cmadariaga@upchiapas.edu.mx\">cmadariaga@upchiapas.edu.mx</a>.</p><p>Internationalisation at home is one of the lines of work of RIUDICC, a project co-funded by the European Union: it brings international training to those who cannot travel, so that more members of the university community benefit from the network.</p>"
+    },
+    "it": {
+     "title": "L'UPChiapas apre borse di studio per il corso «Intelligenza artificiale generativa per docenti»",
+     "contentDescription": "Nell'ambito del bando di borse RIUDICC 2026-2027, il Dipartimento di Internazionalizzazione dell'UPChiapas offre un corso online dell'Universidad Anáhuac ai suoi docenti a tempo pieno.",
+     "content": "<p>Il Dipartimento di Internazionalizzazione dell'Universidad Politécnica de Chiapas (UPChiapas) ha aperto il Bando di Borse di Studio 2026-2027 di RIUDICC, con il motto «Internazionalizzazione a casa: esperienze che ci avvicinano». Il bando è offerto insieme a CognosOnline e Coursera.</p><p>L'offerta comprende il corso online «Intelligenza artificiale generativa per docenti» dell'Universidad Anáhuac, rivolto ai docenti a tempo pieno. Il bando è aperto dal 5 dicembre 2026 al 5 gennaio 2027. Per maggiori informazioni si può scrivere a <a href=\"mailto:cmadariaga@upchiapas.edu.mx\">cmadariaga@upchiapas.edu.mx</a>.</p><p>L'internazionalizzazione a casa è una delle linee di lavoro di RIUDICC, progetto cofinanziato dall'Unione europea: porta la formazione internazionale a chi non può viaggiare, affinché più persone della comunità universitaria beneficino della rete.</p>"
+    },
+    "fr": {
+     "title": "L'UPChiapas ouvre des bourses pour le cours « Intelligence artificielle générative pour les enseignants »",
+     "contentDescription": "Dans le cadre de l'appel à bourses RIUDICC 2026-2027, le Département d'internationalisation de l'UPChiapas propose un cours en ligne de l'Universidad Anáhuac à ses enseignants à temps plein.",
+     "content": "<p>Le Département d'internationalisation de l'Universidad Politécnica de Chiapas (UPChiapas) a ouvert l'Appel à bourses 2026-2027 de RIUDICC, sous la devise « L'internationalisation à domicile : des expériences qui nous rapprochent ». L'appel est proposé avec CognosOnline et Coursera.</p><p>L'offre comprend le cours en ligne « Intelligence artificielle générative pour les enseignants » de l'Universidad Anáhuac, destiné aux enseignants à temps plein. L'appel est ouvert du 5 décembre 2026 au 5 janvier 2027. Pour plus d'informations, écrire à <a href=\"mailto:cmadariaga@upchiapas.edu.mx\">cmadariaga@upchiapas.edu.mx</a>.</p><p>L'internationalisation à domicile est l'un des axes de travail de RIUDICC, projet cofinancé par l'Union européenne : elle apporte la formation internationale à celles et ceux qui ne peuvent pas voyager, afin que davantage de membres de la communauté universitaire profitent du réseau.</p>"
+    }
+   }
+  },
+  {
    "slug": "usac-humanidades-visita-universidad-del-azuay",
    "fecha": "2026-12-02",
    "pais": "Ecuador",

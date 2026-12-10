@@ -806,6 +806,30 @@ window.COMUNIDAD={
    "imagen": "img/menciones/instagram-uda-encuentro.jpg",
    "posicion": "50% 30%",
    "url": "https://www.instagram.com/p/De4a5PhoL-D/"
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-14",
+   "url": "https://www.instagram.com/p/DfusUK-CG4M/",
+   "embed": true
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-01",
+   "url": "https://www.instagram.com/p/Dga5_XAGwYL/",
+   "embed": true
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-04",
+   "url": "https://www.instagram.com/p/Dgil0TrJjv3/",
+   "embed": true
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-09",
+   "url": "https://www.instagram.com/p/Dgu6pNFkeOr/",
+   "embed": true
   }
  ]
 };

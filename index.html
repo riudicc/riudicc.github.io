@@ -119,6 +119,7 @@ section.view.active{display:block}
 .mn-list{list-style:none;margin:0;padding:0 8px 0 0;display:grid;align-content:start;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#6cc4ee transparent}
 .mn-list::-webkit-scrollbar{width:8px}.mn-list::-webkit-scrollbar-thumb{background:#6cc4ee;border-radius:8px}.mn-list::-webkit-scrollbar-track{background:color-mix(in srgb,#6cc4ee 18%,transparent);border-radius:8px}
 .mn-list li + li{border-top:1px solid color-mix(in srgb,#6cc4ee 35%,var(--line))}
+.mn-emb{padding:12px 0;display:grid;gap:8px}.mn-emb iframe{width:100%;height:420px;border:0;border-radius:8px;background:#fff;display:block}
 .mn{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:start;text-decoration:none;color:inherit;padding:12px 0}
 .mn:hover b{color:var(--sky)}
 .mn-img{position:relative;display:block;width:84px;aspect-ratio:4/3;overflow:hidden;background:var(--neutral)}
@@ -1734,9 +1735,9 @@ window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.h
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
 <script src="data/interfaz.js?v=20261121a"></script>
-<script src="data/contenido.js?v=20261202a"></script>
+<script src="data/contenido.js?v=20261210a"></script>
 <script src="data/ofertas.js?v=20261124c"></script>
-<script src="data/comunidad.js?v=20261202a"></script>
+<script src="data/comunidad.js?v=20261210a"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261109f"></script>
 <script src="data/observatorios.js?v=20261109f"></script>
@@ -1907,10 +1908,11 @@ var pintarRed = function(){
   }).join("");
 };
 var NOMBRE_RED = {linkedin: "LinkedIn", facebook: "Facebook", instagram: "Instagram"};
+var codigoIG = function(u){ var r = /instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]+)/.exec(u || ""); return r ? r[1] : ""; };
 var filtroMn = "";
 var pintarMenciones = function(){
-  /* Solo se muestran las menciones con título e imagen: sin ellas no se distinguen */
-  var M = (C.menciones || []).filter(function(m){ return m.titulo && m.imagen; }).sort(function(a, b){ return (b.fecha || "").localeCompare(a.fecha || ""); });
+  /* Se muestran las menciones con título e imagen, y las publicaciones de Instagram incrustadas ("embed": true) */
+  var M = (C.menciones || []).filter(function(m){ return (m.titulo && m.imagen) || (m.embed && codigoIG(m.url)); }).sort(function(a, b){ return (b.fecha || "").localeCompare(a.fecha || ""); });
   $("#menciones").hidden = !M.length;
   var redes = ["linkedin", "facebook", "instagram"].filter(function(r){ return M.some(function(m){ return m.red === r; }); });
   if (filtroMn && redes.indexOf(filtroMn) < 0) filtroMn = "";
@@ -1919,6 +1921,11 @@ var pintarMenciones = function(){
     redes.map(function(r){ return '<button type="button" data-r="' + r + '" aria-pressed="' + (filtroMn === r) + '" title="' + esc(NOMBRE_RED[r]) + '" aria-label="' + esc(NOMBRE_RED[r]) + '"><span class="mn-ico mn-' + r + '">' + ICONO_RED[r] + '</span><span class="mn-n">' + M.filter(function(m){ return m.red === r; }).length + '</span></button>'; }).join("");
   $("#mnList").innerHTML = M.filter(function(m){ return !filtroMn || m.red === filtroMn; }).map(function(m){
     var red = NOMBRE_RED[m.red] || m.red;
+    if (!(m.titulo && m.imagen)) {
+      /* Publicación incrustada: Instagram muestra la foto y la cuenta; el enlace funciona aunque el marco no cargue */
+      return '<li class="mn-emb"><iframe src="https://www.instagram.com/p/' + esc(codigoIG(m.url)) + '/embed/" title="' + esc(red + (m.fecha ? " · " + fecha(m.fecha, true) : "")) + '" loading="lazy" scrolling="no" allowtransparency="true"></iframe>' +
+        '<a class="mn-go" href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(t("mn_view")) + ' ' + esc(red) + ' ↗</a></li>';
+    }
     return '<li><a class="mn" href="' + esc(m.url) + '" target="_blank" rel="noopener"><span class="mn-img"><img src="' + esc(m.imagen) + '" alt="" loading="lazy"' + (m.posicion ? ' style="object-position:' + esc(m.posicion) + '"' : '') + '><span class="mn-ico mn-' + esc(m.red) + '">' + (ICONO_RED[m.red] || '') + '</span></span>' +
       '<span class="mn-body"><span class="small muted">' + esc([m.autor, m.fecha ? fecha(m.fecha, true) : ""].filter(Boolean).join(" · ")) + '</span>' +
       '<b>' + esc(m.titulo) + '</b><span class="mn-go">' + esc(t("mn_view")) + ' ' + esc(red) + ' ↗</span></span></a></li>';
