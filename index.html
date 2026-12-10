@@ -1100,6 +1100,24 @@ footer .foot>*+*{border-top:1px solid var(--line);margin-top:18px;padding-top:18
 .foot-bottom .foot-links a{font-weight:500}
 @media (max-width:900px){.foot-cols{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}}
 @media (max-width:700px){.foot-mid{grid-template-columns:1fr}.foot-eu{flex-direction:column-reverse;align-items:flex-start;gap:12px}.foot-logos{gap:14px 22px}}
+/* Becas y convocatorias: botón destacado en la cabecera y franja al inicio de cada página */
+header.top nav.main > a.nav-cta{display:inline-flex;align-items:center;gap:7px;margin-left:8px;background:var(--sun);color:#1e1e24;border-radius:999px;padding:7px 14px;font-weight:700;box-shadow:none}
+header.top nav.main > a.nav-cta:hover{background:color-mix(in srgb,var(--sun) 85%,#fff);color:#1e1e24}
+header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e24;box-shadow:inset 0 0 0 2px var(--sun)}
+.nav-cta .cta-n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#1e1e24;color:#fff;font-size:.75rem;font-weight:700}
+.nav-cta .cta-n:empty{display:none}
+@media (min-width:1141px) and (max-width:1400px){header.top nav.main > a.nav-cta{margin-left:4px;padding:7px 10px}}
+@media (max-width:1140px){header.top nav.main > a.nav-cta{margin:8px 0 0;justify-content:center;color:#1e1e24}}
+.calls-strip{background:color-mix(in srgb,var(--sun) 22%,var(--paper));border-bottom:1px solid color-mix(in srgb,var(--sun) 45%,var(--line))}
+.calls-strip .wrap{padding-top:9px;padding-bottom:9px}
+.calls-strip a{display:flex;align-items:center;gap:10px;color:var(--heading);text-decoration:none;font-size:var(--fs-sm);min-width:0}
+.calls-strip a:hover .cs-all{text-decoration:underline}
+.calls-strip svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.calls-strip .cs-n{font-weight:700;white-space:nowrap}
+.calls-strip .cs-next{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}
+.calls-strip .cs-next b{color:var(--text);font-weight:600}
+.calls-strip .cs-all{margin-left:auto;font-weight:700;color:var(--sky);white-space:nowrap}
+@media (max-width:700px){.calls-strip .cs-next{display:none}}
 </style>
 </head>
 <body>
@@ -1146,6 +1164,7 @@ footer .foot>*+*{border-top:1px solid var(--line);margin-top:18px;padding-top:18
         </div>
       </div>
       <a class="top-link" href="#noticias" data-i18n="nav_noticias"></a>
+      <a class="top-link nav-cta" href="#convocatorias"><span data-i18n="nav_convocatorias"></span><b class="cta-n" id="ctaN" aria-hidden="true"></b></a>
     </nav>
     <div class="utils">
       <div class="langdd">
@@ -1162,6 +1181,7 @@ footer .foot>*+*{border-top:1px solid var(--line);margin-top:18px;padding-top:18
   </div>
 </header>
 <div class="mt-note" id="mtNote" hidden><div class="wrap"></div></div>
+<aside class="calls-strip" id="callsStrip" hidden><div class="wrap"><a href="#convocatorias" id="callsStripLink"></a></div></aside>
 
 <main>
   <section class="view" id="v-inicio" data-view="inicio">
@@ -1734,7 +1754,7 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261121a"></script>
+<script src="data/interfaz.js?v=20261210a"></script>
 <script src="data/contenido.js?v=20261210a"></script>
 <script src="data/ofertas.js?v=20261124c"></script>
 <script src="data/comunidad.js?v=20261210a"></script>
@@ -1878,6 +1898,14 @@ var pintarEstaticos = function(){
   $("#mtNote").hidden = !mt; $("#mtNote .wrap").textContent = mt ? t("machine_note") : "";
   var ln = t("calls_lang_note");
   $("#callsLangNote").hidden = !ln; $("#callsLangNote").textContent = ln;
+};
+var pintarAccesoConvocatorias = function(){
+  var n = abiertas.length; $("#ctaN").textContent = n || "";
+  var prox = abiertas.filter(function(o){ return o.fecha_limite; }).sort(function(a,b){ return a.fecha_limite.localeCompare(b.fecha_limite); })[0];
+  $("#callsStripLink").innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2 1.6 4 2.2 6 2.2s4-.6 6-2.2v-5"/><path d="M22 9v6"/></svg>' +
+    '<span class="cs-n">' + esc(t("strip_open", {n: n})) + '</span>' +
+    (prox ? '<span class="cs-next">' + esc(t("strip_next")) + ' <b lang="es">' + esc(prox.titulo) + '</b> · ' + esc(fecha(prox.fecha_limite)) + '</span>' : '<span class="cs-next"></span>') +
+    '<span class="cs-all">' + esc(t("strip_all")) + ' →</span>';
 };
 var pintarInicio = function(){
   var s = tx(D.sitio);
@@ -2217,7 +2245,7 @@ var pintarGuia = function(){
 };
 $("#guToc").addEventListener("click", function(e){ var a = e.target.closest("a[data-sec]"); if (!a) return; e.preventDefault(); var el = document.getElementById(a.getAttribute("data-sec")); if (el) el.scrollIntoView({behavior: "smooth", block: "start"}); });
 var pintarTodo = function(){
-  pintarEstaticos(); pintarInicio(); pintarRed(); pintarNoticias(); pintarFiltrosConv(); pintarConvocatorias();
+  pintarEstaticos(); pintarAccesoConvocatorias(); pintarInicio(); pintarRed(); pintarNoticias(); pintarFiltrosConv(); pintarConvocatorias();
   pintarObservatorio(); pintarComunidad(); pintarFicha(); pintarSostenibilidad(); pintarProduccion(); pintarBlog(); pintarContacto(); pintarPrivacidad(); pintarServicios(); pintarImpacto(); pintarAsistente(); pintarInclusion(); pintarGuia(); pintarCreditos();
   aplicarTema(); pintarGlobo(); pintarMovilidad(); mostrar(true);
 };
@@ -3097,6 +3125,7 @@ function mostrar(sinScroll){
   }
   $$("section.view").forEach(function(s){ s.classList.toggle("active", s.getAttribute("data-view") === vista); });
   $("#asFab").hidden = vista === "asistente";
+  $("#callsStrip").hidden = vista === "convocatorias" || !abiertas.length;
   /* Algunos móviles Android dejan restos de la página anterior al cambiar de vista: se fuerza un repintado completo */
   requestAnimationFrame(function(){ document.body.style.opacity = ".999"; requestAnimationFrame(function(){ document.body.style.opacity = ""; }); });
   if (vista === "observatorio" && window.MAPA_MEDIR){ window.MAPA_MEDIR(); if (window.MAPA_GIRAR) window.MAPA_GIRAR(); if (typeof pintarMovilidad === "function") pintarMovilidad(); }
