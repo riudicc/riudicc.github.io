@@ -1108,8 +1108,8 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
 .nav-cta .cta-n:empty{display:none}
 @media (min-width:1141px) and (max-width:1400px){header.top nav.main > a.nav-cta{margin-left:4px;padding:7px 10px}}
 @media (max-width:1140px){header.top nav.main > a.nav-cta{margin:8px 0 0;justify-content:center;color:#1e1e24}}
-.calls-strip{background:color-mix(in srgb,var(--sun) 22%,var(--paper));border-bottom:1px solid color-mix(in srgb,var(--sun) 45%,var(--line))}
-.calls-strip .wrap{padding-top:9px;padding-bottom:9px}
+.calls-strip{margin:20px 0 34px}
+.calls-strip .wrap > a{background:color-mix(in srgb,var(--sun) 22%,var(--paper));border:1px solid color-mix(in srgb,var(--sun) 45%,var(--line));border-radius:var(--radius);padding:12px 16px}
 .calls-strip a{display:flex;align-items:center;gap:10px;color:var(--heading);text-decoration:none;font-size:var(--fs-sm);min-width:0}
 .calls-strip a:hover .cs-all{text-decoration:underline}
 .calls-strip svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -1181,7 +1181,6 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
   </div>
 </header>
 <div class="mt-note" id="mtNote" hidden><div class="wrap"></div></div>
-<aside class="calls-strip" id="callsStrip" hidden><div class="wrap"><a href="#convocatorias" id="callsStripLink"></a></div></aside>
 
 <main>
   <section class="view" id="v-inicio" data-view="inicio">
@@ -1194,6 +1193,7 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
       <a class="qn" href="#testimonios" style="--qc:#9fc533"><span class="qn-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 3.5V16H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><span class="qn-t" data-i18n="qn_com_t"></span><span class="qn-p" data-i18n="qn_com_p"></span><span class="qn-more"><span data-i18n="qn_more"></span> →</span></a>
       <a class="qn" href="#convocatorias" style="--qc:#6cc4ee"><span class="qn-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6v4.2c1.6 1.5 3.4 2.2 5.5 2.2s3.9-.7 5.5-2.2v-4.2"/><path d="M21.5 9.5v5"/></svg></span><span class="qn-t" data-i18n="qn_calls_t"></span><span class="qn-p" data-i18n="qn_calls_p"></span><span class="qn-more"><span data-i18n="qn_more"></span> →</span></a>
     </div></nav>
+    <aside class="calls-strip" id="callsStrip" hidden><div class="wrap"><a href="#convocatorias" id="callsStripLink"></a></div></aside>
     <div class="wrap">
       <div class="hero">
         <div>
@@ -3125,7 +3125,7 @@ function mostrar(sinScroll){
   }
   $$("section.view").forEach(function(s){ s.classList.toggle("active", s.getAttribute("data-view") === vista); });
   $("#asFab").hidden = vista === "asistente";
-  $("#callsStrip").hidden = vista === "convocatorias" || !abiertas.length;
+  $("#callsStrip").hidden = !abiertas.length;
   /* Algunos móviles Android dejan restos de la página anterior al cambiar de vista: se fuerza un repintado completo */
   requestAnimationFrame(function(){ document.body.style.opacity = ".999"; requestAnimationFrame(function(){ document.body.style.opacity = ""; }); });
   if (vista === "observatorio" && window.MAPA_MEDIR){ window.MAPA_MEDIR(); if (window.MAPA_GIRAR) window.MAPA_GIRAR(); if (typeof pintarMovilidad === "function") pintarMovilidad(); }
