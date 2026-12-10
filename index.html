@@ -119,7 +119,7 @@ section.view.active{display:block}
 .mn-list{list-style:none;margin:0;padding:0 8px 0 0;display:grid;align-content:start;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#6cc4ee transparent}
 .mn-list::-webkit-scrollbar{width:8px}.mn-list::-webkit-scrollbar-thumb{background:#6cc4ee;border-radius:8px}.mn-list::-webkit-scrollbar-track{background:color-mix(in srgb,#6cc4ee 18%,transparent);border-radius:8px}
 .mn-list li + li{border-top:1px solid color-mix(in srgb,#6cc4ee 35%,var(--line))}
-.mn-emb{padding:12px 0;display:grid;gap:8px}.mn-emb iframe{width:100%;height:420px;border:0;border-radius:8px;background:#fff;display:block}
+.mn-emb{padding:12px 0;display:grid;gap:8px}.mn-emb iframe{width:100%;height:420px;border:0;border-radius:8px;background:#fff;display:block}.mn-emb-facebook iframe{height:520px}
 .mn{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:start;text-decoration:none;color:inherit;padding:12px 0}
 .mn:hover b{color:var(--sky)}
 .mn-img{position:relative;display:block;width:84px;aspect-ratio:4/3;overflow:hidden;background:var(--neutral)}
@@ -1919,10 +1919,16 @@ var pintarRed = function(){
 };
 var NOMBRE_RED = {linkedin: "LinkedIn", facebook: "Facebook", instagram: "Instagram"};
 var codigoIG = function(u){ var r = /instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]+)/.exec(u || ""); return r ? r[1] : ""; };
+/* Dirección del marco que incrusta la publicación original (Instagram o Facebook) */
+var marcoRed = function(m){
+  if (m.red === "instagram") { var c = codigoIG(m.url); return c ? "https://www.instagram.com/p/" + c + "/embed/" : ""; }
+  if (m.red === "facebook" && /^https:\/\/(www\.)?facebook\.com\//.test(m.url || "")) return "https://www.facebook.com/plugins/post.php?href=" + encodeURIComponent(m.url) + "&show_text=true&width=500";
+  return "";
+};
 var filtroMn = "";
 var pintarMenciones = function(){
   /* Se muestran las menciones con título e imagen, y las publicaciones de Instagram incrustadas ("embed": true) */
-  var M = (C.menciones || []).filter(function(m){ return (m.titulo && m.imagen) || (m.embed && codigoIG(m.url)); }).sort(function(a, b){ return (b.fecha || "").localeCompare(a.fecha || ""); });
+  var M = (C.menciones || []).filter(function(m){ return (m.titulo && m.imagen) || (m.embed && marcoRed(m)); }).sort(function(a, b){ return (b.fecha || "").localeCompare(a.fecha || ""); });
   $("#menciones").hidden = !M.length;
   var redes = ["linkedin", "facebook", "instagram"].filter(function(r){ return M.some(function(m){ return m.red === r; }); });
   if (filtroMn && redes.indexOf(filtroMn) < 0) filtroMn = "";
@@ -1933,7 +1939,7 @@ var pintarMenciones = function(){
     var red = NOMBRE_RED[m.red] || m.red;
     if (!(m.titulo && m.imagen)) {
       /* Publicación incrustada: Instagram muestra la foto y la cuenta; el enlace funciona aunque el marco no cargue */
-      return '<li class="mn-emb"><iframe src="https://www.instagram.com/p/' + esc(codigoIG(m.url)) + '/embed/" title="' + esc(red + (m.fecha ? " · " + fecha(m.fecha, true) : "")) + '" loading="lazy" scrolling="no" allowtransparency="true"></iframe>' +
+      return '<li class="mn-emb mn-emb-' + esc(m.red) + '"><iframe src="' + esc(marcoRed(m)) + '" title="' + esc(red + (m.fecha ? " · " + fecha(m.fecha, true) : "")) + '" loading="lazy" scrolling="no" allowtransparency="true"></iframe>' +
         '<a class="mn-go" href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(t("mn_view")) + ' ' + esc(red) + ' ↗</a></li>';
     }
     return '<li><a class="mn" href="' + esc(m.url) + '" target="_blank" rel="noopener"><span class="mn-img"><img src="' + esc(m.imagen) + '" alt="" loading="lazy"' + (m.posicion ? ' style="object-position:' + esc(m.posicion) + '"' : '') + '><span class="mn-ico mn-' + esc(m.red) + '">' + (ICONO_RED[m.red] || '') + '</span></span>' +

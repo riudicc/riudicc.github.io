@@ -839,6 +839,13 @@ window.COMUNIDAD={
    "autor": "RIUDICC",
    "titulo": "La UNICACH visita la Universidad Politécnica de Chiapas",
    "imagen": "img/menciones/instagram-riudicc-unicach-visita-upchiapas.jpg"
+  },
+  {
+   "red": "facebook",
+   "autor": "UNICACH",
+   "fecha": "2026-12-10",
+   "url": "https://www.facebook.com/Unicach.Press/photos/d41d8cd9/1634996488658918/",
+   "embed": true
   }
  ]
 };
