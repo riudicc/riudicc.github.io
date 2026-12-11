@@ -1743,10 +1743,10 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261210b"></script>
+<script src="data/interfaz.js?v=20261210c"></script>
 <script src="data/contenido.js?v=20261210b"></script>
 <script src="data/ofertas.js?v=20261124c"></script>
-<script src="data/comunidad.js?v=20261210b"></script>
+<script src="data/comunidad.js?v=20261210c"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261109f"></script>
 <script src="data/observatorios.js?v=20261109f"></script>
@@ -2322,7 +2322,7 @@ var microObs = function(slug){
   var m = (C.micro_observatorios || []).filter(function(x){ return x.institucion === slug; })[0];
   var o = (window.OBSERVATORIOS || []).filter(function(x){ return x.institucion === slug; })[0];
   if (!m && !o) return null;
-  return {url: (m && m.url) || (o && o.url) || "", aqui: !!o};
+  return {url: (m && m.url) || (o && o.url) || "", aqui: !!o, obras: !!(m && m.en_construccion)};
 };
 var personaHTML = function(p){
   var cargo = (p.cargo && (p.cargo[lang] || p.cargo.es)) || "";
@@ -2475,12 +2475,12 @@ var pintarContacto = function(){
       buzonesHTML(i.slug) +
       (gente.length ? '<ul class="ct-people">' + gente.map(personaBreve).join("") + '</ul>' : '<p class="small muted" style="margin-top:8px">' + esc(t("eq_empty")) + '</p>') +
       '<div class="links">' + (i.web ? '<a href="' + esc(i.web) + '" target="_blank" rel="noopener">' + esc(t("website")) + '</a>' : '') +
-      (mo ? '<a href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(t("ct_micro")) + ' ↗</a>' : '<span class="muted" style="font-weight:400">' + esc(t("ct_micro_soon")) + '</span>') + '</div></div></div>';
+      (mo ? '<a href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(t(mo.obras ? "ct_micro_wip" : "ct_micro")) + ' ↗</a>' : '<span class="muted" style="font-weight:400">' + esc(t("ct_micro_soon")) + '</span>') + '</div></div></div>';
   }).join("");
   $("#mxList").innerHTML = instituciones.filter(function(i){ return i.tipo === "universidad"; }).map(function(i){
     var x = tx(i), mo = microObs(i.slug);
     return '<li' + (mo ? ' class="on"' : '') + '><span class="mx-name"><b>' + esc(x.shortName || x.name) + '</b><span class="small muted">' + esc(x.name) + ' · ' + esc(nombrePais(i.paisCode, i.pais)) + '</span></span>' +
-      (mo ? '<span class="mx-act">' + '<a class="btn ghost" href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(t("mx_open")) + ' ↗</a></span>'
+      (mo ? '<span class="mx-act">' + '<a class="btn ghost" href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(t("mx_open")) + ' ↗</a>' + (mo.obras ? ' <span class="small muted">' + esc(t("mx_wip")) + '</span>' : '') + '</span>'
           : '<span class="small muted">' + esc(t("mx_soon")) + '</span>') + '</li>';
   }).join("");
 };

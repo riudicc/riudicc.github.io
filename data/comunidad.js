@@ -12,6 +12,7 @@
      El nombre debe coincidir con el de EQUIPO para que el cargo aparezca también en su universidad.
    - ENTREGABLES: número de entregables del proyecto que aparece en la portada; actualizar "total" cuando cambie.
    - MICRO_OBSERVATORIOS: enlace al micro-observatorio de cada universidad, por "institucion".
+     Con "en_construccion": true el enlace se muestra con la nota «en construcción».
      Los que tienen datos cargados en data/observatorios.js también aparecen solos.
    - PRODUCCIÓN: un bloque por publicación:
      {"titulo": "...", "autores": ["Nombre Apellido"], "anio": 2027, "tipo": "Artículo",
@@ -575,6 +576,11 @@ window.COMUNIDAD={
   {
    "institucion": "universidad_autonoma_santo_domingo",
    "url": "https://riudicc-uasd.pages.dev/#observatorio"
+  },
+  {
+   "institucion": "universidad_ciencias_artes_chiapas",
+   "url": "https://movilidad.unicach.mx/",
+   "en_construccion": true
   }
  ],
  "buzones": [
