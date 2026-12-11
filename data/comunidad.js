@@ -579,8 +579,7 @@ window.COMUNIDAD={
   },
   {
    "institucion": "universidad_ciencias_artes_chiapas",
-   "url": "https://movilidad.unicach.mx/",
-   "en_construccion": true
+   "url": "https://movilidad.unicach.mx/"
   }
  ],
  "buzones": [
