@@ -12,6 +12,7 @@
      El nombre debe coincidir con el de EQUIPO para que el cargo aparezca también en su universidad.
    - ENTREGABLES: número de entregables del proyecto que aparece en la portada; actualizar "total" cuando cambie.
    - MICRO_OBSERVATORIOS: enlace al micro-observatorio de cada universidad, por "institucion".
+     Con "en_construccion": true el enlace se muestra con la nota «en construcción».
      Los que tienen datos cargados en data/observatorios.js también aparecen solos.
    - PRODUCCIÓN: un bloque por publicación:
      {"titulo": "...", "autores": ["Nombre Apellido"], "anio": 2027, "tipo": "Artículo",
@@ -575,6 +576,10 @@ window.COMUNIDAD={
   {
    "institucion": "universidad_autonoma_santo_domingo",
    "url": "https://riudicc-uasd.pages.dev/#observatorio"
+  },
+  {
+   "institucion": "universidad_ciencias_artes_chiapas",
+   "url": "https://movilidad.unicach.mx/"
   }
  ],
  "buzones": [
@@ -806,6 +811,47 @@ window.COMUNIDAD={
    "imagen": "img/menciones/instagram-uda-encuentro.jpg",
    "posicion": "50% 30%",
    "url": "https://www.instagram.com/p/De4a5PhoL-D/"
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-11-14",
+   "url": "https://www.instagram.com/p/DfusUK-CG4M/",
+   "autor": "UPChiapas",
+   "titulo": "Convocatoria de Becas 2026-2027 RIUDICC: primera formación para Ingeniería Ambiental y Sustentabilidad",
+   "imagen": "img/menciones/instagram-upchiapas-convocatoria-becas-riudicc.jpg"
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-01",
+   "url": "https://www.instagram.com/p/Dga5_XAGwYL/",
+   "autor": "Relaciones Internacionales UDA y RIUDICC",
+   "titulo": "La Universidad del Azuay recibe a 36 docentes de Humanidades de la USAC",
+   "imagen": "img/menciones/instagram-uda-visita-usac-humanidades.jpg",
+   "posicion": "center 40%"
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-04",
+   "url": "https://www.instagram.com/p/Dgil0TrJjv3/",
+   "autor": "Relaciones Internacionales UDA",
+   "titulo": "Algo viene en camino: segunda convocatoria de Becas RIUDICC en la UDA",
+   "imagen": "img/menciones/instagram-uda-segunda-convocatoria-becas.jpg"
+  },
+  {
+   "red": "instagram",
+   "fecha": "2026-12-09",
+   "url": "https://www.instagram.com/p/Dgu6pNFkeOr/",
+   "autor": "RIUDICC",
+   "titulo": "La UNICACH visita la Universidad Politécnica de Chiapas",
+   "imagen": "img/menciones/instagram-riudicc-unicach-visita-upchiapas.jpg"
+  },
+  {
+   "red": "facebook",
+   "autor": "UNICACH",
+   "fecha": "2026-12-10",
+   "url": "https://www.facebook.com/Unicach.Press/photos/d41d8cd9/1634996488658918/",
+   "titulo": "Impulsa UNICACH la internacionalización de su comunidad: recibe el paquete de becas RIUDICC 2026-2027",
+   "imagen": "img/menciones/facebook-unicach-entrega-becas.jpg"
   }
  ]
 };

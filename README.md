@@ -84,6 +84,12 @@ Copia una entrada existente, pégala justo después de `window.OFERTAS=[` y camb
  "url": "https://enlace-a-la-publicacion"}
 ```
 
+Mejor siempre con título e imagen: en la columna lateral las tarjetas se ven ordenadas y del mismo tamaño. Si de verdad no hay forma de conseguir la imagen ni el título de una publicación de Instagram, se puede poner solo el enlace con `"embed": true`; el sitio la muestra incrustada, pero ocupa mucho más espacio y se ve distinta del resto, así que conviene cambiarla por una tarjeta en cuanto se pueda.
+
+```json
+{"red": "instagram", "fecha": "AAAA-MM-DD", "url": "https://www.instagram.com/p/CODIGO/", "embed": true}
+```
+
 - En `red` va `linkedin`, `facebook` o `instagram`.
 - Solo se muestran las menciones que tienen título e imagen.
 - La imagen va en `img/menciones/`. Una captura de la publicación sirve.

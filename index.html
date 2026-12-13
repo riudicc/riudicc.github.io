@@ -119,6 +119,7 @@ section.view.active{display:block}
 .mn-list{list-style:none;margin:0;padding:0 8px 0 0;display:grid;align-content:start;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#6cc4ee transparent}
 .mn-list::-webkit-scrollbar{width:8px}.mn-list::-webkit-scrollbar-thumb{background:#6cc4ee;border-radius:8px}.mn-list::-webkit-scrollbar-track{background:color-mix(in srgb,#6cc4ee 18%,transparent);border-radius:8px}
 .mn-list li + li{border-top:1px solid color-mix(in srgb,#6cc4ee 35%,var(--line))}
+.mn-emb{padding:12px 0;display:grid;gap:8px}.mn-emb iframe{width:100%;height:420px;border:0;border-radius:8px;background:#fff;display:block}.mn-emb-facebook iframe{height:520px}
 .mn{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:start;text-decoration:none;color:inherit;padding:12px 0}
 .mn:hover b{color:var(--sky)}
 .mn-img{position:relative;display:block;width:84px;aspect-ratio:4/3;overflow:hidden;background:var(--neutral)}
@@ -1099,6 +1100,14 @@ footer .foot>*+*{border-top:1px solid var(--line);margin-top:18px;padding-top:18
 .foot-bottom .foot-links a{font-weight:500}
 @media (max-width:900px){.foot-cols{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}}
 @media (max-width:700px){.foot-mid{grid-template-columns:1fr}.foot-eu{flex-direction:column-reverse;align-items:flex-start;gap:12px}.foot-logos{gap:14px 22px}}
+/* Becas y convocatorias: botón destacado en la cabecera con el número de convocatorias abiertas */
+header.top nav.main > a.nav-cta{display:inline-flex;align-items:center;gap:7px;margin-left:8px;background:var(--sun);color:#1e1e24;border-radius:999px;padding:7px 14px;font-weight:700;box-shadow:none}
+header.top nav.main > a.nav-cta:hover{background:color-mix(in srgb,var(--sun) 85%,#fff);color:#1e1e24}
+header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e24;box-shadow:inset 0 0 0 2px var(--sun)}
+.nav-cta .cta-n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#1e1e24;color:#fff;font-size:.75rem;font-weight:700}
+.nav-cta .cta-n:empty{display:none}
+@media (min-width:1141px) and (max-width:1400px){header.top nav.main > a.nav-cta{margin-left:4px;padding:7px 10px}}
+@media (max-width:1140px){header.top nav.main > a.nav-cta{margin:8px 0 0;justify-content:center;color:#1e1e24}}
 </style>
 </head>
 <body>
@@ -1145,6 +1154,7 @@ footer .foot>*+*{border-top:1px solid var(--line);margin-top:18px;padding-top:18
         </div>
       </div>
       <a class="top-link" href="#noticias" data-i18n="nav_noticias"></a>
+      <a class="top-link nav-cta" href="#convocatorias"><span data-i18n="nav_convocatorias"></span><b class="cta-n" id="ctaN" aria-hidden="true"></b></a>
     </nav>
     <div class="utils">
       <div class="langdd">
@@ -1733,10 +1743,10 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261121a"></script>
-<script src="data/contenido.js?v=20261202a"></script>
+<script src="data/interfaz.js?v=20261210c"></script>
+<script src="data/contenido.js?v=20261210b"></script>
 <script src="data/ofertas.js?v=20261213"></script>
-<script src="data/comunidad.js?v=20261202a"></script>
+<script src="data/comunidad.js?v=20261210d"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261109f"></script>
 <script src="data/observatorios.js?v=20261109f"></script>
@@ -1878,6 +1888,7 @@ var pintarEstaticos = function(){
   var ln = t("calls_lang_note");
   $("#callsLangNote").hidden = !ln; $("#callsLangNote").textContent = ln;
 };
+var pintarAccesoConvocatorias = function(){ $("#ctaN").textContent = abiertas.length || ""; };
 var pintarInicio = function(){
   var s = tx(D.sitio);
   $("#heroTitle").textContent = s.nombre_largo;
@@ -1907,10 +1918,17 @@ var pintarRed = function(){
   }).join("");
 };
 var NOMBRE_RED = {linkedin: "LinkedIn", facebook: "Facebook", instagram: "Instagram"};
+var codigoIG = function(u){ var r = /instagram\.com\/(?:p|reel)\/([A-Za-z0-9_-]+)/.exec(u || ""); return r ? r[1] : ""; };
+/* Dirección del marco que incrusta la publicación original (Instagram o Facebook) */
+var marcoRed = function(m){
+  if (m.red === "instagram") { var c = codigoIG(m.url); return c ? "https://www.instagram.com/p/" + c + "/embed/" : ""; }
+  if (m.red === "facebook" && /^https:\/\/(www\.)?facebook\.com\//.test(m.url || "")) return "https://www.facebook.com/plugins/post.php?href=" + encodeURIComponent(m.url) + "&show_text=true&width=500";
+  return "";
+};
 var filtroMn = "";
 var pintarMenciones = function(){
-  /* Solo se muestran las menciones con título e imagen: sin ellas no se distinguen */
-  var M = (C.menciones || []).filter(function(m){ return m.titulo && m.imagen; }).sort(function(a, b){ return (b.fecha || "").localeCompare(a.fecha || ""); });
+  /* Se muestran las menciones con título e imagen, y las publicaciones de Instagram incrustadas ("embed": true) */
+  var M = (C.menciones || []).filter(function(m){ return (m.titulo && m.imagen) || (m.embed && marcoRed(m)); }).sort(function(a, b){ return (b.fecha || "").localeCompare(a.fecha || ""); });
   $("#menciones").hidden = !M.length;
   var redes = ["linkedin", "facebook", "instagram"].filter(function(r){ return M.some(function(m){ return m.red === r; }); });
   if (filtroMn && redes.indexOf(filtroMn) < 0) filtroMn = "";
@@ -1919,6 +1937,11 @@ var pintarMenciones = function(){
     redes.map(function(r){ return '<button type="button" data-r="' + r + '" aria-pressed="' + (filtroMn === r) + '" title="' + esc(NOMBRE_RED[r]) + '" aria-label="' + esc(NOMBRE_RED[r]) + '"><span class="mn-ico mn-' + r + '">' + ICONO_RED[r] + '</span><span class="mn-n">' + M.filter(function(m){ return m.red === r; }).length + '</span></button>'; }).join("");
   $("#mnList").innerHTML = M.filter(function(m){ return !filtroMn || m.red === filtroMn; }).map(function(m){
     var red = NOMBRE_RED[m.red] || m.red;
+    if (!(m.titulo && m.imagen)) {
+      /* Publicación incrustada: Instagram muestra la foto y la cuenta; el enlace funciona aunque el marco no cargue */
+      return '<li class="mn-emb mn-emb-' + esc(m.red) + '"><iframe src="' + esc(marcoRed(m)) + '" title="' + esc(red + (m.fecha ? " · " + fecha(m.fecha, true) : "")) + '" loading="lazy" scrolling="no" allowtransparency="true"></iframe>' +
+        '<a class="mn-go" href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(t("mn_view")) + ' ' + esc(red) + ' ↗</a></li>';
+    }
     return '<li><a class="mn" href="' + esc(m.url) + '" target="_blank" rel="noopener"><span class="mn-img"><img src="' + esc(m.imagen) + '" alt="" loading="lazy"' + (m.posicion ? ' style="object-position:' + esc(m.posicion) + '"' : '') + '><span class="mn-ico mn-' + esc(m.red) + '">' + (ICONO_RED[m.red] || '') + '</span></span>' +
       '<span class="mn-body"><span class="small muted">' + esc([m.autor, m.fecha ? fecha(m.fecha, true) : ""].filter(Boolean).join(" · ")) + '</span>' +
       '<b>' + esc(m.titulo) + '</b><span class="mn-go">' + esc(t("mn_view")) + ' ' + esc(red) + ' ↗</span></span></a></li>';
@@ -2210,7 +2233,7 @@ var pintarGuia = function(){
 };
 $("#guToc").addEventListener("click", function(e){ var a = e.target.closest("a[data-sec]"); if (!a) return; e.preventDefault(); var el = document.getElementById(a.getAttribute("data-sec")); if (el) el.scrollIntoView({behavior: "smooth", block: "start"}); });
 var pintarTodo = function(){
-  pintarEstaticos(); pintarInicio(); pintarRed(); pintarNoticias(); pintarFiltrosConv(); pintarConvocatorias();
+  pintarEstaticos(); pintarAccesoConvocatorias(); pintarInicio(); pintarRed(); pintarNoticias(); pintarFiltrosConv(); pintarConvocatorias();
   pintarObservatorio(); pintarComunidad(); pintarFicha(); pintarSostenibilidad(); pintarProduccion(); pintarBlog(); pintarContacto(); pintarPrivacidad(); pintarServicios(); pintarImpacto(); pintarAsistente(); pintarInclusion(); pintarGuia(); pintarCreditos();
   aplicarTema(); pintarGlobo(); pintarMovilidad(); mostrar(true);
 };
@@ -2299,7 +2322,7 @@ var microObs = function(slug){
   var m = (C.micro_observatorios || []).filter(function(x){ return x.institucion === slug; })[0];
   var o = (window.OBSERVATORIOS || []).filter(function(x){ return x.institucion === slug; })[0];
   if (!m && !o) return null;
-  return {url: (m && m.url) || (o && o.url) || "", aqui: !!o};
+  return {url: (m && m.url) || (o && o.url) || "", aqui: !!o, obras: !!(m && m.en_construccion)};
 };
 var personaHTML = function(p){
   var cargo = (p.cargo && (p.cargo[lang] || p.cargo.es)) || "";
@@ -2452,12 +2475,12 @@ var pintarContacto = function(){
       buzonesHTML(i.slug) +
       (gente.length ? '<ul class="ct-people">' + gente.map(personaBreve).join("") + '</ul>' : '<p class="small muted" style="margin-top:8px">' + esc(t("eq_empty")) + '</p>') +
       '<div class="links">' + (i.web ? '<a href="' + esc(i.web) + '" target="_blank" rel="noopener">' + esc(t("website")) + '</a>' : '') +
-      (mo ? '<a href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(t("ct_micro")) + ' ↗</a>' : '<span class="muted" style="font-weight:400">' + esc(t("ct_micro_soon")) + '</span>') + '</div></div></div>';
+      (mo ? '<a href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(t(mo.obras ? "ct_micro_wip" : "ct_micro")) + ' ↗</a>' : '<span class="muted" style="font-weight:400">' + esc(t("ct_micro_soon")) + '</span>') + '</div></div></div>';
   }).join("");
   $("#mxList").innerHTML = instituciones.filter(function(i){ return i.tipo === "universidad"; }).map(function(i){
     var x = tx(i), mo = microObs(i.slug);
     return '<li' + (mo ? ' class="on"' : '') + '><span class="mx-name"><b>' + esc(x.shortName || x.name) + '</b><span class="small muted">' + esc(x.name) + ' · ' + esc(nombrePais(i.paisCode, i.pais)) + '</span></span>' +
-      (mo ? '<span class="mx-act">' + '<a class="btn ghost" href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(t("mx_open")) + ' ↗</a></span>'
+      (mo ? '<span class="mx-act">' + '<a class="btn ghost" href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(t("mx_open")) + ' ↗</a>' + (mo.obras ? ' <span class="small muted">' + esc(t("mx_wip")) + '</span>' : '') + '</span>'
           : '<span class="small muted">' + esc(t("mx_soon")) + '</span>') + '</li>';
   }).join("");
 };

@@ -728,8 +728,210 @@ window.RIUDICC={
  ],
  "noticias": [
   {
+   "slug": "unicach-recibe-paquete-becas-riudicc-2026-2027",
+   "fecha": "2026-12-10",
+   "pais": "México",
+   "paisCode": "MX",
+   "ciudad": "Chiapa de Corzo",
+   "tags": [
+    "becas",
+    "internacionalización en casa",
+    "formación en línea",
+    "unicach",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/unicach-entrega-becas-riudicc-2026.jpg",
+     "alt": "La rectora de la UNICACH, Fanny López Jiménez, sostiene el cartel de la entrega de becas RIUDICC 2026-2027, rodeada de directivos y del equipo RIUDICC, en una sala de juntas con el escudo de la universidad."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_ciencias_artes_chiapas"
+   ],
+   "fuente": {
+    "nombre": "UNICACH",
+    "autor": "Facebook",
+    "url": "https://www.facebook.com/Unicach.Press/posts/pfbid02kWCdm81H5Hz77uR5GBuuFUdtVZkZ1fuULtRX7ncMBkX9LLAwdjM5ugzoL8Th1cvBl"
+   },
+   "textos": {
+    "es": {
+     "title": "La UNICACH recibe el paquete de becas RIUDICC 2026-2027 para su comunidad",
+     "contentDescription": "La rectora Fanny López Jiménez recibió las becas y licencias de formación en línea que RIUDICC pone al alcance de estudiantes, docentes y personal administrativo de la UNICACH.",
+     "content": "<p>La Universidad de Ciencias y Artes de Chiapas (UNICACH) recibió de forma simbólica el paquete de becas 2026-2027 de RIUDICC, junto con licencias de herramientas tecnológicas para el desarrollo académico. Elizabeth Céspedes Ochoa, representante de la universidad ante la red, hizo la entrega a la rectora, Fanny López Jiménez, en el marco de la estrategia «UNICACH sin Fronteras: Talento Universitario con Proyección Global 2026-2027».</p><p>La rectora señaló que la internacionalización debe ser un proceso integral, transversal e inclusivo, que acerque la formación y la cooperación internacional a toda la comunidad universitaria. Destacó que las iniciativas de RIUDICC, red a la que la UNICACH se integró en 2025, ayudan a democratizar el acceso a experiencias formativas de vanguardia.</p><p>Las becas, financiadas por RIUDICC, se asignarán a través de la Coordinación de Relaciones Interinstitucionales e Internacionalización. Permitirán a estudiantes, docentes y personal administrativo tomar cursos de instituciones de reconocimiento mundial y obtener certificaciones internacionales. El coordinador, Saúl Zenteno Bueno, recordó que RIUDICC nace de un proyecto cofinanciado por la Unión Europea a través de Erasmus+ y coordinado por la Universidad Complutense de Madrid, e invitó a la comunidad a estar pendiente de la convocatoria.</p><p>Durante el encuentro también se presentó el micrositio de RIUDICC en la UNICACH, que dará visibilidad a la internacionalización de la universidad.</p>"
+    },
+    "en": {
+     "title": "UNICACH receives the RIUDICC 2026-2027 scholarship package for its community",
+     "contentDescription": "Rector Fanny López Jiménez received the online training scholarships and licences that RIUDICC makes available to UNICACH students, teaching staff and administrative staff.",
+     "content": "<p>The Universidad de Ciencias y Artes de Chiapas (UNICACH) symbolically received the RIUDICC 2026-2027 scholarship package, together with licences for technology tools for academic development. Elizabeth Céspedes Ochoa, the university's representative in the network, handed it over to the rector, Fanny López Jiménez, as part of the strategy “UNICACH without Borders: University Talent with a Global Outlook 2026-2027”.</p><p>The rector said that internationalisation must be a comprehensive, cross-cutting and inclusive process that brings international training and cooperation to the whole university community. She stressed that the initiatives of RIUDICC, the network UNICACH joined in 2025, help democratise access to cutting-edge learning experiences.</p><p>The scholarships, funded by RIUDICC, will be awarded through the Office for Inter-institutional Relations and Internationalisation. They will allow students, teaching staff and administrative staff to take courses from world-renowned institutions and earn international certificates. The office's coordinator, Saúl Zenteno Bueno, recalled that RIUDICC comes from a project co-funded by the European Union through Erasmus+ and coordinated by the Complutense University of Madrid, and invited the community to watch for the call.</p><p>The meeting also presented RIUDICC's microsite at UNICACH, which will showcase the university's internationalisation.</p>"
+    },
+    "it": {
+     "title": "L'UNICACH riceve il pacchetto di borse RIUDICC 2026-2027 per la sua comunità",
+     "contentDescription": "La rettrice Fanny López Jiménez ha ricevuto le borse e le licenze di formazione online che RIUDICC mette a disposizione di studenti, docenti e personale amministrativo dell'UNICACH.",
+     "content": "<p>L'Universidad de Ciencias y Artes de Chiapas (UNICACH) ha ricevuto simbolicamente il pacchetto di borse 2026-2027 di RIUDICC, insieme a licenze di strumenti tecnologici per lo sviluppo accademico. Elizabeth Céspedes Ochoa, rappresentante dell'università nella rete, lo ha consegnato alla rettrice Fanny López Jiménez, nell'ambito della strategia «UNICACH senza frontiere: talento universitario con proiezione globale 2026-2027».</p><p>La rettrice ha sottolineato che l'internazionalizzazione deve essere un processo integrale, trasversale e inclusivo, che avvicini la formazione e la cooperazione internazionale a tutta la comunità universitaria. Ha ricordato che le iniziative di RIUDICC, rete a cui l'UNICACH ha aderito nel 2025, aiutano a democratizzare l'accesso a esperienze formative d'avanguardia.</p><p>Le borse, finanziate da RIUDICC, saranno assegnate dal Coordinamento delle Relazioni interistituzionali e dell'Internazionalizzazione. Permetteranno a studenti, docenti e personale amministrativo di seguire corsi di istituzioni di fama mondiale e ottenere certificazioni internazionali. Il coordinatore, Saúl Zenteno Bueno, ha ricordato che RIUDICC nasce da un progetto cofinanziato dall'Unione europea tramite Erasmus+ e coordinato dall'Università Complutense di Madrid, e ha invitato la comunità a seguire il bando.</p><p>Durante l'incontro è stato presentato anche il microsito di RIUDICC all'UNICACH, che darà visibilità all'internazionalizzazione dell'università.</p>"
+    },
+    "fr": {
+     "title": "L'UNICACH reçoit le lot de bourses RIUDICC 2026-2027 pour sa communauté",
+     "contentDescription": "La rectrice Fanny López Jiménez a reçu les bourses et licences de formation en ligne que RIUDICC met à la disposition des étudiants, des enseignants et du personnel administratif de l'UNICACH.",
+     "content": "<p>L'Universidad de Ciencias y Artes de Chiapas (UNICACH) a reçu symboliquement le lot de bourses 2026-2027 de RIUDICC, ainsi que des licences d'outils technologiques pour le développement académique. Elizabeth Céspedes Ochoa, représentante de l'université au sein du réseau, l'a remis à la rectrice, Fanny López Jiménez, dans le cadre de la stratégie « UNICACH sans frontières : talent universitaire à portée mondiale 2026-2027 ».</p><p>La rectrice a souligné que l'internationalisation doit être un processus global, transversal et inclusif, qui rapproche la formation et la coopération internationales de toute la communauté universitaire. Elle a rappelé que les initiatives de RIUDICC, réseau que l'UNICACH a rejoint en 2025, contribuent à démocratiser l'accès à des expériences de formation de pointe.</p><p>Les bourses, financées par RIUDICC, seront attribuées par la Coordination des relations interinstitutionnelles et de l'internationalisation. Elles permettront aux étudiants, aux enseignants et au personnel administratif de suivre des cours d'institutions de renommée mondiale et d'obtenir des certifications internationales. Le coordinateur, Saúl Zenteno Bueno, a rappelé que RIUDICC est issu d'un projet cofinancé par l'Union européenne dans le cadre d'Erasmus+ et coordonné par l'Université Complutense de Madrid, et a invité la communauté à suivre l'appel.</p><p>La rencontre a aussi été l'occasion de présenter le microsite de RIUDICC à l'UNICACH, qui donnera de la visibilité à l'internationalisation de l'université.</p>"
+    }
+   }
+  },
+  {
+   "slug": "unicach-visita-universidad-politecnica-chiapas",
+   "fecha": "2026-12-08",
+   "pais": "México",
+   "paisCode": "MX",
+   "ciudad": "Suchiapa",
+   "tags": [
+    "cooperación interinstitucional",
+    "visita institucional",
+    "unicach",
+    "upchiapas",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/unicach-visita-upchiapas-1.jpg",
+     "alt": "Cinco integrantes de la UNICACH y de la UPChiapas posan juntos frente a la sala de juntas de la Universidad Politécnica de Chiapas."
+    },
+    {
+     "url": "img/noticias/unicach-visita-upchiapas-2.jpg",
+     "alt": "Reunión de trabajo alrededor de una mesa redonda en una oficina de la UPChiapas, con estantes de archivadores y un pequeño árbol de Navidad."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_ciencias_artes_chiapas",
+    "universidad_politecnica_chiapas"
+   ],
+   "fuente": {
+    "nombre": "RIUDICC",
+    "autor": "Instagram",
+    "url": "https://www.instagram.com/p/Dgu6pNFkeOr/"
+   },
+   "textos": {
+    "es": {
+     "title": "La UNICACH visita la Universidad Politécnica de Chiapas para estrechar la colaboración en RIUDICC",
+     "contentDescription": "Ramiro Cortés Pon y Hugo Rojas, de la UNICACH, se reunieron con el equipo de la UPChiapas para reforzar la vinculación entre las dos universidades chiapanecas de la red.",
+     "content": "<p>Ramiro Cortés Pon y Hugo Rojas, de la Universidad de Ciencias y Artes de Chiapas (UNICACH), visitaron las instalaciones de la Universidad Politécnica de Chiapas (UPChiapas), donde se reunieron con el equipo del Departamento de Egresados y Emprendimiento Universitario.</p><p>Claudia Madariaga, jefa de ese departamento, destacó que alianzas como esta fortalecen la vinculación interinstitucional en beneficio de la comunidad universitaria y de los sectores con los que ambas universidades trabajan a diario a través de RIUDICC, también en torno a la tecnología para el buen vivir.</p><p>Las dos universidades son socias de RIUDICC en México. Encuentros como este muestran que la red también se construye de cerca, entre instituciones vecinas que comparten retos y avanzan juntas.</p>"
+    },
+    "en": {
+     "title": "UNICACH visits the Polytechnic University of Chiapas to strengthen collaboration within RIUDICC",
+     "contentDescription": "Ramiro Cortés Pon and Hugo Rojas, from UNICACH, met the UPChiapas team to strengthen ties between the network's two universities in Chiapas.",
+     "content": "<p>Ramiro Cortés Pon and Hugo Rojas, from the Universidad de Ciencias y Artes de Chiapas (UNICACH), visited the Polytechnic University of Chiapas (UPChiapas), where they met the team of the Department of Alumni and University Entrepreneurship.</p><p>Claudia Madariaga, head of the department, said that partnerships like this strengthen inter-institutional ties for the benefit of the university community and of the sectors both universities work with every day through RIUDICC, including technology for good living (buen vivir).</p><p>Both universities are RIUDICC partners in Mexico. Meetings like this show that the network is also built close to home, between neighbouring institutions that share challenges and move forward together.</p>"
+    },
+    "it": {
+     "title": "L'UNICACH visita l'Universidad Politécnica de Chiapas per rafforzare la collaborazione in RIUDICC",
+     "contentDescription": "Ramiro Cortés Pon e Hugo Rojas, dell'UNICACH, hanno incontrato il gruppo dell'UPChiapas per rafforzare il legame tra le due università della rete in Chiapas.",
+     "content": "<p>Ramiro Cortés Pon e Hugo Rojas, dell'Universidad de Ciencias y Artes de Chiapas (UNICACH), hanno visitato l'Universidad Politécnica de Chiapas (UPChiapas), dove hanno incontrato il gruppo del Dipartimento Laureati e Imprenditorialità universitaria.</p><p>Claudia Madariaga, responsabile del dipartimento, ha sottolineato che alleanze come questa rafforzano il legame interistituzionale a beneficio della comunità universitaria e dei settori con cui entrambe le università lavorano ogni giorno attraverso RIUDICC, anche nell'ambito della tecnologia per il buen vivir.</p><p>Le due università sono partner di RIUDICC in Messico. Incontri come questo mostrano che la rete si costruisce anche da vicino, tra istituzioni vicine che condividono sfide e avanzano insieme.</p>"
+    },
+    "fr": {
+     "title": "L'UNICACH rend visite à l'Universidad Politécnica de Chiapas pour renforcer la collaboration au sein de RIUDICC",
+     "contentDescription": "Ramiro Cortés Pon et Hugo Rojas, de l'UNICACH, ont rencontré l'équipe de l'UPChiapas pour renforcer les liens entre les deux universités du réseau au Chiapas.",
+     "content": "<p>Ramiro Cortés Pon et Hugo Rojas, de l'Universidad de Ciencias y Artes de Chiapas (UNICACH), ont visité l'Universidad Politécnica de Chiapas (UPChiapas), où ils ont rencontré l'équipe du Département des diplômés et de l'entrepreneuriat universitaire.</p><p>Claudia Madariaga, cheffe du département, a souligné que de tels partenariats renforcent les liens interinstitutionnels au bénéfice de la communauté universitaire et des secteurs avec lesquels les deux universités travaillent chaque jour grâce à RIUDICC, notamment autour de la technologie au service du bien-vivre.</p><p>Les deux universités sont partenaires de RIUDICC au Mexique. Ce type de rencontre montre que le réseau se construit aussi de près, entre institutions voisines qui partagent des défis et avancent ensemble.</p>"
+    }
+   }
+  },
+  {
+   "slug": "unicach-becas-coursera-2026-2027",
+   "fecha": "2026-12-10",
+   "pais": "México",
+   "paisCode": "MX",
+   "ciudad": "Tuxtla Gutiérrez",
+   "tags": [
+    "becas",
+    "coursera",
+    "internacionalización en casa",
+    "formación en línea",
+    "unicach",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/unicach-becas-coursera-2026.jpg",
+     "alt": "Cartel de la Convocatoria de Becas 2026-2027 de la UNICACH y RIUDICC para cursos en Coursera, con fotos de estudiantes en el campus, de un estudiante frente a una computadora y de un grupo junto al letrero de Bogotá."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_ciencias_artes_chiapas"
+   ],
+   "textos": {
+    "es": {
+     "title": "La UNICACH ofrece becas completas en Coursera a su comunidad, de la mano de RIUDICC",
+     "contentDescription": "La UNICACH abrió su convocatoria de becas 2026-2027 para que estudiantes, docentes y personal administrativo accedan, con beca completa, a cursos internacionales en Coursera.",
+     "content": "<p>La Universidad Autónoma de Ciencias y Artes de Chiapas (UNICACH) abrió su Convocatoria de Becas 2026-2027, que permite a su comunidad acceder a cursos internacionales a través de la plataforma Coursera con una beca completa. La iniciativa forma parte del proyecto RIUDICC, financiado por la Unión Europea.</p><p>La convocatoria está dirigida a estudiantes, personal docente y personal administrativo de la UNICACH. Quienes participen podrán cursar programas de instituciones internacionales y obtener certificaciones e insignias complementarias que fortalezcan su perfil académico y profesional.</p><p>Las personas interesadas pueden pedir información en la Coordinación de Relaciones Interinstitucionales e Internacionalización de la UNICACH (<a href=\"mailto:saul.zenteno@unicach.mx\">saul.zenteno@unicach.mx</a> y <a href=\"mailto:dorian.ruiz@unicach.mx\">dorian.ruiz@unicach.mx</a>). Con iniciativas como esta, los resultados de RIUDICC empiezan a llegar a las aulas: la red abre oportunidades de formación internacional sin necesidad de salir del país.</p>"
+    },
+    "en": {
+     "title": "UNICACH offers its community full scholarships on Coursera, with RIUDICC",
+     "contentDescription": "UNICACH has opened its 2026-2027 scholarship call so that students, teaching staff and administrative staff can take international courses on Coursera with a full scholarship.",
+     "content": "<p>The Universidad Autónoma de Ciencias y Artes de Chiapas (UNICACH) has opened its 2026-2027 Scholarship Call, which gives its community access to international courses on the Coursera platform with a full scholarship. The initiative is part of the RIUDICC project, funded by the European Union.</p><p>The call is open to UNICACH students, teaching staff and administrative staff. Participants will be able to take programmes from international institutions and earn certificates and complementary badges that strengthen their academic and professional profile.</p><p>Those interested can request information from UNICACH's Office of Inter-institutional Relations and Internationalisation (<a href=\"mailto:saul.zenteno@unicach.mx\">saul.zenteno@unicach.mx</a> and <a href=\"mailto:dorian.ruiz@unicach.mx\">dorian.ruiz@unicach.mx</a>). With initiatives like this, RIUDICC's results are starting to reach the classroom: the network opens up international training opportunities without having to leave the country.</p>"
+    },
+    "it": {
+     "title": "L'UNICACH offre alla sua comunità borse di studio complete su Coursera, insieme a RIUDICC",
+     "contentDescription": "L'UNICACH ha aperto il bando di borse di studio 2026-2027 affinché studenti, docenti e personale amministrativo possano seguire corsi internazionali su Coursera con una borsa completa.",
+     "content": "<p>L'Universidad Autónoma de Ciencias y Artes de Chiapas (UNICACH) ha aperto il Bando di Borse di Studio 2026-2027, che permette alla sua comunità di accedere a corsi internazionali sulla piattaforma Coursera con una borsa di studio completa. L'iniziativa fa parte del progetto RIUDICC, finanziato dall'Unione europea.</p><p>Il bando è rivolto a studenti, personale docente e personale amministrativo dell'UNICACH. I partecipanti potranno seguire programmi di istituzioni internazionali e ottenere certificazioni e badge complementari che rafforzano il loro profilo accademico e professionale.</p><p>Gli interessati possono chiedere informazioni al Coordinamento delle Relazioni Interistituzionali e dell'Internazionalizzazione dell'UNICACH (<a href=\"mailto:saul.zenteno@unicach.mx\">saul.zenteno@unicach.mx</a> e <a href=\"mailto:dorian.ruiz@unicach.mx\">dorian.ruiz@unicach.mx</a>). Con iniziative come questa, i risultati di RIUDICC iniziano ad arrivare nelle aule: la rete apre opportunità di formazione internazionale senza dover lasciare il proprio paese.</p>"
+    },
+    "fr": {
+     "title": "L'UNICACH offre à sa communauté des bourses complètes sur Coursera, avec RIUDICC",
+     "contentDescription": "L'UNICACH a ouvert son appel à bourses 2026-2027 pour que les étudiants, les enseignants et le personnel administratif suivent des cours internationaux sur Coursera grâce à une bourse complète.",
+     "content": "<p>L'Universidad Autónoma de Ciencias y Artes de Chiapas (UNICACH) a ouvert son Appel à bourses 2026-2027, qui permet à sa communauté d'accéder à des cours internationaux sur la plateforme Coursera grâce à une bourse complète. L'initiative fait partie du projet RIUDICC, financé par l'Union européenne.</p><p>L'appel s'adresse aux étudiants, au personnel enseignant et au personnel administratif de l'UNICACH. Les participants pourront suivre des programmes d'institutions internationales et obtenir des certifications et des badges complémentaires qui renforcent leur profil académique et professionnel.</p><p>Les personnes intéressées peuvent se renseigner auprès de la Coordination des relations interinstitutionnelles et de l'internationalisation de l'UNICACH (<a href=\"mailto:saul.zenteno@unicach.mx\">saul.zenteno@unicach.mx</a> et <a href=\"mailto:dorian.ruiz@unicach.mx\">dorian.ruiz@unicach.mx</a>). Avec des initiatives comme celle-ci, les résultats de RIUDICC commencent à arriver dans les salles de classe : le réseau ouvre des possibilités de formation internationale sans avoir à quitter le pays.</p>"
+    }
+   }
+  },
+  {
+   "slug": "upchiapas-becas-coursera-ia-generativa-docentes-2026",
+   "fecha": "2026-12-10",
+   "pais": "México",
+   "paisCode": "MX",
+   "ciudad": "Suchiapa",
+   "tags": [
+    "becas",
+    "coursera",
+    "internacionalización en casa",
+    "inteligencia artificial",
+    "formación docente",
+    "upchiapas",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/upchiapas-becas-coursera-ia-docentes-2026.jpg",
+     "alt": "Cartel de la Convocatoria de Becas 2026-2027 RIUDICC del Departamento de Internacionalización de la UPChiapas, con CognosOnline y Coursera, para el curso «Inteligencia Artificial Generativa para Docentes» de la Universidad Anáhuac."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_politecnica_chiapas"
+   ],
+   "textos": {
+    "es": {
+     "title": "La UPChiapas abre becas para el curso «Inteligencia Artificial Generativa para Docentes»",
+     "contentDescription": "El Departamento de Internacionalización de la UPChiapas ofrece, dentro de la convocatoria de becas RIUDICC 2026-2027, un curso en línea de la Universidad Anáhuac para su profesorado de tiempo completo.",
+     "content": "<p>El Departamento de Internacionalización de la Universidad Politécnica de Chiapas (UPChiapas) abrió la Convocatoria de Becas 2026-2027 de RIUDICC, bajo el lema «Internacionalización en casa: experiencias que nos acercan». La convocatoria se ofrece junto con CognosOnline y Coursera.</p><p>La oferta incluye el curso en línea «Inteligencia Artificial Generativa para Docentes», de la Universidad Anáhuac, dirigido a docentes de tiempo completo. La convocatoria está vigente del 5 de diciembre de 2026 al 5 de enero de 2027. Para más información se puede escribir a <a href=\"mailto:cmadariaga@upchiapas.edu.mx\">cmadariaga@upchiapas.edu.mx</a>.</p><p>La internacionalización en casa es una de las líneas de trabajo de RIUDICC, proyecto cofinanciado por la Unión Europea: lleva la formación internacional a quienes no pueden viajar, para que más personas de la comunidad universitaria se beneficien de la red.</p>"
+    },
+    "en": {
+     "title": "UPChiapas opens scholarships for the course “Generative Artificial Intelligence for Teachers”",
+     "contentDescription": "As part of the RIUDICC 2026-2027 scholarship call, the UPChiapas Department of Internationalisation is offering an online course from Universidad Anáhuac to its full-time teaching staff.",
+     "content": "<p>The Department of Internationalisation of the Universidad Politécnica de Chiapas (UPChiapas) has opened the RIUDICC 2026-2027 Scholarship Call under the motto “Internationalisation at home: experiences that bring us closer”. The call is offered together with CognosOnline and Coursera.</p><p>The offer includes the online course “Generative Artificial Intelligence for Teachers” by Universidad Anáhuac, aimed at full-time teaching staff. The call is open from 5 December 2026 to 5 January 2027. For more information, write to <a href=\"mailto:cmadariaga@upchiapas.edu.mx\">cmadariaga@upchiapas.edu.mx</a>.</p><p>Internationalisation at home is one of the lines of work of RIUDICC, a project co-funded by the European Union: it brings international training to those who cannot travel, so that more members of the university community benefit from the network.</p>"
+    },
+    "it": {
+     "title": "L'UPChiapas apre borse di studio per il corso «Intelligenza artificiale generativa per docenti»",
+     "contentDescription": "Nell'ambito del bando di borse RIUDICC 2026-2027, il Dipartimento di Internazionalizzazione dell'UPChiapas offre un corso online dell'Universidad Anáhuac ai suoi docenti a tempo pieno.",
+     "content": "<p>Il Dipartimento di Internazionalizzazione dell'Universidad Politécnica de Chiapas (UPChiapas) ha aperto il Bando di Borse di Studio 2026-2027 di RIUDICC, con il motto «Internazionalizzazione a casa: esperienze che ci avvicinano». Il bando è offerto insieme a CognosOnline e Coursera.</p><p>L'offerta comprende il corso online «Intelligenza artificiale generativa per docenti» dell'Universidad Anáhuac, rivolto ai docenti a tempo pieno. Il bando è aperto dal 5 dicembre 2026 al 5 gennaio 2027. Per maggiori informazioni si può scrivere a <a href=\"mailto:cmadariaga@upchiapas.edu.mx\">cmadariaga@upchiapas.edu.mx</a>.</p><p>L'internazionalizzazione a casa è una delle linee di lavoro di RIUDICC, progetto cofinanziato dall'Unione europea: porta la formazione internazionale a chi non può viaggiare, affinché più persone della comunità universitaria beneficino della rete.</p>"
+    },
+    "fr": {
+     "title": "L'UPChiapas ouvre des bourses pour le cours « Intelligence artificielle générative pour les enseignants »",
+     "contentDescription": "Dans le cadre de l'appel à bourses RIUDICC 2026-2027, le Département d'internationalisation de l'UPChiapas propose un cours en ligne de l'Universidad Anáhuac à ses enseignants à temps plein.",
+     "content": "<p>Le Département d'internationalisation de l'Universidad Politécnica de Chiapas (UPChiapas) a ouvert l'Appel à bourses 2026-2027 de RIUDICC, sous la devise « L'internationalisation à domicile : des expériences qui nous rapprochent ». L'appel est proposé avec CognosOnline et Coursera.</p><p>L'offre comprend le cours en ligne « Intelligence artificielle générative pour les enseignants » de l'Universidad Anáhuac, destiné aux enseignants à temps plein. L'appel est ouvert du 5 décembre 2026 au 5 janvier 2027. Pour plus d'informations, écrire à <a href=\"mailto:cmadariaga@upchiapas.edu.mx\">cmadariaga@upchiapas.edu.mx</a>.</p><p>L'internationalisation à domicile est l'un des axes de travail de RIUDICC, projet cofinancé par l'Union européenne : elle apporte la formation internationale à celles et ceux qui ne peuvent pas voyager, afin que davantage de membres de la communauté universitaire profitent du réseau.</p>"
+    }
+   }
+  },
+  {
    "slug": "usac-humanidades-visita-universidad-del-azuay",
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-01",
    "pais": "Ecuador",
    "paisCode": "EC",
    "ciudad": "Cuenca",
@@ -765,22 +967,64 @@ window.RIUDICC={
     "es": {
      "title": "Profesores de Humanidades de la USAC visitan la Universidad del Azuay",
      "contentDescription": "Una delegación de la Facultad de Humanidades de la Universidad de San Carlos de Guatemala fue recibida en la Universidad del Azuay, en Cuenca, y exploró una colaboración en el área de inglés y carreras afines.",
-     "content": "<p>Una delegación de profesores de la Facultad de Humanidades de la Universidad de San Carlos de Guatemala (USAC) fue recibida en la Universidad del Azuay (UDA), en Cuenca, Ecuador. Durante la visita, ambos equipos compartieron experiencias en una agenda organizada por la universidad anfitriona.</p><p>Desde la USAC se agradeció a la UDA, en especial a Marcelo Calle, director de Relaciones Internacionales, a Genoveva Malo y a Sofía Cordero, y a todo el personal que hizo posible la agenda. Según informaron los participantes, hay interés en establecer una colaboración específica en el área de inglés y en otras carreras afines.</p><p>Ambas universidades forman parte de RIUDICC. Encuentros como este muestran cómo la red abre nuevas sinergias entre sus instituciones.</p>"
+     "content": "<p>Una delegación de 36 docentes de la Facultad de Humanidades de la Universidad de San Carlos de Guatemala (USAC) fue recibida en la Universidad del Azuay (UDA), en Cuenca, Ecuador. Durante la visita, ambos equipos compartieron experiencias en una agenda organizada por la universidad anfitriona.</p><p>Desde la USAC se agradeció a la UDA, en especial a Marcelo Calle, director de Relaciones Internacionales, a la vicerrectora académica, Genoveva Malo, y a Sofía Cordero, y a todo el personal que hizo posible la agenda. Según informaron los participantes, hay interés en establecer una colaboración específica en el área de inglés y en otras carreras afines.</p><p>Ambas universidades forman parte de RIUDICC. Encuentros como este muestran cómo la red abre nuevas sinergias entre sus instituciones.</p>"
     },
     "en": {
      "title": "USAC Humanities faculty visit the Universidad del Azuay",
      "contentDescription": "A delegation from the Faculty of Humanities of the Universidad de San Carlos de Guatemala was welcomed at the Universidad del Azuay in Cuenca and explored a collaboration in English and related programmes.",
-     "content": "<p>A delegation of lecturers from the Faculty of Humanities of the Universidad de San Carlos de Guatemala (USAC) was welcomed at the Universidad del Azuay (UDA) in Cuenca, Ecuador. During the visit, both teams shared experiences through an agenda organised by the host university.</p><p>USAC thanked UDA, especially Marcelo Calle, Director of International Relations, Genoveva Malo and Sofía Cordero, and all the staff who made the agenda possible. According to the participants, there is interest in establishing a specific collaboration in English and other related programmes.</p><p>Both universities are members of RIUDICC. Meetings like this show how the network opens up new synergies among its institutions.</p>"
+     "content": "<p>A delegation of 36 lecturers from the Faculty of Humanities of the Universidad de San Carlos de Guatemala (USAC) was welcomed at the Universidad del Azuay (UDA) in Cuenca, Ecuador. During the visit, both teams shared experiences through an agenda organised by the host university.</p><p>USAC thanked UDA, especially Marcelo Calle, Director of International Relations, Academic Vice-Rector Genoveva Malo and Sofía Cordero, and all the staff who made the agenda possible. According to the participants, there is interest in establishing a specific collaboration in English and other related programmes.</p><p>Both universities are members of RIUDICC. Meetings like this show how the network opens up new synergies among its institutions.</p>"
     },
     "it": {
      "title": "Docenti di Scienze umane della USAC in visita all'Universidad del Azuay",
      "contentDescription": "Una delegazione della Facoltà di Scienze umane dell'Universidad de San Carlos de Guatemala è stata accolta all'Universidad del Azuay, a Cuenca, e ha esplorato una collaborazione nell'area dell'inglese e dei corsi affini.",
-     "content": "<p>Una delegazione di docenti della Facoltà di Scienze umane dell'Universidad de San Carlos de Guatemala (USAC) è stata accolta all'Universidad del Azuay (UDA), a Cuenca, in Ecuador. Durante la visita, i due gruppi hanno condiviso esperienze in un programma organizzato dall'università ospitante.</p><p>La USAC ha ringraziato la UDA, in particolare Marcelo Calle, direttore delle Relazioni internazionali, Genoveva Malo e Sofía Cordero, e tutto il personale che ha reso possibile il programma. Secondo i partecipanti, c'è interesse a stabilire una collaborazione specifica nell'area dell'inglese e in altri corsi affini.</p><p>Entrambe le università fanno parte di RIUDICC. Incontri come questo mostrano come la rete apra nuove sinergie tra le sue istituzioni.</p>"
+     "content": "<p>Una delegazione di 36 docenti della Facoltà di Scienze umane dell'Universidad de San Carlos de Guatemala (USAC) è stata accolta all'Universidad del Azuay (UDA), a Cuenca, in Ecuador. Durante la visita, i due gruppi hanno condiviso esperienze in un programma organizzato dall'università ospitante.</p><p>La USAC ha ringraziato la UDA, in particolare Marcelo Calle, direttore delle Relazioni internazionali, la prorettrice accademica Genoveva Malo e Sofía Cordero, e tutto il personale che ha reso possibile il programma. Secondo i partecipanti, c'è interesse a stabilire una collaborazione specifica nell'area dell'inglese e in altri corsi affini.</p><p>Entrambe le università fanno parte di RIUDICC. Incontri come questo mostrano come la rete apra nuove sinergie tra le sue istituzioni.</p>"
     },
     "fr": {
      "title": "Des enseignants de Lettres et sciences humaines de l'USAC en visite à l'Universidad del Azuay",
      "contentDescription": "Une délégation de la Faculté de Lettres et sciences humaines de l'Universidad de San Carlos de Guatemala a été reçue à l'Universidad del Azuay, à Cuenca, et a exploré une collaboration dans le domaine de l'anglais et des filières apparentées.",
-     "content": "<p>Une délégation d'enseignants de la Faculté de Lettres et sciences humaines de l'Universidad de San Carlos de Guatemala (USAC) a été reçue à l'Universidad del Azuay (UDA), à Cuenca, en Équateur. Pendant la visite, les deux équipes ont partagé leurs expériences lors d'un programme organisé par l'université d'accueil.</p><p>L'USAC a remercié l'UDA, en particulier Marcelo Calle, directeur des Relations internationales, Genoveva Malo et Sofía Cordero, ainsi que tout le personnel qui a rendu ce programme possible. Selon les participants, il existe un intérêt pour établir une collaboration spécifique dans le domaine de l'anglais et d'autres filières apparentées.</p><p>Les deux universités font partie de RIUDICC. Des rencontres comme celle-ci montrent comment le réseau ouvre de nouvelles synergies entre ses institutions.</p>"
+     "content": "<p>Une délégation de 36 enseignants de la Faculté de Lettres et sciences humaines de l'Universidad de San Carlos de Guatemala (USAC) a été reçue à l'Universidad del Azuay (UDA), à Cuenca, en Équateur. Pendant la visite, les deux équipes ont partagé leurs expériences lors d'un programme organisé par l'université d'accueil.</p><p>L'USAC a remercié l'UDA, en particulier Marcelo Calle, directeur des Relations internationales, la vice-rectrice académique Genoveva Malo et Sofía Cordero, ainsi que tout le personnel qui a rendu ce programme possible. Selon les participants, il existe un intérêt pour établir une collaboration spécifique dans le domaine de l'anglais et d'autres filières apparentées.</p><p>Les deux universités font partie de RIUDICC. Des rencontres comme celle-ci montrent comment le réseau ouvre de nouvelles synergies entre ses institutions.</p>"
+    }
+   }
+  },
+  {
+   "slug": "uda-iii-encuentro-internacional-internacionalizacion",
+   "fecha": "2026-10-27",
+   "pais": "Ecuador",
+   "paisCode": "EC",
+   "ciudad": "Cuenca",
+   "tags": [
+    "internacionalización",
+    "encuentro internacional",
+    "universidad del azuay",
+    "erasmus+",
+    "objetivos de desarrollo sostenible"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/uda-iii-encuentro-internacionalizacion.jpg",
+     "alt": "Participantes del III Encuentro Internacional Universitario de Internacionalización de RIUDICC en el auditorio de la Universidad del Azuay.",
+     "url_original": "https://www.uazuay.edu.ec/sites/default/files/public/uazuay-RIUDICC.webp"
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_del_azuay"
+   ],
+   "fuente": {
+    "nombre": "Universidad del Azuay",
+    "autor": "Andrea Vega M.",
+    "url": "https://www.uazuay.edu.ec/noticias/iii-encuentro-internacional-universitario-internacionalizacion"
+   },
+   "textos": {
+    "es": {
+     "title": "La Universidad del Azuay inaugura el III Encuentro Internacional Universitario de Internacionalización",
+     "contentDescription": "Autoridades, docentes, estudiantes y representantes de la red RIUDICC se reunieron en Cuenca para abrir tres días de trabajo sobre una internacionalización más inclusiva.",
+     "content": "<p>La Universidad del Azuay, en Cuenca (Ecuador), acogió el 27 de octubre de 2026 la inauguración del III Encuentro Internacional Universitario de Internacionalización, organizado en el marco de RIUDICC y alineado con los Objetivos de Desarrollo Sostenible. Participaron autoridades, docentes y estudiantes de la UDA, representantes de las universidades de la red, ponentes nacionales e internacionales y público en general.</p><p>En la apertura, el rector de la Universidad del Azuay, Francisco Salgado, subrayó el valor de la cooperación académica internacional en el marco de Erasmus+ y describió a las universidades de la red como comunidades vivas que, colaborando, pueden imaginar y construir un futuro mejor.</p><p>Ximena Córdova, presidenta del Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES) de Ecuador, presentó la internacionalización como un componente esencial de la calidad educativa, por las oportunidades de movilidad e intercambio que abre a los estudiantes.</p><p>La vicerrectora académica de la UDA, Genoveva Malo, celebró el encuentro, destacó el papel de la ciencia, la cultura y el arte en la vida universitaria y el de las redes de colaboración, e invitó a aprovechar estos días para un diálogo profundo que contribuya a un mundo más humano.</p><p>El encuentro continuó los días 28 y 29 de octubre con sesiones de trabajo de la red.</p>"
+    },
+    "en": {
+     "title": "Universidad del Azuay opens the III International University Meeting on Internationalisation",
+     "contentDescription": "Authorities, lecturers, students and representatives of the RIUDICC network met in Cuenca to open three days of work on a more inclusive internationalisation.",
+     "content": "<p>On 27 October 2026, the Universidad del Azuay in Cuenca (Ecuador) hosted the opening of the III International University Meeting on Internationalisation, organised within RIUDICC and aligned with the Sustainable Development Goals. Authorities, lecturers and students of the UDA, representatives of the network's universities, national and international speakers and the general public took part.</p><p>Opening the event, UDA rector Francisco Salgado underlined the value of international academic cooperation under Erasmus+ and described the network's universities as living communities that, by working together, can imagine and build a better future.</p><p>Ximena Córdova, president of Ecuador's Higher Education Quality Assurance Council (CACES), presented internationalisation as an essential part of educational quality, given the mobility and exchange opportunities it opens for students.</p><p>UDA vice-rector for academic affairs Genoveva Malo welcomed the meeting, highlighted the role of science, culture and the arts in university life and of collaboration networks, and encouraged participants to use these days for in-depth dialogue towards a more humane world.</p><p>The meeting continued on 28 and 29 October with working sessions of the network.</p>"
     }
    }
   },
@@ -1290,48 +1534,6 @@ window.RIUDICC={
      "title": "RIUDICC promeut l'internationalisation inclusive de l'enseignement supérieur au Guatemala",
      "contentDescription": "RIUDICC organisera son deuxième événement international",
      "content": "<p>L'internationalisation de l'enseignement supérieur est un pilier essentiel du développement de compétences mondiales chez les étudiants, les enseignants et le personnel administratif. Elle renforce la collaboration entre établissements et promeut des valeurs fondamentales comme l'inclusion et la diversité.</p><p>Dans ce contexte, le Guatemala accueillera la deuxième rencontre du Réseau international d'universités pour le développement inclusif et l'échange scientifique et culturel (RIUDICC), cofinancée par l'Union européenne. L'événement vise à renforcer un réseau de collaboration durable qui encourage les bonnes pratiques d'internationalisation, favorise les alliances stratégiques et accroît les possibilités de financement des programmes de mobilité académique.</p><p>Le choix du Guatemala revêt une signification particulière. Pays situé au carrefour de cultures, de traditions et de réalités sociales diverses, il offre un cadre riche pour le dialogue interculturel et l'échange académique régional.</p><p>Cette rencontre marque une étape importante : c'est le premier événement de RIUDICC cofinancé par l'Union européenne, qui s'affirme comme une plateforme à fort impact pour l'internationalisation inclusive de l'enseignement supérieur.</p><p>Elle cherche aussi à renforcer les bonnes pratiques de gestion de la coopération internationale, en mettant l'accent sur l'inclusion, la durabilité et le respect de la diversité culturelle. Ces actions s'inscrivent dans les Objectifs de développement durable (ODD) des Nations unies, qui reconnaissent l'éducation comme moteur de démocratie, d'équité et de transformation sociale.</p>"
-    }
-   }
-  },
-  {
-   "slug": "uda-iii-encuentro-internacional-internacionalizacion",
-   "fecha": "2026-10-27",
-   "pais": "Ecuador",
-   "paisCode": "EC",
-   "ciudad": "Cuenca",
-   "tags": [
-    "internacionalización",
-    "encuentro internacional",
-    "universidad del azuay",
-    "erasmus+",
-    "objetivos de desarrollo sostenible"
-   ],
-   "imagenes": [
-    {
-     "url": "img/noticias/uda-iii-encuentro-internacionalizacion.jpg",
-     "alt": "Participantes del III Encuentro Internacional Universitario de Internacionalización de RIUDICC en el auditorio de la Universidad del Azuay.",
-     "url_original": "https://www.uazuay.edu.ec/sites/default/files/public/uazuay-RIUDICC.webp"
-    }
-   ],
-   "enlaces": [],
-   "instituciones": [
-    "universidad_del_azuay"
-   ],
-   "fuente": {
-    "nombre": "Universidad del Azuay",
-    "autor": "Andrea Vega M.",
-    "url": "https://www.uazuay.edu.ec/noticias/iii-encuentro-internacional-universitario-internacionalizacion"
-   },
-   "textos": {
-    "es": {
-     "title": "La Universidad del Azuay inaugura el III Encuentro Internacional Universitario de Internacionalización",
-     "contentDescription": "Autoridades, docentes, estudiantes y representantes de la red RIUDICC se reunieron en Cuenca para abrir tres días de trabajo sobre una internacionalización más inclusiva.",
-     "content": "<p>La Universidad del Azuay, en Cuenca (Ecuador), acogió el 27 de octubre de 2026 la inauguración del III Encuentro Internacional Universitario de Internacionalización, organizado en el marco de RIUDICC y alineado con los Objetivos de Desarrollo Sostenible. Participaron autoridades, docentes y estudiantes de la UDA, representantes de las universidades de la red, ponentes nacionales e internacionales y público en general.</p><p>En la apertura, el rector de la Universidad del Azuay, Francisco Salgado, subrayó el valor de la cooperación académica internacional en el marco de Erasmus+ y describió a las universidades de la red como comunidades vivas que, colaborando, pueden imaginar y construir un futuro mejor.</p><p>Ximena Córdova, presidenta del Consejo de Aseguramiento de la Calidad de la Educación Superior (CACES) de Ecuador, presentó la internacionalización como un componente esencial de la calidad educativa, por las oportunidades de movilidad e intercambio que abre a los estudiantes.</p><p>La vicerrectora académica de la UDA, Genoveva Malo, celebró el encuentro, destacó el papel de la ciencia, la cultura y el arte en la vida universitaria y el de las redes de colaboración, e invitó a aprovechar estos días para un diálogo profundo que contribuya a un mundo más humano.</p><p>El encuentro continuó los días 28 y 29 de octubre con sesiones de trabajo de la red.</p>"
-    },
-    "en": {
-     "title": "Universidad del Azuay opens the III International University Meeting on Internationalisation",
-     "contentDescription": "Authorities, lecturers, students and representatives of the RIUDICC network met in Cuenca to open three days of work on a more inclusive internationalisation.",
-     "content": "<p>On 27 October 2026, the Universidad del Azuay in Cuenca (Ecuador) hosted the opening of the III International University Meeting on Internationalisation, organised within RIUDICC and aligned with the Sustainable Development Goals. Authorities, lecturers and students of the UDA, representatives of the network's universities, national and international speakers and the general public took part.</p><p>Opening the event, UDA rector Francisco Salgado underlined the value of international academic cooperation under Erasmus+ and described the network's universities as living communities that, by working together, can imagine and build a better future.</p><p>Ximena Córdova, president of Ecuador's Higher Education Quality Assurance Council (CACES), presented internationalisation as an essential part of educational quality, given the mobility and exchange opportunities it opens for students.</p><p>UDA vice-rector for academic affairs Genoveva Malo welcomed the meeting, highlighted the role of science, culture and the arts in university life and of collaboration networks, and encouraged participants to use these days for in-depth dialogue towards a more humane world.</p><p>The meeting continued on 28 and 29 October with working sessions of the network.</p>"
     }
    }
   }
