@@ -579,7 +579,15 @@ window.COMUNIDAD={
   },
   {
    "institucion": "universidad_ciencias_artes_chiapas",
-   "url": "https://movilidad.unicach.mx/"
+   "url": "https://movilidad.unicach.mx/index.php?p=page&v=NDA="
+  },
+  {
+   "institucion": "universidad_valle_guatemala",
+   "url": "https://www.uvg.edu.gt/vida-estudiantil/relaciones-internacionales/"
+  },
+  {
+   "institucion": "universidad_politecnica_chiapas",
+   "url": "https://upchiapas.edu.mx/Internacionalizacion_Vinculacion"
   }
  ],
  "buzones": [
