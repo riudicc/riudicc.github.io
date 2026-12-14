@@ -2,7 +2,7 @@
    - Para añadir una convocatoria, copia una entrada existente, cámbiala y súbela (ver README.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-12-13.
+   Última revisión: 2026-12-14.
    - tipo_registro "programa": becas y movilidades que abren cada año. No tienen fecha_limite;
      el campo "apertura" dice cuándo suelen abrir. Revisarlas una vez al año. */
 window.OFERTAS=[
@@ -1667,6 +1667,66 @@ window.OFERTAS=[
   "enlace": "https://www.quanteem.eu/registration/"
  },
  {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "stipendium-hungaricum-2027-2028",
+  "nivel": "Todos",
+  "titulo": "Beca Stipendium Hungaricum 2027/2028 (grado, máster, máster de ciclo único, doctorado y curso preparatorio)",
+  "entidad": "Gobierno de Hungría / Tempus Public Foundation",
+  "pais": "Hungría",
+  "area": "Todas",
+  "fecha_limite": "2027-01-15",
+  "cubre": "Exención de matrícula; mensualidad de HUF 43,700 (unos 120 €) en grado y máster o de HUF 140,000 (unos 385 €) en la primera fase del doctorado y HUF 180,000 (unos 495 €) en la segunda, 12 meses al año; plaza gratuita en residencia o HUF 40,000 al mes para alojamiento; seguro médico y seguro complementario de hasta HUF 65,000 al año. No cubre todos los gastos de vida.",
+  "descripcion": "Convocatorias 2027/2028 publicadas en diciembre de 2026 (una para grado, máster, máster de ciclo único, curso preparatorio de húngaro y especialización, y otra para doctorado: https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/PhD_Call_for_Applications_2027_28.pdf). Cierre: 15 de enero de 2027 a las 14:00 (hora de Europa Central), en apply.stipendiumhungaricum.hu; la solicitud debe quedar enviada, no solo guardada. Solo para ciudadanos de los países socios (Sending Partners) de la lista de la convocatoria, que además deben ser nominados por la autoridad de su país; esa autoridad puede fijar un plazo anterior. Al 14 de diciembre la web oficial decía que la plataforma «abrirá pronto».",
+  "enlace": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-imsiss-2027",
+  "nivel": "Postgrado",
+  "titulo": "IMSISS – Máster Erasmus Mundus en Seguridad, Inteligencia y Estudios Estratégicos, cohorte 2027-2029",
+  "entidad": "Consorcio IMSISS (coordinado por la University of Glasgow) – Erasmus Mundus",
+  "pais": "Reino Unido, Irlanda, República Checa, Italia y Serbia (según itinerario)",
+  "area": "Seguridad, inteligencia, relaciones internacionales",
+  "fecha_limite": "2027-01-07",
+  "cubre": "Beca Erasmus Mundus completa (70 becas para estudiantes de todo el mundo en 2026-2029). La página no detalla montos.",
+  "descripcion": "El plazo de solicitud de beca para 2027 cierra el 7 de enero de 2027 a las 13:00 (hora del Reino Unido). Socios: University of Glasgow, Dublin City University, Charles University (Praga), Universidad de Trento y Universidad de Belgrado, en tres itinerarios. Las becas se anuncian en abril; quien obtenga beca paga un depósito de 2,000 £.",
+  "enlace": "https://securityintelligence-erasmusmundus.eu/"
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "tipo": "Beca",
+  "modalidad": "Presencial",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "id": "erasmus-mundus-clmce-2027",
+  "nivel": "Postgrado",
+  "titulo": "CLMCE – Máster Erasmus Mundus en Literatura Infantil, Medios y Emprendimiento Cultural, ingreso 2027",
+  "entidad": "Consorcio CLMCE (coordinado por la University of Glasgow) – Erasmus Mundus",
+  "pais": "Varios países europeos (consorcio CLMCE)",
+  "area": "Literatura infantil, medios, gestión cultural",
+  "fecha_limite": "2027-01-22",
+  "cubre": "Matrícula completa, seguro de viaje completo y asignación de 1,400 € al mes durante 24 meses (máximo 33,600 €), o 1,275 € al mes con tres anticipos de 1,000 €.",
+  "descripcion": "Solicitudes de beca: 22 de enero de 2027 a las 13:00 (hora del Reino Unido); la misma página indica en otro apartado «enero de 2027 (fecha por confirmar)», así que conviene verificar antes de postular. Requisitos: oferta de plaza, título universitario antes del inicio, no haber tenido antes una beca EMJM; máximo 6 becas por nacionalidad. Autofinanciados: 8 de julio de 2027 (UE/internacionales).",
+  "enlace": "https://www.gla.ac.uk/postgraduate/erasmusmundus/clmce/howtoapply"
+ },
+ {
   "id": "prog-erasmus-movilidad",
   "estado": "Aprobada",
   "tipo_registro": "programa",
@@ -1877,14 +1937,14 @@ window.OFERTAS=[
   "modalidad": "Presencial",
   "area": "Todas",
   "fecha_limite": "",
-  "apertura": "Suele abrir a mediados de noviembre y cerrar el 15 de enero. El 26 de noviembre de 2026 la web oficial anunció que la convocatoria 2027/2028 «abrirá pronto», sin fecha aún. Al 7 de diciembre seguía sin abrir.",
+  "apertura": "Suele abrir a mediados de noviembre y cerrar el 15 de enero. Las convocatorias 2027/2028 se publicaron en diciembre de 2026 con cierre el 15 de enero de 2027; al 14 de diciembre la plataforma aún no había abierto.",
   "plazas": "",
   "cubre": "Matrícula, mensualidad, alojamiento y seguro médico.",
   "descripcion": "Grado, maestría y doctorado. Solo pueden postular nacionales de los países socios; la República Dominicana figura entre ellos. Algunos países iberoamericanos postulan en el marco de la SEGIB: la guía oficial explica qué marco elegir.",
   "enlace": "https://stipendiumhungaricum.hu/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-12-07"
+  "revisado": "2026-12-14"
  },
  {
   "id": "prog-turkiye-burslari",
