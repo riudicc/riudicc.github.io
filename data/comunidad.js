@@ -553,6 +553,27 @@ window.COMUNIDAD={
    "foto_posicion": "50% 90%",
    "foto_alt": "Paola Rodríguez Brea en una calle de París, con la torre Eiffel al fondo",
    "permiso_nota": "Autorización de la estudiante confirmada por la coordinación, 2026-11-08"
+  },
+  {
+   "nombre": "Warlenys Paula Sarante",
+   "institucion": "universidad_autonoma_santo_domingo",
+   "carrera": "Ingeniería Química",
+   "movilidad": "Erasmus+ · Un semestre en INSA Rouen Normandie (Francia), de enero a mayo de 2026",
+   "texto": "Participar en un programa de movilidad internacional en Francia fue una de las experiencias más transformadoras de mi vida académica y personal.",
+   "parrafos": [
+    "Participar en un programa de movilidad internacional en Francia fue una de las experiencias más transformadoras de mi vida académica y personal. Como estudiante de Ingeniería Química de la UASD, tener la oportunidad de cursar un semestre en el INSA Rouen Normandie significó salir por completo de mi zona de confort, adaptarme a otro idioma y enfrentarme a un sistema educativo muy exigente, con laboratorios, proyectos de investigación y cursos avanzados en áreas como materiales y espectroscopía.",
+    "Al principio es normal sentir miedo, dudas o pensar que estas oportunidades son inalcanzables, especialmente cuando uno viene de un entorno donde no siempre se habla de movilidad internacional. Sin embargo, vivirlo demuestra que sí es posible: las becas y programas como Erasmus+ existen precisamente para abrirnos esas puertas.",
+    "Más allá de lo académico, lo que más disfruté fue descubrir mi propia capacidad de adaptación, compartir con personas de distintas culturas."
+   ],
+   "consejo": "Que no se autoexcluyan por miedo o desconocimiento: infórmense, preparen sus documentos con tiempo, fortalezcan los idiomas y atrévanse a aplicar. Dar ese paso cambia por completo la visión que uno tiene de su carrera y de su propio potencial.",
+   "foto": "img/testimonios/warlenys-paula-sarante.jpg",
+   "idioma": "es",
+   "fecha": "2026-12-15",
+   "permiso": true,
+   "foto_vertical": true,
+   "foto_posicion": "50% 72%",
+   "foto_alt": "Warlenys Paula Sarante con dos compañeras de intercambio en la nieve, frente a una casa de ladrillo en Francia",
+   "permiso_nota": "Testimonio y foto enviados por la estudiante para su publicación; confirmado por la coordinación, 2026-12-15"
   }
  ],
  "redes": [
