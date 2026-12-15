@@ -572,7 +572,7 @@ window.COMUNIDAD={
    "permiso": true,
    "foto_vertical": true,
    "foto_posicion": "50% 72%",
-   "foto_alt": "Warlenys Paula Sarante con dos compañeras de intercambio en la nieve, frente a una casa de ladrillo en Francia",
+   "foto_alt": "Warlenys Paula Sarante con sus compañeras de intercambio Ruth Mariel Deschamps y Paola Rodríguez Brea en la nieve, frente a una casa de ladrillo en Francia",
    "permiso_nota": "Testimonio y foto enviados por la estudiante para su publicación; confirmado por la coordinación, 2026-12-15"
   }
  ],
