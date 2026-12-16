@@ -482,8 +482,8 @@ window.INTERFAZ={
     "sv_adv_topic": "Solicitar sobre este tema",
     "sv_units": "Universidades socias",
     "calls_tab_open": "Convocatorias abiertas",
-    "calls_tab_prog": "Programas que abren cada año",
-    "prog_intro": "Becas y movilidades que se repiten cada año. Las fechas son orientativas: prepárate con tiempo y confirma siempre en la página oficial.",
+    "calls_tab_prog": "Calendario de becas",
+    "prog_intro": "Becas y movilidades que abren cada año más o menos en las mismas fechas. Toca un mes para ver cuáles suelen estar abiertas entonces. Las fechas son orientativas: prepárate con tiempo y confirma siempre en la página oficial.",
     "prog_badge": "Cada año",
     "prog_when": "Cuándo suele abrir:",
     "prog_official": "Ir a la página oficial",
@@ -608,7 +608,14 @@ window.INTERFAZ={
     "obc_c_do": "República Dominicana",
     "obc_c_mx": "México",
     "news_source": "Fuente",
-    "news_source_link": "Leer la noticia original"
+    "news_source_link": "Leer la noticia original",
+    "cal_all": "Todo el año",
+    "cal_now": "Suele estar abierta ahora",
+    "cal_opens": "Suele abrir en {m}",
+    "cal_varies": "Fechas variables",
+    "cal_today": "Hoy",
+    "cal_month_count": "{n} en {m}",
+    "cal_aria": "Filtrar programas por mes"
   },
   "en": {
     "lang_name": "English",
@@ -1088,8 +1095,8 @@ window.INTERFAZ={
     "sv_adv_topic": "Ask about this topic",
     "sv_units": "Partner universities",
     "calls_tab_open": "Open calls",
-    "calls_tab_prog": "Programmes that open every year",
-    "prog_intro": "Scholarships and mobility programmes that run every year. Dates are indicative: prepare ahead and always check the official page.",
+    "calls_tab_prog": "Scholarship calendar",
+    "prog_intro": "Scholarships and mobility programmes that open every year at roughly the same time. Tap a month to see which ones are usually open then. Dates are indicative: prepare ahead and always check the official page.",
     "prog_badge": "Every year",
     "prog_when": "When it usually opens:",
     "prog_official": "Go to the official page",
@@ -1214,7 +1221,14 @@ window.INTERFAZ={
     "obc_c_do": "Dominican Republic",
     "obc_c_mx": "Mexico",
     "news_source": "Source",
-    "news_source_link": "Read the original article"
+    "news_source_link": "Read the original article",
+    "cal_all": "All year",
+    "cal_now": "Usually open now",
+    "cal_opens": "Usually opens in {m}",
+    "cal_varies": "Dates vary",
+    "cal_today": "Today",
+    "cal_month_count": "{n} in {m}",
+    "cal_aria": "Filter programmes by month"
   },
   "it": {
     "lang_name": "Italiano",
@@ -1694,8 +1708,8 @@ window.INTERFAZ={
     "sv_adv_topic": "Chiedi su questo tema",
     "sv_units": "Università partner",
     "calls_tab_open": "Bandi aperti",
-    "calls_tab_prog": "Programmi che aprono ogni anno",
-    "prog_intro": "Borse e programmi di mobilità che si ripetono ogni anno. Le date sono indicative: preparati per tempo e verifica sempre sulla pagina ufficiale.",
+    "calls_tab_prog": "Calendario delle borse",
+    "prog_intro": "Borse e programmi di mobilità che aprono ogni anno più o meno nello stesso periodo. Tocca un mese per vedere quali sono di solito aperti. Le date sono indicative: preparati per tempo e verifica sempre sulla pagina ufficiale.",
     "prog_badge": "Ogni anno",
     "prog_when": "Quando apre di solito:",
     "prog_official": "Vai alla pagina ufficiale",
@@ -1820,7 +1834,14 @@ window.INTERFAZ={
     "obc_c_do": "Repubblica Dominicana",
     "obc_c_mx": "Messico",
     "news_source": "Fonte",
-    "news_source_link": "Leggi l'articolo originale"
+    "news_source_link": "Leggi l'articolo originale",
+    "cal_all": "Tutto l'anno",
+    "cal_now": "Di solito aperta ora",
+    "cal_opens": "Di solito apre a {m}",
+    "cal_varies": "Date variabili",
+    "cal_today": "Oggi",
+    "cal_month_count": "{n} a {m}",
+    "cal_aria": "Filtra i programmi per mese"
   },
   "fr": {
     "lang_name": "Français",
@@ -2300,8 +2321,8 @@ window.INTERFAZ={
     "sv_adv_topic": "Demander sur ce thème",
     "sv_units": "Universités partenaires",
     "calls_tab_open": "Appels ouverts",
-    "calls_tab_prog": "Programmes ouverts chaque année",
-    "prog_intro": "Bourses et programmes de mobilité reconduits chaque année. Les dates sont indicatives : préparez-vous à l'avance et vérifiez toujours sur la page officielle.",
+    "calls_tab_prog": "Calendrier des bourses",
+    "prog_intro": "Bourses et programmes de mobilité qui ouvrent chaque année à peu près à la même période. Touchez un mois pour voir ceux qui sont habituellement ouverts. Les dates sont indicatives : préparez-vous à l'avance et vérifiez toujours sur la page officielle.",
     "prog_badge": "Chaque année",
     "prog_when": "Ouverture habituelle :",
     "prog_official": "Aller à la page officielle",
@@ -2426,6 +2447,13 @@ window.INTERFAZ={
     "obc_c_do": "République dominicaine",
     "obc_c_mx": "Mexique",
     "news_source": "Source",
-    "news_source_link": "Lire l'article original"
+    "news_source_link": "Lire l'article original",
+    "cal_all": "Toute l'année",
+    "cal_now": "Habituellement ouverte",
+    "cal_opens": "Ouvre généralement en {m}",
+    "cal_varies": "Dates variables",
+    "cal_today": "Aujourd'hui",
+    "cal_month_count": "{n} en {m}",
+    "cal_aria": "Filtrer les programmes par mois"
   }
 };

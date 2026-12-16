@@ -292,6 +292,24 @@ section.view.active{display:block}
 .call.prog{border-left-color:#6fafab}
 .due.every{background:color-mix(in srgb,#6fafab 18%,transparent);color:var(--ink)}
 .prog-when{margin:0;font-size:.93rem}
+.cal-meses{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;width:100%}
+.cal-mes{position:relative;overflow:hidden;display:grid;justify-items:center;gap:3px;padding:9px 3px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;min-width:0}
+.cal-mes b{font-weight:600;font-size:var(--fs-sm);text-transform:capitalize;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.cal-mes small{font-size:.78rem;color:var(--muted)}
+.cal-mes .cal-nivel{position:absolute;left:0;right:0;bottom:0;height:4px;background:#6fafab;opacity:calc(.15 + var(--n,0)*.85)}
+.cal-mes.todos{background:var(--neutral)}.cal-mes.todos b{text-transform:none}
+.cal-mes.hoy{border-color:#6fafab;border-width:2px}
+.cal-mes.hoy::before{content:attr(data-hoy);position:absolute;top:2px;right:4px;font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.cal-mes[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.cal-mes[aria-pressed="true"] small,.cal-mes[aria-pressed="true"].hoy::before{color:var(--paper)}
+.due.every.now{background:color-mix(in srgb,#3f9a5b 22%,transparent)}
+.due.every.soon{background:color-mix(in srgb,#e0884a 22%,transparent)}
+.cal-barra{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:auto 7px;grid-auto-flow:column;gap:2px 3px;max-width:420px}
+.cal-barra i{font-style:normal;font-size:.62rem;color:var(--muted);text-align:center;text-transform:uppercase}
+.cal-barra span{border-radius:3px;background:color-mix(in srgb,var(--muted) 18%,transparent)}
+.cal-barra span.on{background:#6fafab}
+.cal-barra span.hoy{outline:2px solid var(--ink);outline-offset:1px}
+@media (max-width:760px){.cal-meses{grid-template-columns:repeat(4,minmax(0,1fr))}.cal-mes.todos{grid-column:1/-1;display:flex;justify-content:center;gap:10px;align-items:baseline}}
 .calls{display:grid;gap:12px}
 .call{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--sky));border-radius:var(--radius);padding:16px 18px;display:grid;gap:8px}
 .call .top-row{display:flex;justify-content:space-between;gap:12px;align-items:start;flex-wrap:wrap}
@@ -1297,7 +1315,7 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
         <p class="note" id="callsLangNote" hidden></p>
         <p class="small gu-hint" data-i18n-html="gu_calls"></p>
       </div>
-      <div class="calls-top"><div class="seg calls-tabs" role="group" id="callTabs"></div><p class="small muted" id="callProgIntro" hidden></p></div>
+      <div class="calls-top"><div class="seg calls-tabs" role="group" id="callTabs"></div><p class="small muted" id="callProgIntro" hidden></p><div class="cal-meses" id="calMeses" role="group" hidden></div></div>
       <div class="toolbar">
         <label class="sr" for="callSearch" data-i18n="search_label"></label>
         <input id="callSearch" type="search" data-i18n-ph="search_ph">
@@ -1743,9 +1761,9 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261210c"></script>
+<script src="data/interfaz.js?v=20261216a"></script>
 <script src="data/contenido.js?v=20261210b"></script>
-<script src="data/ofertas.js?v=20261216b"></script>
+<script src="data/ofertas.js?v=20261216c"></script>
 <script src="data/comunidad.js?v=20261215b"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261109f"></script>
@@ -1977,9 +1995,34 @@ var pintarFiltrosConv = function(){
   $("#callLevel").innerHTML = '<option value="">' + esc(t("all_levels")) + '</option>' + uniq(O.map(function(o){ return o.nivel; })).map(function(v){ return '<option' + (v === nv ? " selected" : "") + '>' + esc(v) + '</option>'; }).join("");
   $("#callType").innerHTML = '<option value="">' + esc(t("all_types")) + '</option>' + uniq(O.map(function(o){ return o.tipo; })).map(function(v){ return '<option' + (v === tp ? " selected" : "") + '>' + esc(v) + '</option>'; }).join("");
 };
+var calMes = 0, mesHoy = new Date().getMonth() + 1;
+var nombreMes = function(m, forma){ try { return new Intl.DateTimeFormat(lang, {month: forma || "long"}).format(new Date(2026, m - 1, 15)); } catch(e){ return String(m); } };
+var esperaProg = function(o){ var m = o.meses || []; if (!m.length) return 99; if (m.indexOf(mesHoy) >= 0) return 0; return Math.min.apply(null, m.map(function(x){ return (x - mesHoy + 12) % 12; })); };
+var proximoProg = function(o){ var m = o.meses || [], mejor = 0, d = 99; m.forEach(function(x){ var k = (x - mesHoy + 12) % 12; if (k < d){ d = k; mejor = x; } }); return mejor; };
+var estadoProg = function(o){
+  var e = esperaProg(o);
+  if (e === 0) return '<span class="due every now">' + esc(t("cal_now")) + '</span>';
+  if (e < 99) return '<span class="due every' + (e <= 2 ? ' soon' : '') + '">' + esc(t("cal_opens", {m: nombreMes(proximoProg(o))})) + '</span>';
+  return '<span class="due every">' + esc(t("cal_varies")) + '</span>';
+};
+var barraProg = function(o){
+  if (!(o.meses || []).length) return "";
+  var h = ""; for (var m = 1; m <= 12; m++) h += '<i>' + esc(nombreMes(m, "narrow")) + '</i><span class="' + ((o.meses.indexOf(m) >= 0) ? "on" : "") + (m === mesHoy ? " hoy" : "") + '" title="' + esc(nombreMes(m)) + '"></span>';
+  return '<div class="cal-barra" aria-hidden="true">' + h + '</div>';
+};
+var pintarMeses = function(lista){
+  var h = '<button type="button" class="cal-mes todos" data-m="0" aria-pressed="' + (calMes === 0) + '"><b>' + esc(t("cal_all")) + '</b><small>' + lista.length + '</small></button>';
+  for (var m = 1; m <= 12; m++){
+    var n = lista.filter(function(o){ return (o.meses || []).indexOf(m) >= 0; }).length;
+    h += '<button type="button" class="cal-mes' + (m === mesHoy ? ' hoy' : '') + '" data-m="' + m + '" aria-pressed="' + (calMes === m) + '" aria-label="' + esc(t("cal_month_count", {n: n, m: nombreMes(m)})) + '"' + (m === mesHoy ? ' data-hoy="' + esc(t("cal_today")) + '"' : '') + '><b>' + esc(nombreMes(m, "short").replace(/\.$/, "")) + '</b><small>' + n + '</small><span class="cal-nivel" style="--n:' + Math.min(1, n / 8).toFixed(2) + '"></span></button>';
+  }
+  $("#calMeses").setAttribute("aria-label", t("cal_aria"));
+  $("#calMeses").innerHTML = h;
+};
 var tarjetaProg = function(o){
-  return '<div class="call prog"><div class="top-row"><h3 lang="es">' + esc(o.titulo) + '</h3><span class="due every">' + esc(t("prog_badge")) + '</span></div>' +
+  return '<div class="call prog"><div class="top-row"><h3 lang="es">' + esc(o.titulo) + '</h3>' + estadoProg(o) + '</div>' +
     '<div class="meta" lang="es"><span class="chip">' + esc(o.tipo) + '</span><span class="chip">' + esc(o.nivel) + '</span><span>' + esc(o.pais) + '</span></div>' +
+    barraProg(o) +
     '<p class="prog-when"><b>' + esc(t("prog_when")) + '</b> <span lang="es">' + esc(o.apertura) + '</span></p>' +
     '<details><summary>' + esc(t("details")) + '</summary><p lang="es">' + esc(o.descripcion) + '</p><dl>' +
       '<dt>' + esc(t("entity")) + '</dt><dd lang="es">' + esc(o.entidad) + '</dd>' +
@@ -1993,10 +2036,11 @@ var pintarConvocatorias = function(){
   $("#callTabs").innerHTML = [["abiertas", t("calls_tab_open"), abiertas.length], ["programas", t("calls_tab_prog"), PROG.length]].map(function(x){
     return '<button type="button" data-tab="' + x[0] + '" aria-pressed="' + (tabConv === x[0]) + '">' + esc(x[1]) + ' <span class="muted">' + x[2] + '</span></button>';
   }).join("");
-  $("#callProgIntro").hidden = !prog; $("#callProgIntro").textContent = t("prog_intro");
+  $("#callProgIntro").hidden = !prog; $("#callProgIntro").textContent = t("prog_intro"); $("#calMeses").hidden = !prog;
   if (prog){
     var clave = function(o){ return o.titulo.replace(/^Becas?\s+(de\s+|del\s+)?/i, ""); };
-    var lp = PROG.filter(pasa).sort(function(a, b){ return clave(a).localeCompare(clave(b), "es"); });
+    var base = PROG.filter(pasa); pintarMeses(base);
+    var lp = base.filter(function(o){ return !calMes || (o.meses || []).indexOf(calMes) >= 0; }).sort(function(a, b){ return esperaProg(a) - esperaProg(b) || clave(a).localeCompare(clave(b), "es"); });
     $("#callCount").textContent = t(lp.length === 1 ? "count_prog_one" : "count_prog_many", {n: lp.length});
     $("#callList").innerHTML = lp.map(tarjetaProg).join("") || '<p class="muted">' + esc(t("none_filters")) + '</p>';
     return;
@@ -2005,6 +2049,7 @@ var pintarConvocatorias = function(){
   $("#callCount").textContent = t(lista.length === 1 ? "count_one" : "count_many", {n: lista.length}) + " · " + t("hidden", {n: CONV.length - abiertas.length});
   $("#callList").innerHTML = lista.map(function(o){ return tarjetaConv(o, false); }).join("") || '<p class="muted">' + esc(t("none_filters")) + '</p>';
 };
+$("#calMeses").addEventListener("click", function(e){ var b = e.target.closest("button[data-m]"); if (!b) return; var m = Number(b.getAttribute("data-m")); calMes = (calMes === m ? 0 : m); pintarConvocatorias(); });
 $("#callTabs").addEventListener("click", function(e){ var b = e.target.closest("button[data-tab]"); if (!b) return; tabConv = b.getAttribute("data-tab"); pintarConvocatorias(); });
 var barras = function(obj, etiqueta, colorDe){
   var claves = Object.keys(obj).sort(function(a, b){ return obj[b] - obj[a] || a.localeCompare(b); });
@@ -3084,6 +3129,7 @@ function mostrar(sinScroll){
   if (h === "redes"){ vista = "contacto"; ancla = "ctRedes"; }
   if (h === "participa" || h === "ctForm"){ vista = "contacto"; ancla = "ctForm"; }
   if (h === "convocatorias" && tabConv !== "abiertas"){ tabConv = "abiertas"; pintarConvocatorias(); }
+  if (h === "calendario") h = "programas";
   if (h === "programas"){ vista = "convocatorias"; tabConv = "programas"; if (typeof pintarConvocatorias === "function") pintarConvocatorias(); }
   if (h === "publicaciones") vista = "produccion";
   if (h === "tForm"){ vista = "testimonios"; ancla = "tForm"; }

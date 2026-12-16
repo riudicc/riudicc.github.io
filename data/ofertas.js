@@ -1906,7 +1906,8 @@ window.OFERTAS=[
   "enlace": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": []
  },
  {
   "id": "prog-fundacion-carolina",
@@ -1921,14 +1922,20 @@ window.OFERTAS=[
   "modalidad": "Presencial",
   "area": "Todas",
   "fecha_limite": "",
-  "apertura": "Suele abrir en enero; postgrado hasta marzo y doctorado y estancias hasta abril.",
+  "apertura": "Suele abrir en enero. En 2026 abrió el 12 de enero; postgrado cerró el 2 de marzo y doctorado, estancias y movilidad el 9 de abril.",
   "plazas": "",
   "cubre": "Según la modalidad: matrícula, alojamiento y manutención, seguro y, en algunos casos, pasaje.",
   "descripcion": "Para personas de los países de Iberoamérica. Incluye maestrías, doctorado, estancias cortas postdoctorales y estancias de investigación. En la convocatoria 2026-2027 se ofrecieron 736 becas en 203 programas.",
   "enlace": "https://www.fundacioncarolina.es/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-12-16",
+  "meses": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "id": "prog-maec-aecid",
@@ -1950,7 +1957,12 @@ window.OFERTAS=[
   "enlace": "https://www.aecid.es/es/becas-y-lectorados",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   4,
+   5,
+   6
+  ]
  },
  {
   "id": "prog-auip",
@@ -1972,7 +1984,13 @@ window.OFERTAS=[
   "enlace": "https://auip.org/es/becasauip",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   3,
+   4,
+   10,
+   11
+  ]
  },
  {
   "id": "prog-erasmus-mundus",
@@ -1994,7 +2012,13 @@ window.OFERTAS=[
   "enlace": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-12-14"
+  "revisado": "2026-12-14",
+  "meses": [
+   10,
+   11,
+   12,
+   1
+  ]
  },
  {
   "id": "prog-eiffel",
@@ -2016,7 +2040,13 @@ window.OFERTAS=[
   "enlace": "https://www.campusfrance.org/fr/eiffel",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   10,
+   11,
+   12,
+   1
+  ]
  },
  {
   "id": "prog-daad",
@@ -2038,7 +2068,12 @@ window.OFERTAS=[
   "enlace": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   8,
+   9,
+   10
+  ]
  },
  {
   "id": "prog-chevening",
@@ -2053,14 +2088,19 @@ window.OFERTAS=[
   "modalidad": "Presencial",
   "area": "Todas",
   "fecha_limite": "",
-  "apertura": "Suele abrir a principios de agosto y cerrar a principios de octubre del año anterior al inicio.",
+  "apertura": "Suele abrir a principios de agosto y cerrar a principios de octubre del año anterior al inicio. La convocatoria 2027-2028 estuvo abierta del 4 de agosto al 6 de octubre de 2026.",
   "plazas": "",
   "cubre": "Matrícula, manutención mensual, pasajes y gastos de visa.",
   "descripcion": "Para profesionales con potencial de liderazgo. La República Dominicana figura entre los países elegibles. Hay que obtener por separado la admisión en una maestría de una universidad británica.",
   "enlace": "https://www.chevening.org/apply/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-12-16",
+  "meses": [
+   8,
+   9,
+   10
+  ]
  },
  {
   "id": "prog-maeci-italia",
@@ -2082,7 +2122,12 @@ window.OFERTAS=[
   "enlace": "https://studyinitaly.esteri.it/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   1,
+   2,
+   3
+  ]
  },
  {
   "id": "prog-stipendium-hungaricum",
@@ -2104,7 +2149,12 @@ window.OFERTAS=[
   "enlace": "https://stipendiumhungaricum.hu/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-12-14"
+  "revisado": "2026-12-14",
+  "meses": [
+   11,
+   12,
+   1
+  ]
  },
  {
   "id": "prog-turkiye-burslari",
@@ -2126,7 +2176,11 @@ window.OFERTAS=[
   "enlace": "https://www.turkiyeburslari.gov.tr/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   1,
+   2
+  ]
  },
  {
   "id": "prog-oea-academicas",
@@ -2148,7 +2202,13 @@ window.OFERTAS=[
   "enlace": "https://www.oea.org/en/scholarships",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   1,
+   2,
+   3,
+   4
+  ]
  },
  {
   "id": "prog-paec-gcub",
@@ -2170,7 +2230,12 @@ window.OFERTAS=[
   "enlace": "https://www.gcub.org.br/programas/programa-bolsas-brasil-paec-oea-gcub/",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   6,
+   7,
+   8
+  ]
  },
  {
   "id": "prog-amexcid",
@@ -2192,7 +2257,11 @@ window.OFERTAS=[
   "enlace": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   5,
+   6
+  ]
  },
  {
   "id": "prog-agcid-chile",
@@ -2214,7 +2283,12 @@ window.OFERTAS=[
   "enlace": "https://appspublic.agci.cl/convocatorias/extranjeros.php",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   8,
+   9,
+   10
+  ]
  },
  {
   "id": "prog-elap-canada",
@@ -2236,7 +2310,12 @@ window.OFERTAS=[
   "enlace": "https://www.educanada.ca/scholarships-bourses/can/institutions/elap-pfla.aspx?lang=eng",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   1,
+   2,
+   3
+  ]
  },
  {
   "id": "prog-mext-embajada",
@@ -2258,7 +2337,12 @@ window.OFERTAS=[
   "enlace": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/examination.html",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   4,
+   5,
+   6
+  ]
  },
  {
   "id": "prog-gks-embajada",
@@ -2280,7 +2364,13 @@ window.OFERTAS=[
   "enlace": "https://studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": [
+   2,
+   3,
+   9,
+   10
+  ]
  },
  {
   "id": "prog-uazuay-entrante",
@@ -2302,7 +2392,8 @@ window.OFERTAS=[
   "enlace": "https://international.uazuay.edu.ec/estudiantes-extranjeros/requisitos-para-aplicar",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-11-07"
+  "revisado": "2026-11-07",
+  "meses": []
  },
  {
   "id": "oei-paulo-freire-plus-oviedo-2027",
@@ -2388,5 +2479,86 @@ window.OFERTAS=[
   "contacto": "",
   "apoyos_inclusion": true,
   "revisado": "2026-12-16"
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "programa",
+  "origen": "manual",
+  "modalidad": "Presencial",
+  "fecha_limite": "",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "revisado": "2026-12-16",
+  "id": "prog-china-csc",
+  "titulo": "Becas del Gobierno de China (CSC)",
+  "entidad": "Consejo de Becas de China (China Scholarship Council)",
+  "tipo": "Beca",
+  "pais": "China",
+  "nivel": "Todos",
+  "area": "Todas",
+  "apertura": "Depende de la vía. Las embajadas de China suelen abrir entre noviembre y febrero (para 2027-2028, varias en América Latina abrieron en noviembre de 2026), y muchas universidades chinas reciben solicitudes directas entre noviembre y marzo.",
+  "descripcion": "Grado, maestría, doctorado y estancias en universidades chinas. Se puede postular por la embajada de China del propio país (cuando hay convenio bilateral) o directamente a una universidad china. Se pide carta de preadmisión, certificado de inglés o chino (HSK) y examen médico. Límite de edad habitual: 35 años para maestría y 40 para doctorado.",
+  "cubre": "Matrícula, alojamiento, una asignación mensual y seguro médico (según la modalidad).",
+  "enlace": "https://www.campuschina.org/",
+  "meses": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "programa",
+  "origen": "manual",
+  "modalidad": "Presencial",
+  "fecha_limite": "",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "revisado": "2026-12-16",
+  "id": "prog-unesco-gran-muralla",
+  "titulo": "Becas UNESCO/China «La Gran Muralla»",
+  "entidad": "UNESCO y Gobierno de la República Popular China",
+  "tipo": "Beca",
+  "pais": "China",
+  "nivel": "Postgrado",
+  "area": "Todas (prioridad a los campos de la UNESCO)",
+  "apertura": "La UNESCO la anuncia en diciembre y las candidaturas se entregan a la comisión nacional ante la UNESCO de cada país hacia finales de enero (en el ciclo 2027-2028, hasta el 28 de enero de 2027).",
+  "descripcion": "Solo para los países que la UNESCO invita en cada ciclo; no se aceptan candidaturas individuales. Investigador visitante por un año, o maestría o doctorado. Requiere carta de preadmisión de una universidad china y registro en campuschina.org.",
+  "cubre": "",
+  "enlace": "https://www.unesco.org/en/fellowships/greatwall",
+  "meses": [
+   12,
+   1
+  ]
+ },
+ {
+  "estado": "Aprobada",
+  "tipo_registro": "programa",
+  "origen": "manual",
+  "modalidad": "Presencial",
+  "fecha_limite": "",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "revisado": "2026-12-16",
+  "id": "prog-boell-sur-place",
+  "titulo": "Becas Sur Place para posgrados en México (Fundación Heinrich Böll)",
+  "entidad": "Fundación Heinrich Böll, oficina Ciudad de México – México y El Caribe",
+  "tipo": "Beca",
+  "pais": "México",
+  "nivel": "Postgrado",
+  "area": "Democracia, derechos humanos, ecología, género, cultura y otros ejes de la Fundación",
+  "apertura": "Abre a principios de enero y cierra a finales de febrero (en 2027, del 4 de enero al 28 de febrero).",
+  "descripcion": "Solo para personas de Costa Rica, Cuba, Guatemala, Haití, Honduras, Nicaragua y El Salvador que ingresan a una maestría o un doctorado del Sistema Nacional de Posgrados de la Secihti en México.",
+  "cubre": "Pasajes de ida y regreso y un apoyo de instalación; apoyos adicionales para madres con hijos menores de 15 años.",
+  "enlace": "https://mx.boell.org/es/2026/11/30/convocatoria-2027-del-programa-de-becas-sur-place",
+  "meses": [
+   1,
+   2
+  ]
  }
 ];
