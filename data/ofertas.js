@@ -2104,5 +2104,27 @@ window.OFERTAS=[
   "contacto": "educacion_superior@oei.es",
   "apoyos_inclusion": false,
   "revisado": "2026-12-15"
+ },
+ {
+  "id": "oei-mexico-jaime-torres-bodet-paulo-freire-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "manual",
+  "titulo": "Movilidad Iberoamericana «Jaime Torres Bodet-Paulo Freire 2027» – solo para estudiantes de Escuelas Normales de México",
+  "entidad": "OEI México, SEP (Subsecretaría de Educación Superior) y DGESuM",
+  "tipo": "Beca",
+  "pais": "Países miembros de la OEI",
+  "nivel": "Grado",
+  "modalidad": "Presencial",
+  "area": "Educación y formación docente",
+  "fecha_limite": "2027-02-26",
+  "plazas": "34",
+  "solo_pais": "MX",
+  "cubre": "Apoyo de 130,000 pesos mexicanos por estudiante, que incluye el boleto de avión de ida y vuelta, el seguro médico internacional, manutención, hospedaje y trámites migratorios.",
+  "descripcion": "Solo para estudiantes de nacionalidad mexicana de Escuelas Normales Públicas, a partir del cuarto semestre, con promedio mínimo de 9.0 y pasaporte vigente hasta después del 31 de diciembre de 2027. Estancia de hasta 90 días entre septiembre y diciembre de 2027 en instituciones formadoras de docentes de países de la OEI. La solicitud se entrega en la Escuela Normal de origen del 7 de diciembre de 2026 al 26 de febrero de 2027; los resultados se publican el 5 de abril de 2027.",
+  "enlace": "https://oei.int/wp-content/uploads/2026/12/convocatoria-estudiantes-jtb-pf-2027-07-12-2026-0607.pdf",
+  "contacto": "jtbpaulofreire2027@oei.int",
+  "apoyos_inclusion": false,
+  "revisado": "2026-12-15"
  }
 ];
