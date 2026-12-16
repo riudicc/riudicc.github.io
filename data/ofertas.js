@@ -2,7 +2,7 @@
    - Para añadir una convocatoria, copia una entrada existente, cámbiala y súbela (ver README.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-12-13.
+   Última revisión: 2026-12-15.
    - tipo_registro "programa": becas y movilidades que abren cada año. No tienen fecha_limite;
      el campo "apertura" dice cuándo suelen abrir. Revisarlas una vez al año. */
 window.OFERTAS=[
@@ -2083,5 +2083,26 @@ window.OFERTAS=[
   "contacto": "",
   "apoyos_inclusion": false,
   "revisado": "2026-11-07"
+ },
+ {
+  "id": "oei-paulo-freire-plus-oviedo-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "manual",
+  "titulo": "Beca de doctorado Paulo Freire+ 2027 en la Universidad de Oviedo (España) – OEI",
+  "entidad": "OEI, Universidad de Oviedo y Principado de Asturias",
+  "tipo": "Beca",
+  "pais": "España",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Salud, transición energética, transición digital, turismo rural sostenible, ganadería y pesca, y educación",
+  "fecha_limite": "2027-02-28",
+  "plazas": "1",
+  "cubre": "Beca sénior de 4 años. Primer año en Oviedo: 9,000 € (incluye seguro médico y de accidentes), residencia universitaria con desayuno en el Campus de Mieres y 900 € para el viaje. Años 2 a 4: estancia anual de 3 meses en Oviedo con residencia gratuita, 900 € de viaje y seguro médico.",
+  "descripcion": "Para profesores universitarios, profesionales e investigadores de América Latina menores de 45 años, incluida República Dominicana, que quieran empezar el doctorado en la Universidad de Oviedo. Requisito clave: ser descendiente de asturianos hasta segundo grado (padres o abuelos). No tener un doctorado previo. Se pide expediente académico, memoria del proyecto de tesis y tres cartas de referencia, una de un posible director de tesis de la Universidad de Oviedo. Inscripción en línea del 4 de noviembre de 2026 al 28 de febrero de 2027.",
+  "enlace": "https://oei.int/oficinas/secretaria-general/programas/programa-paulo-freire-2/#nueva-convocatoria-2027",
+  "contacto": "educacion_superior@oei.es",
+  "apoyos_inclusion": false,
+  "revisado": "2026-12-15"
  }
 ];
