@@ -2367,5 +2367,26 @@ window.OFERTAS=[
   "contacto": "",
   "apoyos_inclusion": false,
   "revisado": "2026-12-15"
+ },
+ {
+  "id": "boell-sur-place-mexico-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "manual",
+  "titulo": "Becas Sur Place 2027: maestría o doctorado en México (Fundación Heinrich Böll)",
+  "entidad": "Fundación Heinrich Böll, oficina Ciudad de México – México y El Caribe, con la Secihti",
+  "tipo": "Beca",
+  "pais": "México",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Democracia, derechos humanos, ecología, género, cultura y otros ejes de la Fundación Böll (no ciencias de la salud)",
+  "fecha_limite": "2027-02-28",
+  "plazas": "",
+  "cubre": "Pasaje de ida desde el país de origen y de regreso al terminar, y un apoyo inicial de instalación. Para madres con hijos menores de 15 años, apoyo mensual y renovación de visa (hasta dos hijos). La convocatoria no menciona una manutención general.",
+  "descripcion": "Solo para personas con nacionalidad de Costa Rica, Cuba, Guatemala, Haití, Honduras, Nicaragua o El Salvador. Para quienes ingresan a una maestría (sin tener ya una) o a un doctorado inscrito en el Sistema Nacional de Posgrados de la Secihti, con una línea de investigación vinculada a los ejes de la Fundación Böll. Se necesita carta de aceptación o constancia de estar en proceso de admisión; si el posgrado es privado, exención total de la colegiatura. Se postula solo en línea, del 4 de enero al 28 de febrero de 2027 a las 23:30 (hora del centro de México), con carta de motivos, resumen del proyecto, carta de vinculación con la Böll y tres cartas de recomendación. Hay entrevista. Resultados el 11 de julio de 2027.",
+  "enlace": "https://mx.boell.org/es/2026/11/30/convocatoria-2027-del-programa-de-becas-sur-place",
+  "contacto": "",
+  "apoyos_inclusion": true,
+  "revisado": "2026-12-16"
  }
 ];
