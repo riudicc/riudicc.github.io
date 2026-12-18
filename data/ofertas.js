@@ -2199,7 +2199,7 @@ window.OFERTAS=[
   "plazas": "",
   "cubre": "Hasta 10.000 USD por año académico.",
   "descripcion": "Para ciudadanos de los Estados miembros de la OEA que estudien maestría, doctorado o investigación de postgrado en otro Estado miembro. También hay una convocatoria para los dos últimos años de grado. Se postula en línea y a través de la Oficina Nacional de Enlace de cada país.",
-  "enlace": "https://www.oea.org/en/scholarships",
+  "enlace": "https://www.oas.org/es/becas/",
   "contacto": "",
   "apoyos_inclusion": false,
   "revisado": "2026-11-07",
