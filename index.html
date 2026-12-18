@@ -1768,7 +1768,7 @@ if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; 
 </script>
 <script src="data/interfaz.js?v=20261216a"></script>
 <script src="data/contenido.js?v=20261210b"></script>
-<script src="data/ofertas.js?v=20261217c"></script>
+<script src="data/ofertas.js?v=20261217d"></script>
 <script src="data/comunidad.js?v=20261215b"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261109f"></script>
@@ -1994,12 +1994,23 @@ var pintarNoticia = function(n){
     (n.imagenes.length > 1 ? '<div class="gallery">' + n.imagenes.slice(1).map(function(im){ return foto(im.url, im.alt, n.paisCode, n.ciudad); }).join("") + '</div>' : "");
   return x.title;
 };
+var NIVELES_CONV = ["Grado", "Postgrado", "Doctorado", "Investigadores", "Docentes", "Personal administrativo"];
+var TIPOS_CONV = ["Beca", "Intercambio semestral", "Curso corto", "Estancia de investigación", "Profesor visitante", "COIL / movilidad virtual", "Pasantía"];
+/* «Postgrado» incluye los doctorados; «Doctorado» incluye los posgrados que también ofrecen doctorado */
+var casaNivel = function(o, n){
+  if (!n || o.nivel === n) return true;
+  if (n === "Doctorado") return (o.nivel === "Postgrado" || o.nivel === "Todos") && /doctor|ph\.?\s?d/i.test([o.titulo, o.descripcion].join(" "));
+  if (o.nivel === "Todos") return true;
+  if (n === "Postgrado") return o.nivel === "Doctorado";
+  return false;
+};
 var uniq = function(arr){ return arr.filter(function(v, i){ return v && arr.indexOf(v) === i; }).sort(); };
 var norm = function(s){ return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); };
 var pintarFiltrosConv = function(){
   var nv = $("#callLevel").value, tp = $("#callType").value;
-  $("#callLevel").innerHTML = '<option value="">' + esc(t("all_levels")) + '</option>' + uniq(O.map(function(o){ return o.nivel; })).map(function(v){ return '<option' + (v === nv ? " selected" : "") + '>' + esc(v) + '</option>'; }).join("");
-  $("#callType").innerHTML = '<option value="">' + esc(t("all_types")) + '</option>' + uniq(O.map(function(o){ return o.tipo; })).map(function(v){ return '<option' + (v === tp ? " selected" : "") + '>' + esc(v) + '</option>'; }).join("");
+  var conTodo = function(fijos, datos){ return fijos.concat(uniq(datos).filter(function(v){ return fijos.indexOf(v) < 0; })); };
+  $("#callLevel").innerHTML = '<option value="">' + esc(t("all_levels")) + '</option>' + conTodo(NIVELES_CONV, O.map(function(o){ return o.nivel; })).filter(function(v){ return v !== "Todos"; }).map(function(v){ return '<option' + (v === nv ? " selected" : "") + '>' + esc(v) + '</option>'; }).join("");
+  $("#callType").innerHTML = '<option value="">' + esc(t("all_types")) + '</option>' + conTodo(TIPOS_CONV, O.map(function(o){ return o.tipo; })).map(function(v){ return '<option' + (v === tp ? " selected" : "") + '>' + esc(v) + '</option>'; }).join("");
 };
 var calMes = 0, mesHoy = new Date().getMonth() + 1;
 var nombreMes = function(m, forma){ try { return new Intl.DateTimeFormat(lang, {month: forma || "long"}).format(new Date(2026, m - 1, 15)); } catch(e){ return String(m); } };
@@ -2039,7 +2050,7 @@ var tarjetaProg = function(o){
 };
 var pintarConvocatorias = function(){
   var q = norm($("#callSearch").value.trim()), nv = $("#callLevel").value, tp = $("#callType").value, prog = tabConv === "programas";
-  var pasa = function(o){ return (!nv || o.nivel === nv || o.nivel === "Todos") && (!tp || o.tipo === tp) && (!q || norm([o.titulo, o.entidad, o.pais, o.area, o.descripcion].join(" ")).indexOf(q) >= 0); };
+  var pasa = function(o){ return casaNivel(o, nv) && (!tp || o.tipo === tp) && (!q || norm([o.titulo, o.entidad, o.pais, o.area, o.descripcion].join(" ")).indexOf(q) >= 0); };
   $("#callTabs").innerHTML = [["abiertas", t("calls_tab_open"), abiertas.length], ["programas", t("calls_tab_prog"), PROG.length]].map(function(x){
     return '<button type="button" data-tab="' + x[0] + '" aria-pressed="' + (tabConv === x[0]) + '">' + esc(x[1]) + ' <span class="muted">' + x[2] + '</span></button>';
   }).join("");

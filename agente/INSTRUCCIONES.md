@@ -100,6 +100,8 @@ Valores permitidos:
 - Swiss Government Excellence Scholarships — https://www.sbfi.admin.ch/scholarships_eng
 - OEA — https://www.oas.org/es/becas/ · AGCID (Chile) — https://www.agci.cl
 - Becas de Excelencia del Gobierno de México (AMEXCID) · ELAP (Canadá) · Chevening
+- Doctorado e investigación: Acciones Marie Skłodowska-Curie — https://marie-sklodowska-curie-actions.ec.europa.eu (plazas de doctorado en https://euraxess.ec.europa.eu/jobs) · Fundación «la Caixa» — https://lacaixafoundation.org
+- CLACSO · convocatorias (becas de investigación y concursos; revisar por si aparecen becas de posgrado) — https://www.clacso.org (sección Convocatorias)
 
 ## Cómo se ejecuta
 
