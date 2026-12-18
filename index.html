@@ -292,6 +292,7 @@ section.view.active{display:block}
 .call.prog{border-left-color:#6fafab}
 .due.every{background:color-mix(in srgb,#6fafab 18%,transparent);color:var(--ink)}
 .prog-when{margin:0;font-size:.93rem}
+.nota-parcial{margin:0;padding:8px 12px;border-left:4px solid #e0884a;background:color-mix(in srgb,#e0884a 12%,transparent);border-radius:6px;font-size:.92rem;font-weight:500}
 .cal-meses{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;width:100%}
 .cal-mes{position:relative;overflow:hidden;display:grid;justify-items:center;gap:3px;padding:9px 3px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;min-width:0}
 .cal-mes b{font-weight:600;font-size:var(--fs-sm);text-transform:capitalize;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
@@ -1763,7 +1764,7 @@ if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; 
 </script>
 <script src="data/interfaz.js?v=20261216a"></script>
 <script src="data/contenido.js?v=20261210b"></script>
-<script src="data/ofertas.js?v=20261217a"></script>
+<script src="data/ofertas.js?v=20261217b"></script>
 <script src="data/comunidad.js?v=20261215b"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261109f"></script>
@@ -1860,7 +1861,8 @@ var tarjetaConv = function(o, corta){
   var due = !o.fecha_limite ? '<span class="due none">' + esc(t("tbd")) + '</span>'
     : '<span class="due' + (d <= 14 ? " soon" : "") + '">' + esc(d === 0 ? t("today") : d === 1 ? t("tomorrow") : t("closes_on", {d: fecha(o.fecha_limite)})) + (d > 1 && d <= 14 ? " · " + esc(t("days", {n: d})) : "") + '</span>';
   var h = '<div class="call' + (d !== null && d <= 14 ? ' urgent' : '') + '"><div class="top-row"><h3 lang="es">' + esc(o.titulo) + '</h3>' + due + '</div>' +
-    '<div class="meta" lang="es"><span class="chip">' + esc(o.tipo) + '</span><span class="chip">' + esc(o.nivel) + '</span><span>' + esc(o.pais) + '</span></div>';
+    '<div class="meta" lang="es"><span class="chip">' + esc(o.tipo) + '</span><span class="chip">' + esc(o.nivel) + '</span><span>' + esc(o.pais) + '</span></div>' +
+    (o.nota ? '<p class="nota-parcial" lang="es">' + esc(o.nota) + '</p>' : '');
   if (!corta){
     h += '<details><summary>' + esc(t("details")) + '</summary><p lang="es">' + esc(o.descripcion) + '</p><dl>' +
       '<dt>' + esc(t("entity")) + '</dt><dd lang="es">' + esc(o.entidad) + '</dd>' +
@@ -2023,6 +2025,7 @@ var tarjetaProg = function(o){
   return '<div class="call prog"><div class="top-row"><h3 lang="es">' + esc(o.titulo) + '</h3>' + estadoProg(o) + '</div>' +
     '<div class="meta" lang="es"><span class="chip">' + esc(o.tipo) + '</span><span class="chip">' + esc(o.nivel) + '</span><span>' + esc(o.pais) + '</span></div>' +
     barraProg(o) +
+    (o.nota ? '<p class="nota-parcial" lang="es">' + esc(o.nota) + '</p>' : '') +
     '<p class="prog-when"><b>' + esc(t("prog_when")) + '</b> <span lang="es">' + esc(o.apertura) + '</span></p>' +
     '<details><summary>' + esc(t("details")) + '</summary><p lang="es">' + esc(o.descripcion) + '</p><dl>' +
       '<dt>' + esc(t("entity")) + '</dt><dd lang="es">' + esc(o.entidad) + '</dd>' +

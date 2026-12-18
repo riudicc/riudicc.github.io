@@ -2457,7 +2457,8 @@ window.OFERTAS=[
   "enlace": "https://www.oas.org/en/scholarships/PAEC/2026/2026-2027%20OAS%20-%20The%20UDD%20Scholarship%20Program%20Announcement.pdf",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-12-15"
+  "revisado": "2026-12-15",
+  "nota": "Beca parcial, no cubre el 100 %: la persona becada paga 400 dólares."
  },
  {
   "id": "boell-sur-place-mexico-2027",
@@ -2559,6 +2560,38 @@ window.OFERTAS=[
   "meses": [
    1,
    2
+  ]
+ },
+ {
+  "id": "prog-oea-paec",
+  "estado": "Aprobada",
+  "tipo_registro": "programa",
+  "origen": "manual",
+  "titulo": "Becas de la OEA con universidades socias (PAEC)",
+  "entidad": "Organización de los Estados Americanos (OEA), Programa de Alianzas para la Educación y la Capacitación",
+  "tipo": "Beca",
+  "pais": "Varios países",
+  "nivel": "Postgrado",
+  "modalidad": "Virtual",
+  "area": "Varias",
+  "apertura": "Hay convocatorias a lo largo del año, cada una con su universidad. En 2026: Universidad Europea (maestrías a distancia) cerró el 30 de septiembre; UNIR, EP Newman y UNIR México en octubre; American University Washington College of Law (LL.M.) el 1 y el 30 de noviembre; el apoyo complementario Secihti-OEA (México) el 30 de noviembre; y la Universidad del Desarrollo (Chile) cierra el 31 de enero de 2027.",
+  "descripcion": "Para ciudadanos o residentes permanentes de los Estados miembros de la OEA (América Latina, el Caribe, Estados Unidos y Canadá; España no es miembro). Cada universidad fija sus requisitos y casi siempre hay que conseguir antes la admisión en el programa. Muchas son maestrías a distancia. No pueden postular quienes ya tienen una beca de la OEA.",
+  "cubre": "Beca parcial, no cubre el 100 %. Las becas de la OEA con universidades socias suelen cubrir solo una parte de la matrícula (a menudo entre el 50 % y el 60 %) y la persona becada paga el resto. Revisa el porcentaje exacto en cada convocatoria antes de postular. Ejemplos: en American University Washington College of Law la beca es el 50 % de la matrícula; en el certificado de la Universidad del Desarrollo, 3,400 de 3,800 dólares.",
+  "nota": "Beca parcial, no cubre el 100 %. Las becas de la OEA con universidades socias suelen cubrir solo una parte de la matrícula (a menudo entre el 50 % y el 60 %) y la persona becada paga el resto. Revisa el porcentaje exacto en cada convocatoria antes de postular.",
+  "enlace": "https://www.oas.org/es/becas/",
+  "fecha_limite": "",
+  "plazas": "",
+  "contacto": "",
+  "apoyos_inclusion": false,
+  "revisado": "2026-12-17",
+  "meses": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   1
   ]
  }
 ];
