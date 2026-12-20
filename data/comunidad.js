@@ -492,7 +492,7 @@ window.COMUNIDAD={
    "slug": "minguez-2025-oficinas-de-internacionalizacion",
    "tipo": "Conferencia",
    "anio": 2025,
-   "fecha": "2025-08-28",
+   "fecha": "2025-08-27",
    "titulo": "Guía para la creación, gestión y fortalecimiento de las oficinas de internacionalización universitaria en América Latina y el Caribe",
    "autores": [
     "Emilio Mínguez Torres"
@@ -501,7 +501,7 @@ window.COMUNIDAD={
     "Mínguez Torres, E."
    ],
    "institucion": "Universidad del Caribe (UNICARIBE)",
-   "revista_evento": "II Encuentro Internacional RIUDICC, Ciudad de Guatemala, 28 de agosto de 2025",
+   "revista_evento": "II Encuentro Internacional RIUDICC, Ciudad de Guatemala, 27 de agosto de 2025",
    "idioma": "es",
    "temas": [
     "Gestión de la internacionalización",
@@ -523,7 +523,7 @@ window.COMUNIDAD={
    "nota": "Nota editorial: texto editado a partir de la transcripción de la conferencia y reorganizado por temas para su lectura. Se conservan las ideas y expresiones del ponente; se han eliminado repeticiones, frases incompletas, pasajes ininteligibles y las referencias a las diapositivas, así como los saludos y las menciones personales.",
    "pdf": "docs/publicaciones/minguez-2025-oficinas-de-internacionalizacion.pdf",
    "permiso": false,
-   "permiso_nota": "Publicada por decisión de la coordinación (Suany Rosario), 2026-12-19. Falta la autorización del ponente: al recibirla, cambiar \"permiso\" a true. Fecha (28 de agosto de 2025) por confirmar con el programa."
+   "permiso_nota": "Publicada por decisión de la coordinación (Suany Rosario), 2026-12-19. Falta la autorización del ponente: al recibirla, cambiar \"permiso\" a true. Fecha (27 de agosto de 2025) confirmada por la coordinación con la hora de la grabación y el programa del encuentro."
   }
  ],
  "blog": [
