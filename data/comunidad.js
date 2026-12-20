@@ -563,6 +563,24 @@ window.COMUNIDAD={
  ],
  "blog": [
   {
+   "slug": "de-los-convenios-a-la-colaboracion-academica",
+   "titulo": {
+    "es": "De los convenios a la colaboración académica internacional"
+   },
+   "autor": "Suany Rosario",
+   "cargo": "Universidad Autónoma de Santo Domingo (UASD)",
+   "institucion": "universidad_autonoma_santo_domingo",
+   "evento": "",
+   "fecha": "2026-12-20",
+   "extracto": {
+    "es": "Una universidad puede tener numerosos convenios internacionales y encontrar dificultades para convertirlos en actividades que beneficien a su comunidad."
+   },
+   "texto": {
+    "es": "<p>Una universidad puede tener numerosos convenios internacionales y encontrar dificultades para convertirlos en actividades que beneficien a su comunidad. ¿Qué hace falta para que esos acuerdos se traduzcan en oportunidades de formación, investigación y movilidad?</p><p>Durante el tiempo que trabajamos en RIUDICC, hemos aprendido y compartido experiencias sobre la gestión de recursos y los desafíos que enfrentamos al trabajar la cooperación con otras instituciones internacionales.</p><h3>Los convenios y su puesta en marcha</h3><p>Hemos hablado de las dificultades que aparecen cuando un convenio marco se firma antes de definir las actividades que desarrollarán las instituciones.</p><p>Una de las experiencias compartidas mostró cómo una colaboración previa en investigación había servido de base para formalizar un acuerdo. El trabajo entre los equipos permitió identificar intereses comunes y dar contenido académico al convenio.</p><p>Esta experiencia invita a revisar cómo se gestionan los acuerdos internacionales. ¿Quién dará seguimiento a las actividades? ¿Qué recursos se necesitan? ¿Cómo sabremos si el convenio está beneficiando a estudiantes, docentes e investigadores?</p><p>Responder estas preguntas desde el inicio puede facilitar el trabajo de las oficinas responsables.</p><h3>Otras formas de participar</h3><p>La disponibilidad de recursos para financiar viajes fue otra de las preocupaciones que compartimos. Las clases espejo y las experiencias de colaboración virtual aparecieron entre las posibilidades para ampliar la participación de estudiantes y docentes.</p><p>Estas modalidades permiten que profesores de distintas universidades compartan actividades de enseñanza y que sus estudiantes intercambien experiencias desde sus propias aulas. Su organización requiere coordinación académica, objetivos de aprendizaje compartidos y una planificación que tenga en cuenta las condiciones de cada grupo.</p><h3>Cómo conocer los resultados</h3><p>Destacamos la importancia de contar con indicadores para valorar el trabajo de las oficinas de relaciones internacionales.</p><p>Además de registrar los convenios firmados y las movilidades realizadas, conviene conocer cuántos acuerdos dieron lugar a actividades académicas, qué proyectos de investigación se desarrollaron y quiénes pudieron participar.</p><p>La experiencia deja una pregunta útil para nuestras universidades. De los convenios que hemos firmado, ¿cuántos mantienen hoy una colaboración activa y qué oportunidades han generado para nuestra comunidad?</p>"
+   },
+   "permiso": true
+  },
+  {
    "slug": "quien-es-la-mas-vulnerable",
    "titulo": {
     "es": "¿Quién es la más vulnerable?"
