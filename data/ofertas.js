@@ -2,10 +2,90 @@
    - Para añadir una convocatoria, copia una entrada existente, cámbiala y súbela (ver README.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-12-15.
+   Última revisión: 2026-12-21.
    - tipo_registro "programa": becas y movilidades que abren cada año. No tienen fecha_limite;
      el campo "apertura" dice cuándo suelen abrir. Revisarlas una vez al año. */
 window.OFERTAS=[
+ {
+  "id": "erasmus-mundus-emle-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "EMLE – Máster Europeo en Derecho y Economía (Erasmus Mundus), ingreso 2027-2028",
+  "entidad": "Consorcio EMLE – Erasmus Mundus",
+  "tipo": "Beca",
+  "pais": "Varios países europeos del consorcio",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Derecho y economía",
+  "fecha_limite": "2026-12-31",
+  "plazas": "",
+  "cubre": "Beca Erasmus Mundus (EMJM) de hasta 1,400 € al mes, que cubre viaje, visado, instalación y manutención. Además, hasta dos becas EMLE Outreach de exención total de matrícula.",
+  "descripcion": "Plazo para solicitantes no europeos: 31 de diciembre de 2026 a las 23:59 (la página indica CET en un lugar y CEST en otro); solicitantes europeos: 15 de enero de 2027. Solicitud en línea en apply.emle.org; para optar a la beca Erasmus Mundus basta marcar la casilla del formulario. Requisitos: al menos 240 ECTS o equivalente; se prefiere formación en derecho o economía, pero se aceptan otras titulaciones con carta de motivación. Pueden postular estudiantes de último año que se gradúen antes de julio. Documentos: títulos y notas, carta de motivación de una página, al menos una carta de recomendación (formulario EMLE) y prueba de residencia (el pasaporte no sirve). El certificado de inglés solo se pide tras la admisión.",
+  "enlace": "https://emle.org/application-2/",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmus-mundus-emabg-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "EMABG – Máster Europeo en Biodiversidad y Genómica Animal (Erasmus Mundus), ingreso 2027",
+  "entidad": "Consorcio EMABG (BOKU Viena, Göttingen, Wageningen, SLU Uppsala, NMBU Ås y AgroParisTech) – Erasmus Mundus",
+  "tipo": "Beca",
+  "pais": "Austria, Alemania, Países Bajos, Suecia, Noruega y Francia",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Biodiversidad animal, genética, genómica y mejora animal",
+  "fecha_limite": "2027-01-15",
+  "plazas": "",
+  "cubre": "Beca Erasmus Mundus: costes de participación cubiertos y 1,400 € al mes.",
+  "descripcion": "Convocatoria del tercer ingreso abierta desde el 15 de septiembre de 2026 hasta el 15 de enero de 2027 (la página no indica hora), tanto para quienes piden beca como para quienes se autofinancian. Selección por expediente (50 %), vídeo de motivación (20 %), CV (20 %) y carta de recomendación (10 %). Quienes no son de la UE deben graduarse antes del 15 de marzo. Se exige el nivel de inglés de las universidades socias, sin excepciones. Se estudia en dos universidades del consorcio según el itinerario elegido. Solicitud en el portal emabg.boku.ac.at.",
+  "enlace": "https://www.emabg.eu/application/",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmus-mundus-steps-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "STEPS – Máster Erasmus Mundus en Transporte Sostenible y Sistemas Eléctricos de Potencia, ingreso 2027",
+  "entidad": "Consorcio STEPS (coordinado por la Universidad de Oviedo, con Kiel, Politécnico de Coimbra y Sapienza Roma) – Erasmus Mundus",
+  "tipo": "Beca",
+  "pais": "España, Alemania, Portugal e Italia",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Ingeniería eléctrica, electrónica de potencia, transporte sostenible",
+  "fecha_limite": "2027-01-15",
+  "plazas": "",
+  "cubre": "Beca Erasmus Mundus de 1,400 € al mes durante el programa (hasta 24 meses), con beca completa (matrícula y manutención) o exención de matrícula.",
+  "descripcion": "Formulario en línea del sistema de solicitudes EMJMD STEPS hasta el 15 de enero de 2027 (fecha indicada como aproximada y sin hora); en el formulario se indica si se opta a la beca Erasmus Mundus. Requisitos: grado en ingeniería de al menos tres años y 180 ECTS; inglés B2 (IELTS 6, TOEFL iBT 79 o PTE 55) si no es la lengua materna; documentos en inglés. Si se es seleccionado, hay que enviar copias en papel por correo. Resultados informales hacia el 15-31 de marzo de 2027; inicio en septiembre de 2027.",
+  "enlace": "https://www.emjmdstepsrock.eu/admission",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmus-mundus-amase-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "AMASE – Máster Erasmus Mundus en Ciencia e Ingeniería de Materiales Avanzados, ingreso 2027-2028",
+  "entidad": "Escuela Europea de Materiales (EUSMAT) – Consorcio AMASE (LTU, UPC, UdS, UL, MUL y UNIPD) – Erasmus Mundus",
+  "tipo": "Beca",
+  "pais": "Suecia, España, Alemania, Francia, Austria e Italia",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Ciencia e ingeniería de materiales",
+  "fecha_limite": "2027-02-15",
+  "plazas": "",
+  "cubre": "Becas Erasmus Mundus completas y parciales (la página no detalla montos).",
+  "descripcion": "Plazos para candidaturas a beca Erasmus Mundus (UE y terceros países): 15 de enero de 2027 si se empieza en LTU (Luleå) y 15 de febrero de 2027 si se empieza en UPC, UdS, UL, MUL o UNIPD. Candidaturas autofinanciadas de terceros países: 31 de marzo de 2027. La página no indica hora ni zona horaria. Solicitud en línea en el portal de EUSMAT.",
+  "enlace": "https://www.eusmat.net/international-studies/master/amase/application/deadlines/",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
  {
   "id": "unesco-icde-estancia-internacional-2027",
   "estado": "Aprobada",
@@ -2012,7 +2092,7 @@ window.OFERTAS=[
   "enlace": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
   "contacto": "",
   "apoyos_inclusion": false,
-  "revisado": "2026-12-14",
+  "revisado": "2026-12-21",
   "meses": [
    10,
    11,
