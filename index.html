@@ -296,11 +296,12 @@ section.view.active{display:block}
 .call.prog{border-left-color:#6fafab}
 .due.every{background:color-mix(in srgb,#6fafab 18%,transparent);color:var(--ink)}
 .prog-when{margin:0;font-size:.93rem}
-/* Escuchar: lectura en voz alta de noticias, blog, publicaciones y testimonios */
-.lector{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0}
-.lector .btn{min-height:34px;padding:5px 12px;gap:6px;font-size:.88rem}
-.lector .btn svg{width:15px;height:15px;fill:currentColor;flex:none}
-.lector .lec-min{font-weight:400;opacity:.85}
+/* Escuchar: lectura en voz alta de la descripción de la red, noticias, blog, publicaciones y testimonios */
+.lector{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0}
+.head>.lector{margin-top:6px}
+.lector .btn{justify-content:center;min-width:32px;height:32px;padding:0 7px;font-size:.8rem;line-height:1}
+.lector .btn svg{width:16px;height:16px;fill:currentColor;flex:none}
+.lector .lec-min{margin-left:4px;font-size:.85rem;color:var(--muted);cursor:pointer}
 .lector .lec-aviso{flex-basis:100%;margin:0}
 .lector [hidden]{display:none}
 .lec-on{background:var(--sky-soft);border-radius:6px;box-shadow:0 0 0 6px var(--sky-soft)}
@@ -3162,7 +3163,7 @@ document.addEventListener("click", function(e){
 var LECTOR = (function(){
   var S = window.speechSynthesis, ok = !!(S && window.SpeechSynthesisUtterance);
   var ACENTO = {es: ["es-do", "es-us", "es-419", "es-mx", "es-co", "es-es"], en: ["en-us", "en-gb"], it: ["it-it"], fr: ["fr-fr", "fr-ca"]};
-  var VEL = [1, 1.25, 1.5, 0.8], ICO = {play: "M8 5v14l11-7z", pausa: "M7 5h4v14H7zM13 5h4v14h-4z"};
+  var VEL = [1, 1.25, 1.5, 0.8], ICO = {play: "M4 9v6h4l5 5V4L8 9zM15.5 8.2v7.6a4.2 4.2 0 0 0 0-7.6zM15.5 3.6v2.1a6.6 6.6 0 0 1 0 12.6v2.1a8.6 8.6 0 0 0 0-16.8z", sigue: "M8 5v14l11-7z", pausa: "M7 5h4v14H7zM13 5h4v14h-4z"};
   var caja = null, trozos = [], pos = 0, estado = "listo", turno = 0, vel = 1, actual = null, marcado = null, vigia = null;
   try { var g = +localStorage.getItem("riudicc-lectura"); if (VEL.indexOf(g) >= 0) vel = g; } catch (e) {}
   var voz = function(l){
@@ -3186,10 +3187,11 @@ var LECTOR = (function(){
   var pintar = function(){
     if (!caja) return;
     var min = Math.max(1, Math.round(trozos.reduce(function(n, x){ return n + x.txt.split(/\s+/).length; }, 0) / (150 * vel)));
-    caja.querySelector("path").setAttribute("d", estado === "leyendo" ? ICO.pausa : ICO.play);
-    caja.querySelector(".lec-t").textContent = t(estado === "leyendo" ? "lec_pause" : estado === "pausa" ? "lec_resume" : "lec_play");
-    caja.querySelector(".lec-min").textContent = estado === "listo" ? "· " + t("lec_min", {n: min}) : "";
-    caja.querySelector(".lec-stop").hidden = estado === "listo";
+    caja.querySelector("path").setAttribute("d", estado === "leyendo" ? ICO.pausa : estado === "pausa" ? ICO.sigue : ICO.play);
+    var bp = caja.querySelector(".lec-play"), et = t(estado === "leyendo" ? "lec_pause" : estado === "pausa" ? "lec_resume" : "lec_play");
+    bp.title = et; bp.setAttribute("aria-label", et + (estado === "listo" ? ", " + t("lec_min", {n: min}) : ""));
+    var m = caja.querySelector(".lec-min"); m.textContent = et + " · " + t("lec_min", {n: min}); m.hidden = estado !== "listo";
+    caja.querySelector(".lec-stop").hidden = caja.querySelector(".lec-vel").hidden = estado === "listo";
     var b = caja.querySelector(".lec-vel"); b.textContent = String(vel).replace(".", lang === "en" ? "." : ",") + "×"; b.setAttribute("aria-label", t("lec_speed") + ": " + b.textContent);
   };
   var callar = function(){ turno++; actual = null; clearTimeout(vigia); if (ok && (S.speaking || S.pending)) S.cancel(); };
@@ -3211,10 +3213,10 @@ var LECTOR = (function(){
   var leer = function(){ callar(); estado = "leyendo"; caja.querySelector(".lec-aviso").hidden = true; pintar(); seguir(); };
   var montar = function(vista){
     parar(); if (caja) caja.remove(); caja = null; trozos = [];
-    var art = ok && {noticia: "#article", entrada: "#post", publicacion: "#pubDetalle", testimonio: "#tmDetalle"}[vista];
+    var art = ok && {noticia: "#article", entrada: "#post", publicacion: "#pubDetalle", testimonio: "#tmDetalle", red: "#v-red"}[vista];
     art = art && $(art); if (!art) return;
-    var cont = art.querySelector(".content"); if (!cont) return;
-    $$("h1, .lead, .paper-abs h2, .paper-abs p:not(.small), .content p, .content h2, .content h3, .content h4, .content li, .content blockquote").forEach(function(el){
+    var cont = art.querySelector(".content, #about"); if (!cont) return;
+    $$("h1, .lead, #about p, .paper-abs h2, .paper-abs p:not(.small), .content p, .content h2, .content h3, .content h4, .content li, .content blockquote").forEach(function(el){
       if (!art.contains(el) || el.querySelector("p, li, blockquote")) return;
       var con = el.closest("[lang]"), l = ((con && con.getAttribute("lang")) || lang).slice(0, 2);
       partir(el.textContent.replace(/\s+/g, " ").trim()).forEach(function(f){ trozos.push({el: el, txt: f, lang: l}); });
@@ -3222,12 +3224,13 @@ var LECTOR = (function(){
     if (!trozos.length) return;
     caja = document.createElement("div"); caja.className = "lector"; caja.lang = lang;
     caja.setAttribute("role", "group"); caja.setAttribute("aria-label", t("lec_label"));
-    caja.innerHTML = '<button type="button" class="btn primary lec-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg><span class="lec-t"></span><span class="lec-min"></span></button>' +
-      '<button type="button" class="btn ghost lec-stop" hidden>' + esc(t("lec_stop")) + '</button><button type="button" class="btn ghost lec-vel"></button>' +
+    caja.innerHTML = '<button type="button" class="btn primary lec-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button><span class="lec-min" aria-hidden="true"></span>' +
+      '<button type="button" class="btn ghost lec-stop" title="' + esc(t("lec_stop")) + '" aria-label="' + esc(t("lec_stop")) + '" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg></button><button type="button" class="btn ghost lec-vel" hidden></button>' +
       '<p class="note lec-aviso" role="status" hidden>' + esc(t("lec_none")) + '</p>';
     var antes = art.querySelector(".lead"), sitio = art.querySelector(".paper-abs") || cont;
-    if (antes) antes.after(caja); else sitio.before(caja);
+    if (vista === "red") art.querySelector(".head").append(caja); else if (antes) antes.after(caja); else sitio.before(caja);
     caja.querySelector(".lec-play").addEventListener("click", function(){ if (estado === "leyendo"){ callar(); estado = "pausa"; pintar(); } else leer(); });
+    caja.querySelector(".lec-min").addEventListener("click", leer);
     caja.querySelector(".lec-stop").addEventListener("click", function(){ parar(); caja.querySelector(".lec-play").focus(); });
     caja.querySelector(".lec-vel").addEventListener("click", function(){
       vel = VEL[(VEL.indexOf(vel) + 1) % VEL.length]; try { localStorage.setItem("riudicc-lectura", vel); } catch (e) {}
