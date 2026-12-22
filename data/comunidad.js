@@ -934,6 +934,14 @@ window.COMUNIDAD={
    "url": "https://www.facebook.com/Unicach.Press/photos/d41d8cd9/1634996488658918/",
    "titulo": "Impulsa UNICACH la internacionalización de su comunidad: recibe el paquete de becas RIUDICC 2026-2027",
    "imagen": "img/menciones/facebook-unicach-entrega-becas.jpg"
+  },
+  {
+   "red": "instagram",
+   "autor": "Acento",
+   "fecha": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhQPn2GJKpP/",
+   "titulo": "UASD incorpora Coursera para fortalecer la formación académica y ofrecer microcredenciales",
+   "imagen": "img/menciones/instagram-acento-uasd-coursera.jpg"
   }
  ]
 };

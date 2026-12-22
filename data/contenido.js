@@ -728,6 +728,57 @@ window.RIUDICC={
  ],
  "noticias": [
   {
+   "slug": "uasd-incorpora-coursera-microcredenciales",
+   "fecha": "2026-12-22",
+   "pais": "República Dominicana",
+   "paisCode": "DO",
+   "ciudad": "Santo Domingo",
+   "tags": [
+    "coursera",
+    "microcredenciales",
+    "internacionalización en casa",
+    "formación en línea",
+    "uasd",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/uasd-coursera-microcredenciales-2026.jpg",
+     "alt": "Vista del campus de la Universidad Autónoma de Santo Domingo bajo un cielo azul, con el techo rojo del aula magna en el centro y edificios universitarios a los lados."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_autonoma_santo_domingo"
+   ],
+   "fuente": {
+    "nombre": "Acento.com.do",
+    "url": "https://acento.com.do/actualidad/uasd-incorpora-coursera-para-fortalecer-la-formacion-academica-y-ofrecer-microcredenciales-9811844.html"
+   },
+   "textos": {
+    "es": {
+     "title": "La UASD incorpora Coursera para fortalecer la formación académica y ofrecer microcredenciales",
+     "contentDescription": "Con licencias de Coursera for Campus adquiridas en el marco de RIUDICC, la UASD ofrecerá cursos especializados y microcredenciales a estudiantes, docentes y personal administrativo.",
+     "content": "<p>La Universidad Autónoma de Santo Domingo (UASD) adquirió licencias de acceso a Coursera for Campus para ampliar la formación en línea de estudiantes, docentes y personal administrativo. La iniciativa forma parte de RIUDICC, la Red Internacional de Universidades para el Desarrollo Inclusivo y el Intercambio Científico y Cultural, cofinanciada por la Unión Europea a través del programa Erasmus+.</p><p>El rector, Jorge Asjana David, explicó que la plataforma permitirá a la comunidad universitaria acceder a cursos especializados y a programas de microcredenciales en múltiples áreas del conocimiento.</p><p>En la presentación participaron la vicerrectora de Investigación y Posgrado, Juana Encarnación; el director general de Investigación Científica y Tecnológica, Manuel Colomé Hidalgo, y la coinvestigadora del proyecto, Suany Rosario.</p><p>La UASD prevé abrir convocatorias y rutas de formación para que su comunidad aproveche las licencias. Con esta iniciativa, la internacionalización en casa que impulsa RIUDICC llega a la universidad: formación de instituciones de todo el mundo sin necesidad de viajar. Más información en la <a href=\"https://uasd.edu.do/uasd-fortalece-la-formacion-academica-con-licencias-de-coursera-para-impartir-cursos-de-microcredenciales/\" target=\"_blank\" rel=\"noopener\">nota de la UASD</a>.</p>"
+    },
+    "en": {
+     "title": "UASD adds Coursera to strengthen academic training and offer micro-credentials",
+     "contentDescription": "With Coursera for Campus licences obtained through RIUDICC, UASD will offer specialised courses and micro-credentials to students, teaching staff and administrative staff.",
+     "content": "<p>The Universidad Autónoma de Santo Domingo (UASD) has acquired Coursera for Campus licences to expand online training for students, teaching staff and administrative staff. The initiative is part of RIUDICC, the International Network of Universities for Inclusive Development and Scientific and Cultural Exchange, co-funded by the European Union through the Erasmus+ programme.</p><p>Rector Jorge Asjana David explained that the platform will give the university community access to specialised courses and micro-credential programmes across many fields of knowledge.</p><p>The presentation was attended by the Vice-Rector for Research and Graduate Studies, Juana Encarnación; the Director General of Scientific and Technological Research, Manuel Colomé Hidalgo; and the project's co-researcher, Suany Rosario.</p><p>UASD plans to open calls and training pathways so that its community can make the most of the licences. With this initiative, the internationalisation at home promoted by RIUDICC reaches the university: training from institutions around the world without the need to travel. More information in the <a href=\"https://uasd.edu.do/uasd-fortalece-la-formacion-academica-con-licencias-de-coursera-para-impartir-cursos-de-microcredenciales/\" target=\"_blank\" rel=\"noopener\">UASD article</a>.</p>"
+    },
+    "it": {
+     "title": "L'UASD introduce Coursera per rafforzare la formazione accademica e offrire microcredenziali",
+     "contentDescription": "Con le licenze di Coursera for Campus ottenute nell'ambito di RIUDICC, l'UASD offrirà corsi specialistici e microcredenziali a studenti, docenti e personale amministrativo.",
+     "content": "<p>L'Universidad Autónoma de Santo Domingo (UASD) ha acquisito licenze di accesso a Coursera for Campus per ampliare la formazione online di studenti, docenti e personale amministrativo. L'iniziativa fa parte di RIUDICC, la Rete internazionale di università per lo sviluppo inclusivo e lo scambio scientifico e culturale, cofinanziata dall'Unione europea tramite il programma Erasmus+.</p><p>Il rettore, Jorge Asjana David, ha spiegato che la piattaforma permetterà alla comunità universitaria di accedere a corsi specialistici e a programmi di microcredenziali in molti ambiti del sapere.</p><p>Alla presentazione hanno partecipato la prorettrice alla Ricerca e agli Studi post-laurea, Juana Encarnación; il direttore generale della Ricerca scientifica e tecnologica, Manuel Colomé Hidalgo; e la co-ricercatrice del progetto, Suany Rosario.</p><p>L'UASD prevede di aprire bandi e percorsi formativi perché la sua comunità possa sfruttare le licenze. Con questa iniziativa, l'internazionalizzazione a casa promossa da RIUDICC arriva all'università: formazione di istituzioni di tutto il mondo senza bisogno di viaggiare. Maggiori informazioni nella <a href=\"https://uasd.edu.do/uasd-fortalece-la-formacion-academica-con-licencias-de-coursera-para-impartir-cursos-de-microcredenciales/\" target=\"_blank\" rel=\"noopener\">notizia dell'UASD</a>.</p>"
+    },
+    "fr": {
+     "title": "L'UASD intègre Coursera pour renforcer la formation académique et proposer des microcertifications",
+     "contentDescription": "Grâce aux licences Coursera for Campus obtenues dans le cadre de RIUDICC, l'UASD proposera des cours spécialisés et des microcertifications aux étudiants, aux enseignants et au personnel administratif.",
+     "content": "<p>L'Universidad Autónoma de Santo Domingo (UASD) a acquis des licences d'accès à Coursera for Campus afin d'élargir la formation en ligne de ses étudiants, de ses enseignants et de son personnel administratif. L'initiative s'inscrit dans RIUDICC, le Réseau international d'universités pour le développement inclusif et l'échange scientifique et culturel, cofinancé par l'Union européenne dans le cadre du programme Erasmus+.</p><p>Le recteur, Jorge Asjana David, a expliqué que la plateforme permettra à la communauté universitaire d'accéder à des cours spécialisés et à des programmes de microcertifications dans de nombreux domaines.</p><p>La présentation a réuni la vice-rectrice à la Recherche et aux Études supérieures, Juana Encarnación, le directeur général de la Recherche scientifique et technologique, Manuel Colomé Hidalgo, et la co-chercheuse du projet, Suany Rosario.</p><p>L'UASD prévoit d'ouvrir des appels et des parcours de formation pour que sa communauté profite des licences. Avec cette initiative, l'internationalisation à domicile promue par RIUDICC arrive à l'université : des formations d'institutions du monde entier, sans avoir à voyager. Plus d'informations dans l'<a href=\"https://uasd.edu.do/uasd-fortalece-la-formacion-academica-con-licencias-de-coursera-para-impartir-cursos-de-microcredenciales/\" target=\"_blank\" rel=\"noopener\">article de l'UASD</a>.</p>"
+    }
+   }
+  },
+  {
    "slug": "unicach-recibe-paquete-becas-riudicc-2026-2027",
    "fecha": "2026-12-10",
    "pais": "México",
