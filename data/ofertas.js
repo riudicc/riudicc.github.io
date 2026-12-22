@@ -21,7 +21,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-12-31",
   "plazas": "",
   "cubre": "Beca Erasmus Mundus (EMJM) de hasta 1,400 € al mes, que cubre viaje, visado, instalación y manutención. Además, hasta dos becas EMLE Outreach de exención total de matrícula.",
-  "descripcion": "Plazo para solicitantes no europeos: 31 de diciembre de 2026 a las 23:59 (la página indica CET en un lugar y CEST en otro); solicitantes europeos: 15 de enero de 2027. Solicitud en línea en apply.emle.org; para optar a la beca Erasmus Mundus basta marcar la casilla del formulario. Requisitos: al menos 240 ECTS o equivalente; se prefiere formación en derecho o economía, pero se aceptan otras titulaciones con carta de motivación. Pueden postular estudiantes de último año que se gradúen antes de julio. Documentos: títulos y notas, carta de motivación de una página, al menos una carta de recomendación (formulario EMLE) y prueba de residencia (el pasaporte no sirve). El certificado de inglés solo se pide tras la admisión.",
+  "descripcion": "Plazo para solicitantes no europeos: 31 de diciembre de 2026 a las 23:59, hora de Europa central (CET, UTC+1), es decir, a las 6:59 p. m. en República Dominicana; solicitantes europeos: 15 de enero de 2027. Solicitud en línea en apply.emle.org; para optar a la beca Erasmus Mundus basta marcar la casilla del formulario. Requisitos: al menos 240 ECTS o equivalente; se prefiere formación en derecho o economía, pero se aceptan otras titulaciones con carta de motivación. Pueden postular estudiantes de último año que se gradúen antes de julio. Documentos: títulos y notas, carta de motivación de una página, al menos una carta de recomendación (formulario EMLE) y prueba de residencia (el pasaporte no sirve). El certificado de inglés solo se pide tras la admisión.",
   "enlace": "https://emle.org/application-2/",
   "contacto": "",
   "apoyos_inclusion": false
@@ -58,10 +58,10 @@ window.OFERTAS=[
   "nivel": "Postgrado",
   "modalidad": "Presencial",
   "area": "Ingeniería eléctrica, electrónica de potencia, transporte sostenible",
-  "fecha_limite": "2027-01-15",
+  "fecha_limite": "2027-01-08",
   "plazas": "",
   "cubre": "Beca Erasmus Mundus de 1,400 € al mes durante el programa (hasta 24 meses), con beca completa (matrícula y manutención) o exención de matrícula.",
-  "descripcion": "Formulario en línea del sistema de solicitudes EMJMD STEPS hasta el 15 de enero de 2027 (fecha indicada como aproximada y sin hora); en el formulario se indica si se opta a la beca Erasmus Mundus. Requisitos: grado en ingeniería de al menos tres años y 180 ECTS; inglés B2 (IELTS 6, TOEFL iBT 79 o PTE 55) si no es la lengua materna; documentos en inglés. Si se es seleccionado, hay que enviar copias en papel por correo. Resultados informales hacia el 15-31 de marzo de 2027; inicio en septiembre de 2027.",
+  "descripcion": "Formulario en línea del sistema de solicitudes EMJMD STEPS hasta el 8 de enero de 2027, según la portada oficial (la página de admisión da como fecha orientativa el 15 de enero; conviene postular antes del 8). La página oficial aún no confirma el número de becas Erasmus Mundus para el ingreso de 2027; en el formulario se indica si se opta a la beca Erasmus Mundus. Requisitos: grado en ingeniería de al menos tres años y 180 ECTS; inglés B2 (IELTS 6, TOEFL iBT 79 o PTE 55) si no es la lengua materna; documentos en inglés. Si se es seleccionado, hay que enviar copias en papel por correo. Resultados informales hacia el 15-31 de marzo de 2027; inicio en septiembre de 2027.",
   "enlace": "https://www.emjmdstepsrock.eu/admission",
   "contacto": "",
   "apoyos_inclusion": false
