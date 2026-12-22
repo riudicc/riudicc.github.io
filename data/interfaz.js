@@ -615,7 +615,10 @@ window.INTERFAZ={
     "cal_varies": "Fechas variables",
     "cal_today": "Hoy",
     "cal_month_count": "{n} en {m}",
-    "cal_aria": "Filtrar programas por mes"
+    "cal_aria": "Filtrar programas por mes",
+    "news_official": "Nota oficial",
+    "news_official_read": "Leer la nota en {sitio}",
+    "news_press": "También en la prensa"
   },
   "en": {
     "lang_name": "English",
@@ -1228,7 +1231,10 @@ window.INTERFAZ={
     "cal_varies": "Dates vary",
     "cal_today": "Today",
     "cal_month_count": "{n} in {m}",
-    "cal_aria": "Filter programmes by month"
+    "cal_aria": "Filter programmes by month",
+    "news_official": "Official release",
+    "news_official_read": "Read it on {sitio}",
+    "news_press": "Also in the press"
   },
   "it": {
     "lang_name": "Italiano",
@@ -1841,7 +1847,10 @@ window.INTERFAZ={
     "cal_varies": "Date variabili",
     "cal_today": "Oggi",
     "cal_month_count": "{n} a {m}",
-    "cal_aria": "Filtra i programmi per mese"
+    "cal_aria": "Filtra i programmi per mese",
+    "news_official": "Comunicato ufficiale",
+    "news_official_read": "Leggi la notizia su {sitio}",
+    "news_press": "Anche sulla stampa"
   },
   "fr": {
     "lang_name": "Français",
@@ -2454,6 +2463,9 @@ window.INTERFAZ={
     "cal_varies": "Dates variables",
     "cal_today": "Aujourd'hui",
     "cal_month_count": "{n} en {m}",
-    "cal_aria": "Filtrer les programmes par mois"
+    "cal_aria": "Filtrer les programmes par mois",
+    "news_official": "Communiqué officiel",
+    "news_official_read": "Lire l'article sur {sitio}",
+    "news_press": "Également dans la presse"
   }
 };

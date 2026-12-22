@@ -942,6 +942,21 @@ window.COMUNIDAD={
    "url": "https://www.instagram.com/p/DhQPn2GJKpP/",
    "titulo": "UASD incorpora Coursera para fortalecer la formación académica y ofrecer microcredenciales",
    "imagen": "img/menciones/instagram-acento-uasd-coursera.jpg"
+  },
+  {
+   "red": "facebook",
+   "autor": "Acento",
+   "fecha": "2026-12-22",
+   "url": "https://www.facebook.com/share/p/1JixywBUBa/",
+   "titulo": "UASD incorpora Coursera para fortalecer la formación académica y ofrecer microcredenciales",
+   "imagen": "img/menciones/facebook-acento-uasd-coursera.jpg"
+  },
+  {
+   "red": "instagram",
+   "autor": "Apunte (apunte.com.do)",
+   "url": "https://www.instagram.com/p/DhN_b5BlV6X/",
+   "titulo": "UASD adquiere licencias de Coursera para cursos de microcredenciales",
+   "imagen": "img/menciones/instagram-apunte-uasd-coursera.jpg"
   }
  ]
 };

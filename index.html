@@ -296,6 +296,14 @@ section.view.active{display:block}
 .call.prog{border-left-color:#6fafab}
 .due.every{background:color-mix(in srgb,#6fafab 18%,transparent);color:var(--ink)}
 .prog-when{margin:0;font-size:.93rem}
+.news-official{display:grid;gap:6px;padding:16px 18px;border:1px solid var(--line);border-left:5px solid #6fafab;border-radius:10px;background:var(--card);color:var(--ink);text-decoration:none}
+.news-official:hover{border-color:#6fafab}
+.news-official .no-k{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.news-official b{font-size:1.02rem;line-height:1.35}
+.news-official .no-l{font-weight:600;text-decoration:underline}
+.news-press{border-top:1px solid var(--line);padding-top:14px}
+.news-press h2{font-size:1rem;margin:0 0 6px}
+.news-press ul{margin:0;padding-left:1.1em;display:grid;gap:4px}
 .nota-parcial{margin:0;padding:8px 12px;border-left:4px solid #e0884a;background:color-mix(in srgb,#e0884a 12%,transparent);border-radius:6px;font-size:.92rem;font-weight:500}
 .cal-meses{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;width:100%}
 .cal-mes{position:relative;overflow:hidden;display:grid;justify-items:center;gap:3px;padding:9px 3px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;min-width:0}
@@ -1766,10 +1774,10 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261216a"></script>
-<script src="data/contenido.js?v=20261210b"></script>
+<script src="data/interfaz.js?v=20261222a"></script>
+<script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
-<script src="data/comunidad.js?v=20261220a"></script>
+<script src="data/comunidad.js?v=20261222c"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261109f"></script>
 <script src="data/observatorios.js?v=20261109f"></script>
@@ -1988,9 +1996,11 @@ var pintarNoticia = function(n){
     '<div class="meta">' + chipPais(n.paisCode, n.pais) + '<span>' + esc(n.ciudad) + '</span><span>' + fecha(n.fecha) + '</span>' +
     inst.map(function(s){ return '<span class="chip">' + esc(s) + '</span>'; }).join("") + '</div>' +
     '<div' + langAttr(x) + ' style="display:grid;gap:22px"><h1>' + esc(x.title) + '</h1><p class="lead muted">' + esc(x.contentDescription) + '</p>' +
+    (n.fuente && n.fuente.oficial && n.fuente.url ? '<a class="news-official" href="' + esc(n.fuente.url) + '" target="_blank" rel="noopener"><span class="no-k">' + esc(t("news_official")) + ' · ' + esc(n.fuente.nombre) + '</span>' + (n.fuente.titulo ? '<b lang="es">«' + esc(n.fuente.titulo) + '»</b>' : '') + '<span class="no-l">' + esc(t("news_official_read", {sitio: n.fuente.sitio || ""})) + ' ↗</span></a>' : '') +
     (n.imagenes[0] ? foto(n.imagenes[0].url, n.imagenes[0].alt, n.paisCode, n.ciudad) : "") +
     '<div class="content">' + limpiar(x.content || "") + '</div>' +
-    (n.fuente && n.fuente.url ? '<p class="small muted news-src">' + esc(t("news_source")) + ': ' + esc(n.fuente.nombre) + (n.fuente.autor ? ' (' + esc(n.fuente.autor) + ')' : '') + ' · <a href="' + esc(n.fuente.url) + '" target="_blank" rel="noopener">' + esc(t("news_source_link")) + ' ↗</a></p>' : '') + '</div>' +
+    ((n.prensa || []).length ? '<div class="news-press"><h2>' + esc(t("news_press")) + '</h2><ul>' + n.prensa.map(function(p){ return '<li><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.nombre) + ' ↗</a>' + (p.fecha ? ' <span class="muted">· ' + fecha(p.fecha) + '</span>' : '') + '</li>'; }).join("") + '</ul></div>' : '') +
+    (n.fuente && n.fuente.url && !n.fuente.oficial ? '<p class="small muted news-src">' + esc(t("news_source")) + ': ' + esc(n.fuente.nombre) + (n.fuente.autor ? ' (' + esc(n.fuente.autor) + ')' : '') + ' · <a href="' + esc(n.fuente.url) + '" target="_blank" rel="noopener">' + esc(t("news_source_link")) + ' ↗</a></p>' : '') + '</div>' +
     (n.imagenes.length > 1 ? '<div class="gallery">' + n.imagenes.slice(1).map(function(im){ return foto(im.url, im.alt, n.paisCode, n.ciudad); }).join("") + '</div>' : "");
   return x.title;
 };
