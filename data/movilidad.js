@@ -147,12 +147,12 @@ window.MOVILIDAD_RED={
    "per_salen": 49,
    "per_llegan": 13,
    "cuenta": {
-    "es": "Movilidades registradas; datos provisionales",
-    "en": "Registered mobilities; provisional data",
-    "it": "Mobilità registrate; dati provvisori",
-    "fr": "Mobilités enregistrées ; données provisoires"
+    "es": "86 movilidades registradas: 73 de salida y 13 de llegada. Datos provisionales",
+    "en": "86 registered mobilities: 73 outgoing and 13 incoming. Provisional data",
+    "it": "86 mobilità registrate: 73 in uscita e 13 in entrata. Dati provvisori",
+    "fr": "86 mobilités enregistrées : 73 sortantes et 13 entrantes. Données provisoires"
    },
-   "fuente": "Micro-observatorio de movilidad UASD",
+   "fuente": "Observatorio de movilidad de la UASD (más información)",
    "url": "https://riudicc-uasd.pages.dev/#observatorio",
    "fecha_fuente": "2026-11-07",
    "nota": {

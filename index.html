@@ -1455,58 +1455,6 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
         <p class="small muted" id="dmSin"></p>
         <p class="small muted" id="dmFix"></p>
       </section>
-      <section class="mo sec" id="moSec" aria-labelledby="moH">
-        <div class="head">
-          <div class="kicker" data-i18n="mo_kicker"></div>
-          <h2 id="moH" data-i18n="mo_h"></h2>
-          <p class="muted prose" data-i18n="mo_intro"></p>
-        </div>
-        <div class="mo-top">
-          <div class="mo-obs"><span class="small muted" data-i18n="mo_obs"></span><div class="seg" id="moObs" role="group"></div></div>
-          <span class="mo-badge" data-i18n="mo_real"></span>
-        </div>
-        <div class="mo-intro">
-          <h3 id="moTitle"></h3>
-          <p class="small" id="moNote"></p>
-          <p class="small muted"><span id="moUpd"></span> · <a id="moLink" target="_blank" rel="noopener" data-i18n="mo_src"></a></p>
-        </div>
-        <div class="mo-filters">
-          <div class="seg" id="moDir" role="group" data-i18n-aria="f_dir"></div>
-          <div class="seg" id="moDim" role="group" data-i18n-aria="f_dim"></div>
-          <label class="sr" for="moProf" data-i18n="f_prof"></label><select id="moProf"></select>
-          <label class="sr" for="moPais" data-i18n="f_member"></label><select id="moPais"></select>
-          <label class="sr" for="moYear" data-i18n="f_year"></label><select id="moYear"></select>
-          <button type="button" class="btn ghost small-btn" id="moClear" data-i18n="f_clear"></button>
-        </div>
-        <div class="db">
-          <div class="db-hero" id="dbHero"></div>
-          <div class="db-tiles" id="moKpis"></div>
-          <div class="panel db-who"><h3 class="db-h" data-i18n="db_who"></h3><div class="db-donut" id="dbWho"></div></div>
-          <div class="panel db-map">
-            <div class="mo-ph"><h3 class="db-h" data-i18n="c_map"></h3><span class="mo-legend"><i class="dot o"></i><span data-i18n="f_out"></span><i class="dot n"></i><span data-i18n="f_in"></span></span></div>
-            <div class="db-mapin">
-              <div class="mo-mapwrap"><canvas id="moMap" role="img" data-i18n-aria="c_map_aria"></canvas></div>
-              <div class="db-list"><p class="small muted" id="moMapS"></p><ul class="mo-countries" id="moCountries"></ul><p class="small muted" data-i18n="c_fig"></p></div>
-            </div>
-          </div>
-          <div class="panel db-reg">
-            <div class="mo-ph"><h3 class="db-h" data-i18n="db_region"></h3><span class="mo-legend"><i class="dot sxf"></i><span data-i18n="sx_f"></span><i class="dot sxm"></i><span data-i18n="sx_m"></span></span></div>
-            <p class="small muted" data-i18n="db_region_s"></p>
-            <div class="db-sbars" id="dbReg"></div>
-          </div>
-          <div class="panel db-trend">
-            <div class="mo-ph"><h3 class="db-h" data-i18n="db_trend"></h3><span class="mo-legend"><i class="dot o"></i><span data-i18n="f_out"></span><i class="dot n"></i><span data-i18n="f_in"></span></span></div>
-            <p class="small muted" data-i18n="db_trend_s"></p>
-            <div class="db-area" id="moYears"></div>
-            <button type="button" class="btn ghost mo-yall" id="moYAll" hidden data-i18n="c_year_all"></button>
-          </div>
-        </div>
-        <div class="mo-grid db-3">
-          <div class="panel"><h3 class="db-h" data-i18n="c_why"></h3><p class="small muted" data-i18n="c_why_s"></p><div class="mo-bars" id="moWhy"></div></div>
-          <div class="panel"><h3 class="db-h" data-i18n="c_support"></h3><p class="small muted" data-i18n="c_support_s"></p><div class="mo-bars" id="moSupport"></div></div>
-          <div class="panel"><div class="mo-ph"><h3 class="db-h" data-i18n="c_fac"></h3><span class="mo-legend"><i class="dot o"></i><span data-i18n="f_out"></span><i class="dot n"></i><span data-i18n="f_in"></span></span></div><div class="mo-bars" id="moFacB"></div></div>
-        </div>
-      </section>
       <div class="panels sec">
         <div class="panel"><h3 data-i18n="obs_partners"></h3><div class="bars" id="obsPartners"></div></div>
         <div class="panel"><h3 data-i18n="obs_news"></h3><div class="bars" id="obsNews"></div></div>
@@ -1860,9 +1808,8 @@ if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; 
 <script src="data/comunidad.js?v=20261224c"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261224b"></script>
-<script src="data/movilidad.js?v=20261224"></script>
+<script src="data/movilidad.js?v=20261224b"></script>
 <script src="data/estudios.js?v=20261224e"></script>
-<script src="data/observatorios.js?v=20261109f"></script>
 <script src="data/servicios.js?v=20261224b"></script>
 <script src="data/impacto.js?v=20261109f"></script>
 <script src="data/asistente.js?v=20261109f"></script>
@@ -2390,7 +2337,7 @@ $("#guToc").addEventListener("click", function(e){ var a = e.target.closest("a[d
 var pintarTodo = function(){
   pintarEstaticos(); pintarAccesoConvocatorias(); pintarInicio(); pintarRed(); pintarNoticias(); pintarFiltrosConv(); pintarConvocatorias();
   pintarObservatorio(); pintarComunidad(); pintarFicha(); pintarSostenibilidad(); pintarProduccion(); pintarBlog(); pintarContacto(); pintarPrivacidad(); pintarServicios(); pintarImpacto(); pintarAsistente(); pintarInclusion(); pintarGuia(); pintarCreditos();
-  aplicarTema(); pintarGlobo(); pintarListaEstudios(); pintarDatosMovilidad(); pintarMovilidad(); mostrar(true);
+  aplicarTema(); pintarGlobo(); pintarListaEstudios(); pintarDatosMovilidad(); mostrar(true);
 };
 
 /* ---------- Equipo ---------- */
@@ -2472,12 +2419,11 @@ var pintarTestimonios = function(){
   }).join("") + '</div>' : '<div class="empty"><h3>' + esc(t("t_empty_h")) + '</h3><p class="muted">' + esc(t("t_empty_p")) + '</p></div>';
 };
 document.addEventListener("click", function(e){ var b = e.target.closest("#tmFilters button"); if (!b) return; filtroTm = b.getAttribute("data-p"); pintarTestimonios(); });
-/* Micro-observatorios: enlaces de data/comunidad.js más los que tienen datos en data/observatorios.js */
+/* Micro-observatorios y páginas internacionales: enlaces de data/comunidad.js */
 var microObs = function(slug){
   var m = (C.micro_observatorios || []).filter(function(x){ return x.institucion === slug; })[0];
-  var o = (window.OBSERVATORIOS || []).filter(function(x){ return x.institucion === slug; })[0];
-  if (!m && !o) return null;
-  return {url: (m && m.url) || (o && o.url) || "", aqui: !!o, obras: !!(m && m.en_construccion), rel: !!(m && m.tipo === "relaciones"), nombre: (m && m.nombre) || ""};
+  if (!m) return null;
+  return {url: m.url || "", obras: !!(m && m.en_construccion), rel: !!(m && m.tipo === "relaciones"), nombre: (m && m.nombre) || ""};
 };
 /* Rótulo del enlace: micro-observatorio, o la página de relaciones internacionales mientras no lo haya */
 var microRotulo = function(mo){ return mo.nombre || t(mo.rel ? "mx_rel" : mo.obras ? "ct_micro_wip" : "ct_micro"); };
@@ -2715,7 +2661,6 @@ $("#themeBtn").addEventListener("click", function(){
   try { localStorage.setItem("riudicc-tema", tema); } catch (e) {}
   aplicarTema();
   if (window.GLOBO_REDIBUJAR) window.GLOBO_REDIBUJAR();
-  if (typeof pintarMovilidad === "function") pintarMovilidad();
 });
 
 /* ---------- Menús desplegables ---------- */
@@ -3110,203 +3055,6 @@ $("#glViews").addEventListener("click", function(e){ var b = e.target.closest("b
 $("#glInds").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; glInd = b.getAttribute("data-ind"); pintarGlobo(); });
 $("#glList").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; glSel = b.getAttribute("data-code"); pintarGlobo(); MAPA.enfocar(glSel); });
 
-/* ---------- Observatorios de la red: movilidad registrada ---------- */
-var OBSV = (window.OBSERVATORIOS || []).map(function(o){
-  var d = o.datos, filas = d.filas.map(function(f){ var r = {}; d.campos.forEach(function(c, i){ r[c] = d.dic[c][f[i]]; }); return r; });
-  return {o: o, filas: filas};
-});
-/* Observatorio general: todas las filas de todos los micro-observatorios, marcadas con su origen y país miembro */
-var MO_TODAS = [];
-OBSV.forEach(function(x, k){ var inst = instituciones.filter(function(i){ return i.slug === x.o.institucion; })[0]; x.filas.forEach(function(r){ r._o = k; r.miembro = inst ? inst.paisCode : ""; MO_TODAS.push(r); }); });
-var MO_VACIO = function(){ return {sentido: "", dimension: "", perfil: "", miembro: "", anio: ""}; };
-var moSel = 0, moF = MO_VACIO();
-var periodoActual = (function(){ var d = new Date(); return d.getFullYear() + (d.getMonth() >= 6 ? "-II" : "-I"); })();
-var moPasa = function(r, sinAnio){ var F = moF; return (!F.sentido || r.sentido === F.sentido) && (!F.dimension || r.dimension === F.dimension) && (!F.perfil || r.perfil === F.perfil) && (!F.miembro || r.miembro === F.miembro) && (sinAnio || !F.anio || String(r.anio) === F.anio); };
-var moFiltradas = function(){ return MO_TODAS.filter(function(r){ return moPasa(r); }); };
-var moContar = function(rows, k){ var m = {}; rows.forEach(function(r){ var x = m[r[k]] || (m[r[k]] = {k: r[k], out: 0, inn: 0}); if (r.sentido === "SALIENTE") x.out++; else x.inn++; }); return Object.keys(m).map(function(key){ var x = m[key]; x.t = x.out + x.inn; return x; }).sort(function(a, b){ return b.t - a.t || String(a.k).localeCompare(String(b.k)); }); };
-var moBarras = function(id, rows, k, apilado){
-  var data = moContar(rows, k), top = Math.max.apply(null, data.map(function(d){ return d.t; }).concat([1]));
-  if (!data.length){ $(id).innerHTML = '<p class="small muted">' + esc(t("c_empty")) + '</p>'; return; }
-  $(id).innerHTML = data.map(function(d){
-    var w1 = d.out / top * 100, w2 = d.inn / top * 100;
-    return '<div class="mo-row"><span class="mo-lbl" lang="es" title="' + esc(d.k) + '">' + esc(d.k) + '</span><span class="mo-track">' +
-      (apilado ? '<i class="o" style="width:' + w1 + '%"></i><i class="n" style="width:' + w2 + '%"></i>' : '<i class="o" style="width:' + (d.t / top * 100) + '%"></i>') +
-      '</span><b>' + d.t + '</b></div>';
-  }).join("");
-};
-var moSelect = function(id, campo, todos){
-  var vals = MO_TODAS.map(function(r){ return r[campo]; }).filter(function(v, i, a){ return a.indexOf(v) === i; }).sort(function(a, b){ return String(a).localeCompare(String(b), "es"); });
-  $(id).innerHTML = '<option value="">' + esc(t(todos)) + '</option>' + vals.map(function(v){ return '<option value="' + esc(v) + '"' + (String(v) === moF[campo] ? ' selected' : '') + ' lang="es">' + esc(v) + '</option>'; }).join("");
-};
-var moSeg = function(id, campo, opciones){
-  $(id).innerHTML = opciones.map(function(o){ return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (moF[campo] === o[0]) + '">' + esc(t(o[1])) + '</button>'; }).join("");
-};
-var moMapa = function(rows){
-  var cv = $("#moMap"), wrap = cv.parentNode; cv.style.width = "100%"; cv.style.height = "auto"; cv.width = 1; cv.height = 1;
-  var W = wrap.clientWidth || 600, H = Math.round(W * 0.5), dpr = window.devicePixelRatio || 1;
-  cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + "px"; cv.style.height = H + "px";
-  var ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
-  var B = {w: -128, e: 150, n: 62, s: -46};
-  var P = function(lon, lat){ return [(lon - B.w) / (B.e - B.w) * W, (B.n - lat) / (B.n - B.s) * H]; };
-  var linea = tokenColor("--line"), card = tokenColor("--card"), cOut = tokenColor("--sky"), cIn = tokenColor("--coral"), ink = tokenColor("--heading");
-  (window.MUNDO_PAISES || []).forEach(function(p){ p.rings.forEach(function(r){ ctx.beginPath(); r.forEach(function(c, i){ var q = P(c[0], c[1]); if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.closePath(); ctx.fillStyle = linea; ctx.fill(); ctx.strokeStyle = card; ctx.lineWidth = .5; ctx.stroke(); }); });
-  var intl = rows.filter(function(r){ return r.dimension === "INTERNACIONAL"; }), data = moContar(intl, "pais");
-  var coords = {}; OBSV.forEach(function(x){ Object.keys(x.o.coords || {}).forEach(function(k){ coords[k] = x.o.coords[k]; }); });
-  var origenes = OBSV.map(function(x, k){ return k; }).filter(function(k){ return rows.some(function(r){ return r._o === k; }); });
-  var top = Math.max.apply(null, data.map(function(d){ return d.t; }).concat([1]));
-  var curva = function(A, Bp, k){ var mx = (A[0] + Bp[0]) / 2, my = (A[1] + Bp[1]) / 2, dx = Bp[0] - A[0], dy = Bp[1] - A[1]; return [mx - dy * k, my + dx * k]; };
-  origenes.forEach(function(k){ var o = OBSV[k].o, O = P(o.origen[0], o.origen[1]);
-  moContar(intl.filter(function(r){ return r._o === k; }), "pais").forEach(function(d){
-    var c = coords[d.k]; if (!c) return; var D = P(c[0], c[1]);
-    [["out", cOut, -0.22], ["inn", cIn, 0.22]].forEach(function(s){
-      if (!d[s[0]]) return;
-      var A = s[0] === "out" ? O : D, Z = s[0] === "out" ? D : O, C = curva(A, Z, s[2]);
-      ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.quadraticCurveTo(C[0], C[1], Z[0], Z[1]);
-      ctx.strokeStyle = s[1]; ctx.globalAlpha = .75; ctx.lineWidth = 1 + 2.5 * Math.sqrt(d[s[0]] / top); ctx.stroke(); ctx.globalAlpha = 1;
-    });
-  }); });
-  ctx.font = "500 11px " + getComputedStyle(document.body).fontFamily;
-  data.forEach(function(d){
-    var c = coords[d.k]; if (!c) return; var D = P(c[0], c[1]), r = 3 + 9 * Math.sqrt(d.t / top);
-    ctx.beginPath(); ctx.arc(D[0], D[1], r, 0, 2 * Math.PI); ctx.fillStyle = card; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = ink; ctx.stroke();
-    if (d.t >= top * .4){ ctx.fillStyle = ink; ctx.fillText(d.k, D[0] + r + 4, D[1] + 4); }
-  });
-  origenes.forEach(function(k){ var o = OBSV[k].o, O = P(o.origen[0], o.origen[1]);
-    ctx.beginPath(); ctx.arc(O[0], O[1], 5, 0, 2 * Math.PI); ctx.fillStyle = ink; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = card; ctx.stroke();
-    ctx.fillStyle = ink; ctx.font = "600 11px " + getComputedStyle(document.body).fontFamily; ctx.fillText(tx(instituciones.filter(function(i){ return i.slug === o.institucion; })[0] || {textos: {es: {shortName: ""}}}).shortName || "", O[0] + 8, O[1] + 16);
-  });
-  $("#moMapS").textContent = t("c_map_s", {n: data.reduce(function(a, d){ return a + d.t; }, 0), p: data.length});
-  $("#moCountries").innerHTML = data.map(function(d){ return '<li><span lang="es">' + esc(d.k) + '</span><b>' + d.out + ' · ' + d.inn + '</b></li>'; }).join("");
-};
-/* ---------- Dashboard de movilidad ---------- */
-var DB_PAL = ["#1f5f9e", "#6fafab", "#e86360", "#f6c646", "#9fc533", "#5b4fa0", "#b9b9c4"];
-var svgNS = function(tag, at){ return '<' + tag + Object.keys(at).map(function(k){ return ' ' + k + '="' + at[k] + '"'; }).join("") + '/>'; };
-/* Dona: perfiles */
-var dbDona = function(rows){
-  var m = {}; rows.forEach(function(r){ m[r.perfil || "—"] = (m[r.perfil || "—"] || 0) + 1; });
-  var L = Object.keys(m).map(function(k){ return {k: k, v: m[k]}; }).sort(function(a, b){ return b.v - a.v; }), tot = rows.length;
-  if (!tot){ $("#dbWho").innerHTML = '<p class="small muted">' + esc(t("c_empty")) + '</p>'; return; }
-  var R = 70, r = 46, cx = 90, cy = 90, a0 = -Math.PI / 2, arcs = "";
-  L.forEach(function(x, i){
-    var ang = x.v / tot * Math.PI * 2, a1 = a0 + ang, big = ang > Math.PI ? 1 : 0, col = DB_PAL[i % DB_PAL.length];
-    if (L.length === 1){ arcs += '<circle cx="' + cx + '" cy="' + cy + '" r="' + ((R + r) / 2) + '" fill="none" stroke="' + col + '" stroke-width="' + (R - r) + '"/>'; }
-    else {
-      var p = function(rad, a){ return (cx + rad * Math.cos(a)).toFixed(2) + " " + (cy + rad * Math.sin(a)).toFixed(2); };
-      arcs += '<path class="db-arc" d="M' + p(R, a0) + ' A' + R + ' ' + R + ' 0 ' + big + ' 1 ' + p(R, a1) + ' L' + p(r, a1) + ' A' + r + ' ' + r + ' 0 ' + big + ' 0 ' + p(r, a0) + 'Z" fill="' + col + '" style="animation-delay:' + (i * 90) + 'ms"><title>' + esc(x.k + ": " + x.v) + '</title></path>';
-    }
-    a0 = a1;
-  });
-  $("#dbWho").innerHTML = '<svg viewBox="0 0 180 180" class="db-donut-svg" role="img" aria-label="' + esc(t("db_who")) + '">' + arcs +
-    '<text x="90" y="88" text-anchor="middle" class="db-dn">' + tot + '</text><text x="90" y="108" text-anchor="middle" class="db-dl">' + esc(t("db_who_c")) + '</text></svg>' +
-    '<ul class="db-leg">' + L.map(function(x, i){ return '<li><i style="background:' + DB_PAL[i % DB_PAL.length] + '"></i><span lang="es">' + esc(x.k) + '</span><b>' + x.v + '</b><small>' + Math.round(x.v * 100 / tot) + '%</small></li>'; }).join("") + '</ul>';
-};
-/* Barras apiladas por región: mujeres / hombres con porcentaje dentro */
-var dbRegiones = function(rows){
-  var regDe = function(r){ return r.dimension === "NACIONAL" ? "nacional" : (REGION[r.pais] || "otros"); };
-  var c = {}; rows.forEach(function(r){ var g = regDe(r), x = c[g] || (c[g] = {f: 0, m: 0, n: 0}); if (r.sexo === "FEMENINO") x.f++; else if (r.sexo === "MASCULINO") x.m++; else x.n++; });
-  var L = ORDEN_REG.filter(function(g){ return c[g]; }).map(function(g){ var x = c[g]; x.g = g; x.t = x.f + x.m + x.n; return x; }).sort(function(a, b){ return b.t - a.t; });
-  var top = Math.max.apply(null, L.map(function(x){ return x.t; }).concat([1]));
-  $("#dbReg").innerHTML = L.length ? L.map(function(x){
-    var conoc = x.f + x.m, pf = conoc ? Math.round(x.f * 100 / conoc) : 0, w = x.t / top * 100;
-    return '<div class="db-sb"><span class="db-sb-l">' + esc(t("rg_" + x.g)) + '</span><span class="db-sb-t"><span class="db-sb-bar" style="width:' + w + '%">' +
-      (x.f ? '<i class="f" style="flex:' + x.f + '">' + (x.f / x.t * w > 16 ? pf + '%' : '') + '</i>' : '') + (x.m ? '<i class="m" style="flex:' + x.m + '">' + (x.m / x.t * w > 16 ? (100 - pf) + '%' : '') + '</i>' : '') + (x.n ? '<i class="n" style="flex:' + x.n + '"></i>' : '') +
-      '</span></span><b title="' + esc(t("sx_f") + " " + x.f + " · " + t("sx_m") + " " + x.m + (x.n ? " · " + t("sx_n") + " " + x.n : "")) + '">' + x.t + '</b></div>';
-  }).join("") : '<p class="small muted">' + esc(t("c_empty")) + '</p>';
-};
-/* Curva de área por año (salientes y entrantes); cada año es un botón que filtra */
-var moAnios = function(){
-  var F = moF, base = MO_TODAS.filter(function(r){ return moPasa(r, true); });
-  var todos = MO_TODAS.map(function(r){ return +r.anio; }).filter(function(v){ return v; });
-  var a0 = Math.min.apply(null, todos), a1 = Math.max.apply(null, todos), Y = [], c = {};
-  for (var y = a0; y <= a1; y++){ Y.push(String(y)); c[y] = {o: 0, n: 0}; }
-  base.forEach(function(r){ var x = c[r.anio]; if (!x) return; if (r.sentido === "SALIENTE") x.o++; else x.n++; });
-  var W = 640, H = 230, pl = 30, pr = 14, pt = 22, pb = 30, top = Math.max.apply(null, Y.map(function(y){ return Math.max(c[y].o, c[y].n); }).concat([1]));
-  var paso = Y.length > 1 ? (W - pl - pr) / (Y.length - 1) : 0, X = function(i){ return pl + i * paso; }, V = function(v){ return pt + (1 - v / top) * (H - pt - pb); };
-  var curva = function(k){
-    var P = Y.map(function(y, i){ return [X(i), V(c[y][k])]; }), d = "M" + P[0][0] + " " + P[0][1];
-    for (var i = 1; i < P.length; i++){ var mx = (P[i - 1][0] + P[i][0]) / 2; d += " C" + mx + " " + P[i - 1][1] + " " + mx + " " + P[i][1] + " " + P[i][0] + " " + P[i][1]; }
-    return {l: d, a: d + " L" + P[P.length - 1][0] + " " + (H - pb) + " L" + P[0][0] + " " + (H - pb) + "Z", P: P};
-  };
-  var so = curva("o"), sn = curva("n"), grid = "";
-  [0, .5, 1].forEach(function(f){ var v = Math.round(top * f), yy = V(v); grid += '<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + yy + '" y2="' + yy + '" class="db-grid"/><text x="' + (pl - 6) + '" y="' + (yy + 4) + '" text-anchor="end" class="db-ax">' + v + '</text>'; });
-  var cols = Y.map(function(y, i){
-    var sel = F.anio === y, x = c[y];
-    return '<g class="db-yr' + (sel ? ' sel' : '') + (F.anio && !sel ? ' off' : '') + '" data-y="' + y + '" tabindex="0" role="button" aria-pressed="' + sel + '" aria-label="' + esc(y + ": " + t("f_out") + " " + x.o + ", " + t("f_in") + " " + x.n) + '">' +
-      '<rect x="' + (X(i) - Math.max(paso, 40) / 2) + '" y="' + pt + '" width="' + Math.max(paso, 40) + '" height="' + (H - pt - pb) + '" class="db-hit"/>' +
-      '<text x="' + X(i) + '" y="' + (H - 10) + '" text-anchor="middle" class="db-ax db-yl">' + y + '</text>' +
-      (x.o ? '<circle cx="' + X(i) + '" cy="' + V(x.o) + '" r="4" class="db-pt o"/><text x="' + X(i) + '" y="' + (V(x.o) - 9) + '" text-anchor="middle" class="db-val o">' + x.o + '</text>' : '') +
-      (x.n ? '<circle cx="' + X(i) + '" cy="' + V(x.n) + '" r="4" class="db-pt n"/>' + (x.n !== x.o ? '<text x="' + X(i) + '" y="' + (V(x.n) - 9) + '" text-anchor="middle" class="db-val n">' + x.n + '</text>' : '') : '') + '</g>';
-  }).join("");
-  $("#moYears").innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="db-area-svg" role="group"><defs>' +
-    '<linearGradient id="dbGo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky)" stop-opacity=".45"/><stop offset="1" stop-color="var(--sky)" stop-opacity="0"/></linearGradient>' +
-    '<linearGradient id="dbGn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--coral)" stop-opacity=".4"/><stop offset="1" stop-color="var(--coral)" stop-opacity="0"/></linearGradient></defs>' + grid +
-    '<path d="' + so.a + '" fill="url(#dbGo)"/><path d="' + sn.a + '" fill="url(#dbGn)"/><path d="' + so.l + '" class="db-line o"/><path d="' + sn.l + '" class="db-line n"/>' + cols + '</svg>';
-  $("#moYAll").hidden = !F.anio;
-};
-$("#moYears").addEventListener("click", function(e){ var b = e.target.closest(".db-yr"); if (!b) return; var y = b.getAttribute("data-y"); moF.anio = moF.anio === y ? "" : y; pintarMovilidad(); });
-$("#moYears").addEventListener("keydown", function(e){ if (e.key !== "Enter" && e.key !== " ") return; var b = e.target.closest(".db-yr"); if (!b) return; e.preventDefault(); var y = b.getAttribute("data-y"); moF.anio = moF.anio === y ? "" : y; pintarMovilidad(); });
-$("#moYAll").addEventListener("click", function(){ moF.anio = ""; pintarMovilidad(); });
-/* Regiones del mundo para agrupar países */
-var REGION = {
-  "Alemania": "europa", "España": "europa", "Francia": "europa", "Italia": "europa", "Portugal": "europa", "Reino Unido": "europa", "Países Bajos": "europa", "Bélgica": "europa", "Suiza": "europa", "Polonia": "europa", "Grecia": "europa", "Irlanda": "europa", "Austria": "europa", "Suecia": "europa",
-  "Estados Unidos": "norte", "Canadá": "norte",
-  "México": "centro", "Guatemala": "centro", "Honduras": "centro", "El Salvador": "centro", "Nicaragua": "centro", "Costa Rica": "centro", "Panamá": "centro", "Belice": "centro",
-  "Cuba": "caribe", "Puerto Rico": "caribe", "República Dominicana": "caribe", "Haití": "caribe", "Jamaica": "caribe", "Trinidad y Tobago": "caribe",
-  "Argentina": "sur", "Brasil": "sur", "Chile": "sur", "Colombia": "sur", "Ecuador": "sur", "Perú": "sur", "Uruguay": "sur", "Paraguay": "sur", "Bolivia": "sur", "Venezuela": "sur",
-  "Japón": "asia", "China": "asia", "Corea del Sur": "asia", "India": "asia", "Taiwán": "asia", "Israel": "asia", "Turquía": "asia",
-  "Marruecos": "africa", "Sudáfrica": "africa", "Egipto": "africa", "Australia": "oceania", "Nueva Zelanda": "oceania"
-};
-var ORDEN_REG = ["europa", "norte", "centro", "caribe", "sur", "asia", "africa", "oceania", "nacional", "otros"];
-/* Desplegable de países miembros: todos los de la red; los que aún no tienen micro-observatorio aparecen desactivados */
-var moMiembros = function(){
-  var vistos = {}, L = [];
-  instituciones.forEach(function(i){ if (i.paisCode && !vistos[i.paisCode]){ vistos[i.paisCode] = 1; L.push({c: i.paisCode, n: nombrePais(i.paisCode, i.pais)}); } });
-  L.sort(function(a, b){ return a.n.localeCompare(b.n, lang); });
-  $("#moPais").innerHTML = '<option value="">' + esc(t("f_all_members")) + '</option>' + L.map(function(x){
-    var hay = MO_TODAS.some(function(r){ return r.miembro === x.c; });
-    return '<option value="' + x.c + '"' + (moF.miembro === x.c ? ' selected' : '') + (hay ? '' : ' disabled') + '>' + esc(hay ? x.n : t("f_member_soon", {p: x.n})) + '</option>';
-  }).join("");
-};
-var pintarMovilidad = function(){
-  if (!OBSV.length){ $("#moSec").hidden = true; return; }
-  if (moF.miembro){ var k1 = OBSV.map(function(x, k){ return k; }).filter(function(k){ return MO_TODAS.some(function(r){ return r._o === k && r.miembro === moF.miembro; }); })[0]; if (k1 !== undefined) moSel = k1; }
-  var o = OBSV[moSel].o;
-  $("#moObs").innerHTML = OBSV.map(function(x, i){ var inst = instituciones.filter(function(s){ return s.slug === x.o.institucion; })[0]; return '<button type="button" data-i="' + i + '" aria-pressed="' + (i === moSel) + '">' + esc(inst ? tx(inst).shortName : x.o.id) + '</button>'; }).join("");
-  $("#moTitle").textContent = o.nombre;
-  $("#moNote").textContent = (o.nota && (o.nota[lang] || o.nota.es)) || "";
-  $("#moLink").setAttribute("href", o.url); $("#moUpd").textContent = t("mo_updated", {d: fecha(o.actualizado)});
-  moSeg("#moDir", "sentido", [["", "f_all_dir"], ["SALIENTE", "f_out"], ["ENTRANTE", "f_in"]]);
-  moSeg("#moDim", "dimension", [["", "f_all_dim"], ["INTERNACIONAL", "f_intl"], ["NACIONAL", "f_nat"]]);
-  moSelect("#moProf", "perfil", "f_all_prof"); moMiembros(); moSelect("#moYear", "anio", "f_all_years");
-  var rows = moFiltradas(), out = rows.filter(function(r){ return r.sentido === "SALIENTE"; }).length, intl = rows.filter(function(r){ return r.dimension === "INTERNACIONAL"; });
-  var paises = intl.map(function(r){ return r.pais; }).filter(function(v, i, a){ return a.indexOf(v) === i; }).length;
-  var conSexo = rows.filter(function(r){ return r.sexo && r.sexo !== "NO CONSTA"; }), muj = conSexo.filter(function(r){ return r.sexo === "FEMENINO"; }).length;
-  var anios = rows.map(function(r){ return r.anio; }).sort();
-  var pct = function(a, b){ return b ? Math.round(a * 100 / b) + "%" : "–"; };
-  var unis = OBSV.map(function(x, k){ return k; }).filter(function(k){ return rows.some(function(r){ return r._o === k; }); }).length;
-  var nUnis = instituciones.filter(function(i){ return i.tipo === "universidad"; }).length;
-  var periodo = anios.length ? (anios[0] === anios[anios.length - 1] ? anios[0] : anios[0] + "–" + anios[anios.length - 1]) : "–";
-  var po = rows.length ? out / rows.length * 100 : 0;
-  $("#dbHero").innerHTML = '<div class="db-hero-txt"><span class="db-hero-k">' + esc(t("db_hero")) + '</span><span class="db-hero-n">' + rows.length + '</span>' +
-    '<span class="db-hero-s"><i class="dot o"></i>' + esc(t("db_hero_s", {o: out, i: rows.length - out})) + '</span>' +
-    '<span class="db-hero-bar"><i class="o" style="width:' + po + '%"></i><i class="n" style="width:' + (100 - po) + '%"></i></span>' +
-    '<span class="db-hero-p">' + esc(t("db_period", {p: periodo})) + '</span></div>' +
-    '<svg class="db-hero-art" viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="62" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="1.5"/><ellipse cx="80" cy="80" rx="28" ry="62" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M18 80h124M26 50h108M26 110h108" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M40 112 C70 30 110 40 130 58" fill="none" stroke="#f6c646" stroke-width="2.5" stroke-dasharray="4 5"/><circle cx="40" cy="112" r="6" fill="#e86360"/><circle cx="130" cy="58" r="6" fill="#9fc533"/><circle cx="96" cy="44" r="4" fill="#6fafab"/></svg>';
-  var tile = function(c, n, k, sub, ico){ return '<div class="db-tile" style="--tc:' + c + '"><span class="db-tile-n">' + n + '</span><span class="db-tile-k">' + esc(k) + '</span>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '<span class="db-tile-ico" aria-hidden="true">' + ico + '</span></div>'; };
-  $("#moKpis").innerHTML =
-    tile("#9fc533", paises, t("db_countries"), "", '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9"/></svg>') +
-    tile("#6fafab", pct(muj, conSexo.length), t("db_women"), t("db_women_s", {a: muj, b: conSexo.length}), '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M12 12v9M8.5 17.5h7"/></svg>') +
-    tile("#e86360", pct(intl.length, rows.length), t("db_intl"), t("db_intl_s", {n: rows.length - intl.length}), '<svg viewBox="0 0 24 24"><path d="M3 12l7-2 4-6 2 1-2 6 6 2v2l-6 0-2 5-2 1 0-6-7-1z"/></svg>') +
-    tile("#f6c646", unis, t("db_unis"), t("db_unis_s", {n: nUnis}), '<svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg>');
-  moMapa(rows); dbDona(rows); dbRegiones(rows); moAnios();
-  moBarras("#moWhy", rows, "razon", false); moBarras("#moSupport", rows, "organismo", false);
-  moBarras("#moFacB", rows, "facultad", true);
-};
-$("#moObs").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; moSel = +b.getAttribute("data-i"); pintarMovilidad(); });
-[["#moDir", "sentido"], ["#moDim", "dimension"]].forEach(function(p){ $(p[0]).addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; moF[p[1]] = b.getAttribute("data-v"); pintarMovilidad(); }); });
-[["#moProf", "perfil"], ["#moPais", "miembro"], ["#moYear", "anio"]].forEach(function(p){ $(p[0]).addEventListener("change", function(){ moF[p[1]] = this.value; pintarMovilidad(); }); });
-$("#moClear").addEventListener("click", function(){ moF = MO_VACIO(); pintarMovilidad(); });
-window.addEventListener("resize", function(){ if ($("#v-observatorio").classList.contains("active")) moMapa(moFiltradas()); });
 
 /* ---------- Eventos ---------- */
 var pintarIdiomas = function(){
@@ -3495,7 +3243,7 @@ function mostrar(sinScroll){
     var b = entradas().filter(function(x){ return blogId(x.slug) === h; })[0];
     if (b){ vista = "entrada"; titulo = pintarEntrada(b); } else vista = "noencontrada";
   } else if (VISTAS.indexOf(vista) < 0){
-    /* ancla a una sección interna (p. ej. #moSec): se abre la página que la contiene y se baja hasta ella */
+    /* ancla a una sección interna (p. ej. #datosMovilidad): se abre la página que la contiene y se baja hasta ella */
     var interna = /^[A-Za-z][\w-]*$/.test(h) ? document.getElementById(h) : null, madre = interna && interna.closest("section.view[data-view]");
     if (madre){ vista = madre.getAttribute("data-view"); ancla = h; } else vista = "noencontrada";
   }
@@ -3505,7 +3253,7 @@ function mostrar(sinScroll){
   /* Algunos móviles Android dejan restos de la página anterior al cambiar de vista: se fuerza un repintado completo */
   requestAnimationFrame(function(){ document.body.style.opacity = ".999"; requestAnimationFrame(function(){ document.body.style.opacity = ""; }); });
   if (h === "mapaEstudios"){ glCapa = "est"; pintarEstudiosMapa(); if (GLOBO.ok()){ MAPA.vista(glVista); MAPA.enfocar(esSel); } }
-  if (vista === "observatorio" && window.MAPA_MEDIR){ window.MAPA_MEDIR(); if (window.MAPA_GIRAR) window.MAPA_GIRAR(); if (typeof pintarMovilidad === "function") pintarMovilidad(); }
+  if (vista === "observatorio" && window.MAPA_MEDIR){ window.MAPA_MEDIR(); if (window.MAPA_GIRAR) window.MAPA_GIRAR(); }
   if (window.CONTAR){ var intentos = 0, cuenta1 = function(){ if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: "/" + h, title: document.title}); else if (++intentos < 10) setTimeout(cuenta1, 600); }; setTimeout(cuenta1, 50); }
   var activa = PADRE[vista] || vista;
   $$("nav.main a").forEach(function(a){ if (a.getAttribute("href") === "#" + activa) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });

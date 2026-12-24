@@ -13,7 +13,6 @@
    - ENTREGABLES: número de entregables del proyecto que aparece en la portada; actualizar "total" cuando cambie.
    - MICRO_OBSERVATORIOS: enlace al micro-observatorio de cada universidad, por "institucion".
      Con "en_construccion": true el enlace se muestra con la nota «en construcción».
-     Los que tienen datos cargados en data/observatorios.js también aparecen solos.
    - PRODUCCIÓN: un bloque por publicación:
      {"titulo": "...", "autores": ["Nombre Apellido"], "anio": 2027, "tipo": "Artículo",
       "revista_evento": "Nombre de la revista o congreso", "enlace": "https://doi.org/...",
