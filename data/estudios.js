@@ -422,6 +422,60 @@ window.ESTUDIOS={
    "es": "Propone un modelo para organizar en Cuenca los programas de las universidades estadounidenses que envían estudiantes.",
    "en": "Proposes a model for organising, in Cuenca, the programmes of US universities that send students there.",
    "red": "universidad_del_azuay"
+  },
+  {
+   "id": "iriondo-2017",
+   "pais": "ES",
+   "estudia": [
+    "ES"
+   ],
+   "tipo": "Documento de trabajo",
+   "anio": 2017,
+   "idioma": "es",
+   "titulo": "Evaluación del impacto de la movilidad Erasmus en los salarios y el empleo de los recién titulados en España",
+   "autores": "Iñaki Iriondo Múgica",
+   "fuente": "Documentos de Trabajo de la Facultad de Ciencias Económicas y Empresariales, núm. 4, Universidad Complutense de Madrid",
+   "url": "https://docta.ucm.es/entities/publication/9097e50e-1c7c-4795-b2c1-13339ab935c3",
+   "abierto": true,
+   "es": "Calcula que, a medio plazo, haber hecho un Erasmus eleva el salario de los titulados entre 10 y 12 puntos porcentuales.",
+   "en": "Estimates that, in the medium term, an Erasmus stay raises graduates’ wages by 10 to 12 percentage points.",
+   "red": "universidad_complutense_madrid"
+  },
+  {
+   "id": "urquia-2016",
+   "pais": "ES",
+   "estudia": [
+    "ES"
+   ],
+   "tipo": "Artículo",
+   "anio": 2016,
+   "idioma": "en",
+   "titulo": "Erasmus programme effects: a Spanish case",
+   "autores": "Elena Urquía-Grande y Cristina del Campo",
+   "fuente": "Papeles de Europa, vol. 29, núm. 2",
+   "url": "https://doi.org/10.5209/PADE.55933",
+   "abierto": true,
+   "es": "Encuesta a estudiantes de Economía y Empresa de la Complutense: su satisfacción con el Erasmus depende de lo vivido, académica y culturalmente, en la universidad de acogida.",
+   "en": "Survey of Economics and Business students at Complutense: satisfaction with Erasmus depends on academic and cultural experiences at the host university.",
+   "red": "universidad_complutense_madrid"
+  },
+  {
+   "id": "estevez-2025",
+   "pais": "ES",
+   "estudia": [
+    "EUR"
+   ],
+   "tipo": "Artículo",
+   "anio": 2025,
+   "idioma": "es",
+   "titulo": "Visibilidad de las políticas de atención a la diversidad en universidades europeas: análisis de estrategias inclusivas de sus páginas web institucionales",
+   "autores": "Sergio Estévez Acedo",
+   "fuente": "Revista Internacional de Teoría e Investigación Educativa, vol. 3",
+   "url": "https://doi.org/10.5209/ritie.101077",
+   "abierto": true,
+   "es": "Revisa las webs de 73 universidades europeas con convenio de movilidad con la Facultad de Educación de la Complutense: hay avances, pero falta mucho para una inclusión real.",
+   "en": "Reviews the websites of 73 European universities with mobility agreements with Complutense’s Faculty of Education: there is progress, but real inclusion is still far off.",
+   "red": "universidad_complutense_madrid"
   }
  ]
 };
