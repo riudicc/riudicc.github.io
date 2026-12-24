@@ -109,7 +109,7 @@ Copia una entrada existente y cambia sus datos. Al principio del archivo se expl
 ### Enlace de cada universidad en el Observatorio (`data/comunidad.js` → `micro_observatorios`)
 
 - `"tipo": "observatorio"` si la universidad ya tiene micro-observatorio; `"tipo": "relaciones"` si el enlace es a su página de relaciones internacionales.
-- `nombre` es opcional: cambia el texto del botón (por ejemplo, «Vicerrectoría de Extensión»).
+- `nombre` es el texto del botón: el nombre que usa la propia universidad en esa página. No se traduce.
 
 ### Añadir una publicación (`data/comunidad.js` → `produccion`)
 

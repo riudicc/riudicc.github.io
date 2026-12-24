@@ -655,22 +655,26 @@ window.COMUNIDAD={
   {
    "institucion": "universidad_ciencias_artes_chiapas",
    "url": "https://movilidad.unicach.mx/index.php?p=page&v=NDA=",
-   "tipo": "relaciones"
+   "tipo": "relaciones",
+   "nombre": "Movilidad UNICACH"
   },
   {
    "institucion": "universidad_valle_guatemala",
    "url": "https://www.uvg.edu.gt/vida-estudiantil/relaciones-internacionales/",
-   "tipo": "relaciones"
+   "tipo": "relaciones",
+   "nombre": "Relaciones internacionales"
   },
   {
    "institucion": "universidad_politecnica_chiapas",
    "url": "https://upchiapas.edu.mx/Internacionalizacion_Vinculacion",
-   "tipo": "relaciones"
+   "tipo": "relaciones",
+   "nombre": "Internacionalización y Vinculación"
   },
   {
    "institucion": "universidad_del_azuay",
    "url": "https://international.uazuay.edu.ec/",
-   "tipo": "relaciones"
+   "tipo": "relaciones",
+   "nombre": "Relaciones Internacionales"
   },
   {
    "institucion": "universidad_caribe_unicaribe",
@@ -681,22 +685,26 @@ window.COMUNIDAD={
   {
    "institucion": "universita_studi_messina",
    "url": "https://international.unime.it/mobility",
-   "tipo": "relaciones"
+   "tipo": "relaciones",
+   "nombre": "Mobility"
   },
   {
    "institucion": "universidad_complutense_madrid",
    "url": "https://www.ucm.es/internacional",
-   "tipo": "relaciones"
+   "tipo": "relaciones",
+   "nombre": "Internacional"
   },
   {
    "institucion": "universidad_politecnica_salesiana",
    "url": "https://international.ups.edu.ec/",
-   "tipo": "relaciones"
+   "tipo": "relaciones",
+   "nombre": "Internacionalización UPS"
   },
   {
    "institucion": "universidad_san_carlos_guatemala",
    "url": "https://cooperacioninternacional.usac.edu.gt/",
-   "tipo": "relaciones"
+   "tipo": "relaciones",
+   "nombre": "Cooperación y Relaciones Internacionales"
   }
  ],
  "buzones": [
