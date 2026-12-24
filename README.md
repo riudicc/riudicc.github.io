@@ -94,10 +94,13 @@ Mejor siempre con título e imagen: en la columna lateral las tarjetas se ven or
 - Solo se muestran las menciones que tienen título e imagen.
 - La imagen va en `img/menciones/`. Una captura de la publicación sirve.
 
-### Añadir un estudio al mapa (`data/estudios.js`)
+### Añadir un estudio sobre movilidad (`data/estudios.js`)
 
 Copia una entrada existente y cambia sus datos. Al principio del archivo se explica cada campo. Comprueba antes el título, los autores y el enlace en la página original.
 
+- **Solo estudios que se puedan leer completos**, sin pagar ni pedir autorización. El enlace debe llevar a la página donde está el texto.
+- Lo que añadas sale a la vez en la página «Estudios sobre movilidad» y en el mapa del observatorio.
+- Los estudios de «Movilidad inclusiva» (`data/servicios.js`) también se suman solos.
 - `pais` es el país donde trabaja quien firma primero; `estudia`, el lugar que trata el estudio.
 - Si es de una universidad de la red, añade `"red"` con su `slug`.
 - Las publicaciones de `produccion` aparecen solas en el mapa: no las repitas.
