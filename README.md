@@ -101,7 +101,7 @@ Copia una entrada existente y cambia sus datos. Al principio del archivo se expl
 - **Solo estudios que se puedan leer completos**, sin pagar ni pedir autorización. El enlace debe llevar a la página donde está el texto.
 - Lo que añadas sale a la vez en la página «Estudios sobre movilidad» y en el mapa del observatorio.
 - Los estudios de «Movilidad inclusiva» (`data/servicios.js`) también se suman solos.
-- `pais` es el país donde trabaja quien firma primero; `estudia`, el lugar que trata el estudio.
+- `pais` es el país donde trabaja quien firma primero (o la sede u oficina del organismo que lo publica, con `"organismo": true`); `estudia`, el lugar que trata el estudio.
 - Si es de una universidad de la red, añade `"red"` con su `slug`.
 - Las publicaciones de `produccion` aparecen solas en el mapa: no las repitas.
 - Al terminar, cambia la fecha de `actualizado`.
