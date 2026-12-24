@@ -366,6 +366,62 @@ window.ESTUDIOS={
    "abierto": true,
    "es": "Define a las personas con menos oportunidades y los ocho tipos de barreras que usa todo el programa Erasmus+.",
    "en": "Defines people with fewer opportunities and the eight types of barriers used across the Erasmus+ programme."
+  },
+  {
+   "id": "rizzo-2024",
+   "pais": "IT",
+   "estudia": [
+    "IT"
+   ],
+   "tipo": "Artículo",
+   "anio": 2024,
+   "idioma": "en",
+   "titulo": "Mapping the Status of EMI Courses at the University of Messina: The EMI@UniMe Project",
+   "autores": "Rosalba Rizzo, Chiara Polli y Mariavita Cambria",
+   "fuente": "International Journal of Linguistics, vol. 16, núm. 7",
+   "url": "https://doi.org/10.5296/ijl.v16i7.22565",
+   "abierto": true,
+   "es": "El profesorado de Messina ve las clases en inglés como una vía de internacionalización: el 66.3 % señala como objetivo favorecer la movilidad y la integración internacional del estudiantado.",
+   "en": "Teaching staff in Messina see English-taught courses as a route to internationalisation: 66.3% name student mobility and international integration as a goal.",
+   "red": "universita_studi_messina"
+  },
+  {
+   "id": "maldonado-molina-2026",
+   "pais": "EC",
+   "estudia": [
+    "EC",
+    "DE"
+   ],
+   "tipo": "Tesis",
+   "anio": 2026,
+   "idioma": "es",
+   "titulo": "Influencia de la Cultura en Procesos de Adaptación basados en Modelos Culturales de Hofstede. Caso: Alemania - Ecuador",
+   "autores": "Andrea Julianna Maldonado Molina",
+   "fuente": "Tesis de licenciatura, Universidad del Azuay",
+   "url": "https://dspace.uazuay.edu.ec/bitstream/datos/16986/1/22553_espa%C3%B1ol.pdf",
+   "abierto": true,
+   "es": "Explora con entrevistas cómo influye la cultura en la adaptación entre Alemania y Ecuador, sobre todo en la movilidad estudiantil.",
+   "en": "Uses interviews to explore how culture shapes adaptation between Germany and Ecuador, especially in student mobility.",
+   "red": "universidad_del_azuay"
+  },
+  {
+   "id": "larrea-2014",
+   "pais": "EC",
+   "estudia": [
+    "EC",
+    "US"
+   ],
+   "tipo": "Tesis",
+   "anio": 2014,
+   "idioma": "es",
+   "titulo": "Modelo institucional-organizacional para programas internacionales universitarios, como estrategia para operar en Cuenca-Ecuador",
+   "autores": "María de Lourdes Larrea Serpa",
+   "fuente": "Tesis de maestría, Universidad del Azuay",
+   "url": "https://dspace.uazuay.edu.ec/handle/datos/3730",
+   "abierto": true,
+   "es": "Propone un modelo para organizar en Cuenca los programas de las universidades estadounidenses que envían estudiantes.",
+   "en": "Proposes a model for organising, in Cuenca, the programmes of US universities that send students there.",
+   "red": "universidad_del_azuay"
   }
  ]
 };
