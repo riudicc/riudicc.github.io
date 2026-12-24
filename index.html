@@ -648,6 +648,16 @@ footer .foot-credit a{font-weight:600}
 #globe{cursor:grab;touch-action:none;max-width:100%}
 #globe.dragging{cursor:grabbing}
 .globe-legend{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.es-detail{width:100%;text-align:left;scroll-margin-top:110px}
+.es-detail[hidden],.globe-info[hidden],.globe-legend[hidden]{display:none}
+.lg-dot.lg-red{background:var(--coral);border-color:var(--coral)}
+.lg-ramp{width:34px;height:10px;border-radius:99px;background:linear-gradient(90deg,var(--sky-soft),var(--sky))}
+.gl-list.es-list .gl-row{grid-template-columns:190px 1fr 28px}
+.es-items{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.es-items li{display:grid;gap:3px}
+.es-items a{font-weight:600;line-height:1.35}
+.es-items .es-tag{color:var(--coral);font-weight:600}
+@media (max-width:640px){.gl-list.es-list .gl-row{grid-template-columns:minmax(0,1.3fr) 1fr 24px}}
 .globe-legend > span{display:inline-flex;align-items:center;gap:6px}
 .lg-dot{width:10px;height:10px;border-radius:50%;background:var(--lime);display:inline-block}
 .lg-line{width:22px;border-top:2px dashed var(--rose);display:inline-block}
@@ -1372,18 +1382,34 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
       </section>
       <div class="globe-sec">
         <div class="globe-col">
+          <div class="seg" role="group" id="glCapas" data-i18n-aria="gl_layers">
+            <button type="button" data-c="mov" aria-pressed="true" data-i18n="es_layer_mov"></button>
+            <button type="button" data-c="est" aria-pressed="false" data-i18n="es_layer"></button>
+          </div>
           <div class="seg" role="group" id="glViews">
             <button type="button" data-v="globo" aria-pressed="true" data-i18n="gl_view_globe"></button>
             <button type="button" data-v="mapa" aria-pressed="false" data-i18n="gl_view_map"></button>
           </div>
           <div id="globeWrap" class="globe-wrap"><canvas id="globe" role="img" data-i18n-aria="gl_aria"></canvas><div class="map-tip" id="mapTip" hidden></div></div>
-          <div class="globe-legend small muted">
+          <div class="globe-legend small muted" id="esLegend" hidden>
+            <span><i class="lg-dot lg-red"></i><span data-i18n="es_leg_red"></span></span>
+            <span><i class="lg-ramp"></i><span data-i18n="es_leg_n"></span></span>
+          </div>
+          <div class="globe-legend small muted" id="glLegend">
             <span><i class="lg-dot"></i><span data-i18n="gl_uni"></span></span>
             <span><i class="lg-line"></i><span data-i18n="gl_link"></span></span>
           </div>
           <div><button type="button" class="btn ghost small-btn" id="glSpin"></button></div>
+          <div class="gl-detail es-detail" id="esDetail" aria-live="polite" hidden></div>
         </div>
-        <div class="globe-info">
+        <div class="globe-info" id="esInfo" hidden>
+          <h2 data-i18n="es_h"></h2>
+          <p class="muted" data-i18n="es_intro"></p>
+          <div class="filters" id="esFiltros" role="group" data-i18n-aria="es_filter"></div>
+          <div class="gl-list" id="esList"></div>
+          <p class="small muted" id="esNota"></p>
+        </div>
+        <div class="globe-info" id="glInfo">
           <h2 data-i18n="gl_h"></h2>
           <p class="muted" data-i18n="gl_intro"></p>
           <div class="filters" id="glInds" role="group" data-i18n-aria="gl_choose"></div>
@@ -1785,12 +1811,13 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261224"></script>
+<script src="data/interfaz.js?v=20261224b"></script>
 <script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
 <script src="data/comunidad.js?v=20261224"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
-<script src="data/mundo.js?v=20261109f"></script>
+<script src="data/mundo.js?v=20261224"></script>
+<script src="data/estudios.js?v=20261224"></script>
 <script src="data/observatorios.js?v=20261109f"></script>
 <script src="data/servicios.js?v=20261109f"></script>
 <script src="data/impacto.js?v=20261109f"></script>
@@ -2645,7 +2672,20 @@ $$(".dd").forEach(function(d){ d.addEventListener("focusout", function(e){ if (!
 /* ---------- Globo y mapa plano del observatorio (sin librerías externas) ---------- */
 var OBS = window.OBSERVATORIO || {paises: []};
 var IND = {out: ["out", "oy", "ind_out", "ind_out_d"], inn: ["inn", "iy", "ind_in", "ind_in_d"], ger: ["ger", "gy", "ind_ger", "ind_ger_d"]};
-var glInd = "out", glSel = "DO", glVista = "globo";
+var glInd = "out", glSel = "DO", glVista = "globo", glCapa = "mov", esSel = "DO", esFil = "";
+/* Capa de estudios: la selección de data/estudios.js más las publicaciones propias de la red */
+var ESTUDIOS = (function(){
+  var E = window.ESTUDIOS || {lista: []};
+  var propias = (C.produccion || []).map(function(p){
+    var i = instituciones.filter(function(x){ return Object.keys(x.textos).some(function(l){ var n = x.textos[l]; return n && ((n.name && p.institucion.indexOf(n.name) === 0) || (n.shortName && p.institucion.indexOf("(" + n.shortName + ")") > 0)); }); })[0];
+    return i ? {id: p.slug, pais: i.paisCode, red: i.slug, estudia: [], tipo: p.tipo, anio: p.anio, idioma: p.idioma, titulo: p.titulo, autores: (p.autores || []).join(", "), fuente: p.institucion, url: "#publicacion-" + p.slug, abierto: true, propia: true} : null;
+  }).filter(Boolean);
+  return {actualizado: E.actualizado, lista: propias.concat(E.lista)};
+})();
+var esRegion = {LAC: "es_lac", CAM: "es_cam", EUR: "es_eur", MUNDO: "es_mundo"};
+var esEnFiltro = function(e){ return !esFil || (esFil === "red" ? !!e.red : esFil === "LAC" ? e.estudia.some(function(x){ return ["LAC", "CAM", "AR", "BR", "CL", "CO", "CR", "CU", "DO", "EC", "GT", "MX", "PA", "PE", "VE"].indexOf(x) >= 0; }) : esFil === "EUR" ? e.estudia.some(function(x){ return ["EUR", "ES", "IT", "FR", "DE", "GB", "PT", "BE", "LT"].indexOf(x) >= 0; }) : e.estudia.indexOf(esFil) >= 0); };
+var esVisibles = function(){ return ESTUDIOS.lista.filter(esEnFiltro); };
+var esCuenta = function(){ var c = {}; esVisibles().forEach(function(e){ c[e.pais] = (c[e.pais] || 0) + 1; }); return c; };
 /* Cifras: punto para decimales y coma para miles en todos los idiomas (3.35 · 5,600) */
 var numero = function(v){ try { return new Intl.NumberFormat("en-US", {minimumFractionDigits: v < 10 ? 2 : 1, maximumFractionDigits: v < 10 ? 2 : 1}).format(v); } catch (e) { return String(v); } };
 var tokenColor = function(n){ return getComputedStyle(document.documentElement).getPropertyValue(n).trim() || "#888"; };
@@ -2704,11 +2744,12 @@ var MAPA = (function(){
     var lon = rot[0] * RAD + Math.atan2(x * Math.sin(c), rho * Math.cos(c) * Math.cos(f0) - y * Math.sin(c) * Math.sin(f0));
     var L = lon / RAD; L = ((L + 540) % 360) - 180; return [L, lat / RAD];
   };
-  var BB = {w: -122, e: 42, n: 60, s: -42};
+  var BB_MOV = {w: -122, e: 42, n: 60, s: -42}, BB_EST = {w: -140, e: 90, n: 72, s: -56}, BB = BB_MOV;
   var plano = function(lon, lat){ return {x: (lon - BB.w) / (BB.e - BB.w) * W, y: (BB.n - lat) / (BB.n - BB.s) * H, v: true}; };
   var planoInv = function(px, py){ return [BB.w + px / W * (BB.e - BB.w), BB.n - py / H * (BB.n - BB.s)]; };
   /* --- tamaño --- */
   var medir = function(){
+    BB = glCapa === "est" ? BB_EST : BB_MOV;
     var w = canvas.parentNode.clientWidth || 480; dpr = window.devicePixelRatio || 1;
     if (glVista === "globo"){ W = H = Math.min(w, 520); R = W / 2 - 6; cx = W / 2; cy = H / 2; }
     else { W = w; H = Math.round(w * (BB.n - BB.s) / (BB.e - BB.w) * 1.05); }
@@ -2763,14 +2804,17 @@ var MAPA = (function(){
       for (var lo = -180; lo < 180; lo += 30){ ctx.beginPath(); var on = false; for (var la = -90; la <= 90; la += 5){ var q = ortho(lo, la); if (q.v){ if (on) ctx.lineTo(q.x, q.y); else ctx.moveTo(q.x, q.y); on = true; } else on = false; } ctx.stroke(); }
       for (var la2 = -60; la2 <= 60; la2 += 30){ ctx.beginPath(); var on2 = false; for (var lo2 = -180; lo2 <= 180; lo2 += 5){ var q2 = ortho(lo2, la2); if (q2.v){ if (on2) ctx.lineTo(q2.x, q2.y); else ctx.moveTo(q2.x, q2.y); on2 = true; } else on2 = false; } ctx.stroke(); }
     }
+    var est = glCapa === "est", cuenta = est ? esCuenta() : null, sel = est ? esSel : glSel;
+    if (est) max = Math.max.apply(null, [1].concat(Object.keys(cuenta).filter(function(k){ return k !== "INT"; }).map(function(k){ return cuenta[k]; })));
     paises.forEach(function(p){
-      var v = p.code ? valor(p.code) : null;
+      var v = !p.code ? null : est ? (cuenta[p.code] || null) : valor(p.code);
       ctx.fillStyle = v !== null ? mezclar(suave, acento, 0.3 + 0.7 * v / max) : linea;
       p.rings.forEach(function(r){ ctx.beginPath(); if (trazarAnillo(r)){ ctx.fill(); ctx.strokeStyle = fondo; ctx.lineWidth = 0.6; ctx.stroke(); } });
     });
-    if (porCodigo[glSel]){ ctx.strokeStyle = tinta; ctx.lineWidth = 2.2; porCodigo[glSel].rings.forEach(function(r){ ctx.beginPath(); if (trazarAnillo(r)) ctx.stroke(); }); }
+    if (porCodigo[sel]){ ctx.strokeStyle = tinta; ctx.lineWidth = 2.2; porCodigo[sel].rings.forEach(function(r){ ctx.beginPath(); if (trazarAnillo(r)) ctx.stroke(); }); }
     /* intercambios entre universidades de la red: rutas entre todos los países, en ambos sentidos */
-    var U = unis(), rutas = rutasRed(U);
+    var U = unis(), rutas = est ? [] : rutasRed(U), conEst = {};
+    if (est){ esVisibles().forEach(function(e){ if (e.red) conEst[e.red] = true; }); U = U.filter(function(s){ return conEst[s.slug]; }); }
     var trazos = rutas.map(function(r){ return arco([r[0].lng, r[0].lat], [r[1].lng, r[1].lat]); });
     var linea2 = function(pts, a, b){ ctx.beginPath(); var on = false; for (var k = a; k <= b; k++){ var q = pts[k]; if (q && q.v){ if (on) ctx.lineTo(q.x, q.y); else ctx.moveTo(q.x, q.y); on = true; } else on = false; } ctx.stroke(); };
     ctx.strokeStyle = tinta; ctx.lineWidth = 1; ctx.globalAlpha = 0.16;
@@ -2798,7 +2842,7 @@ var MAPA = (function(){
     U.forEach(function(s){
       var q = glVista === "globo" ? ortho(s.lng, s.lat) : plano(s.lng, s.lat);
       if (!q.v) return;
-      ctx.beginPath(); ctx.arc(q.x, q.y, 4.5, 0, 2 * Math.PI); ctx.fillStyle = fondo; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = tinta; ctx.stroke();
+      ctx.beginPath(); ctx.arc(q.x, q.y, est ? 5.5 : 4.5, 0, 2 * Math.PI); ctx.fillStyle = est ? coral : fondo; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = est ? fondo : tinta; ctx.stroke();
       puntosUni.push({x: q.x, y: q.y, s: s});
     });
     if (glVista === "globo"){ ctx.restore(); ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.strokeStyle = linea; ctx.lineWidth = 1; ctx.stroke(); }
@@ -2850,7 +2894,8 @@ var MAPA = (function(){
       if (movido){ movido = false; return; }
       var r = canvas.getBoundingClientRect(), ll = aLonLat(e.clientX - r.left, e.clientY - r.top); if (!ll) return;
       var p = paises.filter(function(x){ return x.code && x.rings.some(function(rg){ return dentro(ll, rg); }); })[0];
-      if (p){ glSel = p.code; pintarGlobo(); }
+      if (p && glCapa === "est"){ if (esCuenta()[p.code]){ esSel = p.code; pintarEstudiosMapa(); } }
+      else if (p && valor(p.code) !== null){ glSel = p.code; pintarGlobo(); }
     });
     window.addEventListener("resize", function(){ medir(); dibujar(); });
     $("#glSpin").addEventListener("click", function(){ auto = !auto; botonGiro(); animar(); });
@@ -2864,6 +2909,37 @@ var MAPA = (function(){
   return {iniciar: iniciar, dibujar: dibujar, enfocar: enfocar, botonGiro: botonGiro, vista: cambiarVista, ok: function(){ return ok; }};
 })();
 var GLOBO = MAPA;
+var esLugar = function(x){ return esRegion[x] ? t(esRegion[x]) : nombrePais(x, x); };
+var pintarEstudiosMapa = function(){
+  var est = glCapa === "est";
+  $("#esInfo").hidden = $("#esLegend").hidden = $("#esDetail").hidden = !est; $("#glInfo").hidden = $("#glLegend").hidden = est;
+  $$("#glCapas button").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-c") === glCapa ? "true" : "false"); });
+  $("#globe").setAttribute("aria-label", t(est ? "es_aria" : "gl_aria"));
+  if (!est) return;
+  var filtros = [["", "es_all"], ["red", "es_red"], ["LAC", "es_lac"], ["EUR", "es_eur"], ["MUNDO", "es_mundo"]];
+  $("#esFiltros").innerHTML = filtros.map(function(f){ return '<button type="button" data-f="' + f[0] + '" aria-pressed="' + (f[0] === esFil) + '">' + esc(t(f[1])) + '</button>'; }).join("");
+  var c = esCuenta(), nom = function(k){ return k === "INT" ? t("es_int") : nombrePais(k, k); };
+  var ks = Object.keys(c).sort(function(a, b){ return (a === "INT") - (b === "INT") || c[b] - c[a] || nom(a).localeCompare(nom(b), lang); });
+  if (ks.length && !c[esSel]) esSel = ks[0];
+  var max = Math.max.apply(null, [1].concat(ks.map(function(k){ return c[k]; })));
+  $("#esList").className = "gl-list es-list";
+  $("#esList").innerHTML = ks.map(function(k){
+    return '<button type="button" class="gl-row' + (k === esSel ? ' sel' : '') + '" data-code="' + k + '" aria-pressed="' + (k === esSel) + '"><span class="gl-name">' + esc(nom(k)) + '</span><span class="track"><span class="fill" style="width:' + (c[k] / max * 100) + '%"></span></span><b>' + c[k] + '</b></button>';
+  }).join("") || '<p class="muted">' + esc(t("es_none")) + '</p>';
+  $("#esDetail").innerHTML = ks.length ? '<h3>' + esc(nom(esSel)) + '</h3><ul class="es-items">' + esVisibles().filter(function(e){ return e.pais === esSel; }).map(function(e){
+    var meta = [e.propia ? e.tipo : "", e.estudia.length ? t("es_about", {x: e.estudia.map(esLugar).join(", ")}) : "", e.abierto ? "" : t("es_closed")].filter(Boolean).join(" · ");
+    return '<li>' + (e.red ? '<span class="small es-tag">' + esc(t("es_red")) + '</span>' : '') +
+      '<a href="' + esc(e.url) + '"' + (e.propia ? '' : ' target="_blank" rel="noopener"') + (e.idioma && e.idioma !== lang ? ' lang="' + esc(e.idioma) + '"' : '') + '>' + esc(e.titulo) + '</a>' +
+      '<span class="small muted">' + esc([e.autores, e.fuente, e.anio].filter(Boolean).join(" · ")) + '</span>' +
+      (e.es ? '<span class="small">' + esc(e[lang] || (lang === "es" ? e.es : e.en)) + '</span>' : '') +
+      (meta ? '<span class="small muted">' + esc(meta) + '</span>' : '') + '</li>';
+  }).join("") + '</ul>' : "";
+  $("#esNota").textContent = t("es_note", {d: fecha(ESTUDIOS.actualizado)});
+  if (GLOBO.ok()) GLOBO.dibujar();
+};
+$("#glCapas").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; glCapa = b.getAttribute("data-c"); pintarEstudiosMapa(); MAPA.vista(glVista); });
+$("#esFiltros").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; esFil = b.getAttribute("data-f"); pintarEstudiosMapa(); });
+$("#esList").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; esSel = b.getAttribute("data-code"); pintarEstudiosMapa(); MAPA.enfocar(esSel); var d = $("#esDetail").getBoundingClientRect(); if (d.top < 90 || d.top > innerHeight - 160) $("#esDetail").scrollIntoView({block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
 var pintarGlobo = function(){
   var I = IND[glInd], max = Math.max.apply(null, OBS.paises.map(function(p){ return p[I[0]]; }));
   $("#glInds").innerHTML = Object.keys(IND).map(function(k){ return '<button type="button" data-ind="' + k + '" aria-pressed="' + (k === glInd) + '">' + esc(t(IND[k][2])) + '</button>'; }).join("");
@@ -2887,6 +2963,7 @@ var pintarGlobo = function(){
       (p.doc ? '<a href="' + esc(p.doc.u) + '" target="_blank" rel="noopener" lang="' + (p.code === "IT" ? "it" : "es") + '">' + esc(t("gl_doc")) + ': ' + esc(p.doc.t) + '</a>' : '') + '</p>';
   }
   if (GLOBO.ok()){ GLOBO.botonGiro(); GLOBO.dibujar(); }
+  pintarEstudiosMapa();
 };
 $("#glViews").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; $$("#glViews button").forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); MAPA.vista(b.getAttribute("data-v")); });
 $("#glInds").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; glInd = b.getAttribute("data-ind"); pintarGlobo(); });
