@@ -1451,8 +1451,6 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
         <h2 id="dmH" data-i18n="dm_h"></h2>
         <p class="muted prose" data-i18n="dm_intro"></p>
         <div id="dmTabla"></div>
-        <p class="note" data-i18n="dm_warn"></p>
-        <p class="small muted" id="dmSin"></p>
         <p class="small muted" id="dmFix"></p>
       </section>
       <div class="panels sec">
@@ -1802,13 +1800,13 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261224g"></script>
+<script src="data/interfaz.js?v=20261224h"></script>
 <script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
 <script src="data/comunidad.js?v=20261224c"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261224b"></script>
-<script src="data/movilidad.js?v=20261224c"></script>
+<script src="data/movilidad.js?v=20261224d"></script>
 <script src="data/estudios.js?v=20261224e"></script>
 <script src="data/servicios.js?v=20261224b"></script>
 <script src="data/impacto.js?v=20261109f"></script>
@@ -2595,10 +2593,8 @@ var pintarDatosMovilidad = function(){
   $("#dmTabla").innerHTML = '<table class="dm-t"><thead><tr>' + ["dm_uni", "dm_per"].map(function(k){ return '<th scope="col">' + esc(t(k)) + '</th>'; }).join("") + ["dm_es", "dm_ee", "dm_ps", "dm_pe"].map(function(k){ return '<th scope="col" class="n" style="white-space:normal">' + esc(t(k)) + '</th>'; }).join("") + '<th scope="col">' + esc(t("dm_cu")) + '</th></tr></thead><tbody>' +
     M.filas.map(function(f){
       return '<tr><th scope="row">' + esc(uni(f.institucion)) + '</th><td class="per">' + esc(f.periodo) + '</td>' + nn(f.est_salen, "dm_es") + nn(f.est_llegan, "dm_ee") + nn(f.per_salen, "dm_ps") + nn(f.per_llegan, "dm_pe") +
-        '<td class="cu"><span>' + esc(f.cuenta[lang] || f.cuenta.es) + (f.nota ? '. ' + esc(f.nota[lang] || f.nota.es) : '') + '</span><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(t("dm_src") + ": " + f.fuente) + ' ↗</a></td></tr>';
+        '<td class="cu"><span>' + esc(f.cuenta[lang] || f.cuenta.es) + '</span><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(t("dm_src") + ": " + f.fuente) + ' ↗</a></td></tr>';
     }).join("") + '</tbody></table>';
-  var L = M.sin_datos.map(uni); $("#dmSin").hidden = !L.length;
-  try { $("#dmSin").textContent = t("dm_none", {u: new Intl.ListFormat(LOCALES[lang] || lang).format(L)}); } catch (e) { $("#dmSin").textContent = t("dm_none", {u: L.join(", ")}); }
   $("#dmFix").innerHTML = t("dm_fix", {d: esc(fecha(M.consultado))});
 };
 var ICONO_RED = {

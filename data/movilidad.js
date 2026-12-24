@@ -2,7 +2,6 @@
    - Solo cifras de un documento o página de la propia universidad, con su enlace en "url". Sin fuente, no se publica.
    - null = la fuente no da ese dato. No poner 0 en su lugar.
    - "cuenta" explica qué se contó (personas, estancias, solo Erasmus...). No sumar universidades entre sí.
-   - "sin_datos": universidades de las que no se encontraron cifras públicas.
    - Al revisar los datos, cambiar "consultado".
    - Lo que va después del signo igual y antes del ";" final es JSON válido. */
 window.MOVILIDAD_RED={
@@ -16,20 +15,14 @@ window.MOVILIDAD_RED={
    "per_salen": 10,
    "per_llegan": 11,
    "cuenta": {
-    "es": "Estancias (una persona puede contar más de una vez)",
-    "en": "Stays (one person may count more than once)",
-    "it": "Soggiorni (una persona può contare più volte)",
-    "fr": "Séjours (une personne peut compter plusieurs fois)"
+    "es": "Estancias",
+    "en": "Stays",
+    "it": "Soggiorni",
+    "fr": "Séjours"
    },
    "fuente": "Universidad del Azuay, Informe de movilidad 2024-2025",
    "url": "https://international.uazuay.edu.ec/sites/international.uazuay.edu.ec/files/public/2026-10/Informe_Movilidad_2024_2025.pdf",
-   "fecha_fuente": "2026-05",
-   "nota": {
-    "es": "Según el informe, los datos de docentes están incompletos.",
-    "en": "According to the report, staff data are incomplete.",
-    "it": "Secondo il rapporto, i dati sui docenti sono incompleti.",
-    "fr": "Selon le rapport, les données sur les enseignants sont incomplètes."
-   }
+   "fecha_fuente": "2026-05"
   },
   {
    "institucion": "universidad_del_azuay",
@@ -39,20 +32,14 @@ window.MOVILIDAD_RED={
    "per_salen": 26,
    "per_llegan": 33,
    "cuenta": {
-    "es": "Estancias (una persona puede contar más de una vez)",
-    "en": "Stays (one person may count more than once)",
-    "it": "Soggiorni (una persona può contare più volte)",
-    "fr": "Séjours (une personne peut compter plusieurs fois)"
+    "es": "Estancias",
+    "en": "Stays",
+    "it": "Soggiorni",
+    "fr": "Séjours"
    },
    "fuente": "Universidad del Azuay, Informe de movilidad 2024-2025",
    "url": "https://international.uazuay.edu.ec/sites/international.uazuay.edu.ec/files/public/2026-10/Informe_Movilidad_2024_2025.pdf",
-   "fecha_fuente": "2026-05",
-   "nota": {
-    "es": "Según el informe, los datos de docentes están incompletos.",
-    "en": "According to the report, staff data are incomplete.",
-    "it": "Secondo il rapporto, i dati sui docenti sono incompleti.",
-    "fr": "Selon le rapport, les données sur les enseignants sont incomplètes."
-   }
+   "fecha_fuente": "2026-05"
   },
   {
    "institucion": "universidad_politecnica_salesiana",
@@ -154,19 +141,7 @@ window.MOVILIDAD_RED={
    },
    "fuente": "Micro-observatorio de movilidad de la UASD (más información)",
    "url": "https://riudicc-uasd.pages.dev/#observatorio",
-   "fecha_fuente": "2026-11-07",
-   "nota": {
-    "es": "Todavía no hay registros de estudiantes que llegan",
-    "en": "No incoming students recorded yet",
-    "it": "Non ci sono ancora registrazioni di studenti in entrata",
-    "fr": "Aucun étudiant entrant enregistré pour l'instant"
-   }
+   "fecha_fuente": "2026-11-07"
   }
- ],
- "sin_datos": [
-  "universidad_san_carlos_guatemala",
-  "universidad_valle_guatemala",
-  "universidad_politecnica_chiapas",
-  "universidad_caribe_unicaribe"
  ]
 };
