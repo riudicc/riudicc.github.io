@@ -693,6 +693,11 @@ window.COMUNIDAD={
    "institucion": "universidad_del_azuay"
   },
   {
+   "rol": "secretaria",
+   "nombre": "Suany Elizabeth Rosario Díaz",
+   "institucion": "universidad_autonoma_santo_domingo"
+  },
+  {
    "rol": "europa",
    "nombre": "Sebastiano Nucera",
    "institucion": "universita_studi_messina"
