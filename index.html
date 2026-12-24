@@ -624,6 +624,16 @@ footer .foot-credit a{font-weight:600}
 .ct-buzon span{color:var(--muted)}
 .ct-unis .partner .links{flex-wrap:wrap}
 .credit .avatar{background:var(--sky)}
+.dm{display:grid;gap:16px}
+.dm-t{width:100%;border-collapse:collapse;font-size:.95rem}
+.dm-t th,.dm-t td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.dm-t thead th{font-size:.82rem;font-weight:600;color:var(--muted);line-height:1.3;vertical-align:bottom}
+.dm-t .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dm-t td.n{font-weight:600;color:var(--heading)}.dm-t td.n.nd{font-weight:400;color:var(--muted)}
+.dm-t tbody th{font-weight:600;color:var(--heading)}
+.dm-t .cu{max-width:360px;font-size:.88rem;line-height:1.4}
+.dm-t .cu span,.dm-t .cu a{display:block}
+@media (max-width:800px){.dm-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dm-t,.dm-t tbody{display:block}.dm-t tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;padding:14px 0;border-bottom:1px solid var(--line)}.dm-t th,.dm-t td{border:0;padding:0}.dm-t td.n{text-align:left;font-size:1.15rem;white-space:normal}.dm-t td.n::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:400;color:var(--muted);line-height:1.3}.dm-t td.per{text-align:right}.dm-t td.cu{grid-column:1/-1;max-width:none;margin-top:4px}}
 .mx-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:0 40px;border-top:1px solid var(--line)}
 @media (max-width:520px){.mx-list{grid-template-columns:1fr}}
 .mx-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);min-width:0}
@@ -1437,6 +1447,14 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
         <ul class="mx-list" id="mxList"></ul>
         <p class="small muted" data-i18n-html="mx_join"></p>
       </section>
+      <section class="sec dm" id="datosMovilidad" aria-labelledby="dmH">
+        <h2 id="dmH" data-i18n="dm_h"></h2>
+        <p class="muted prose" data-i18n="dm_intro"></p>
+        <div id="dmTabla"></div>
+        <p class="note" data-i18n="dm_warn"></p>
+        <p class="small muted" id="dmSin"></p>
+        <p class="small muted" id="dmFix"></p>
+      </section>
       <section class="mo sec" id="moSec" aria-labelledby="moH">
         <div class="head">
           <div class="kicker" data-i18n="mo_kicker"></div>
@@ -1836,12 +1854,13 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261224e"></script>
+<script src="data/interfaz.js?v=20261224f"></script>
 <script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
 <script src="data/comunidad.js?v=20261224c"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261224b"></script>
+<script src="data/movilidad.js?v=20261224"></script>
 <script src="data/estudios.js?v=20261224e"></script>
 <script src="data/observatorios.js?v=20261109f"></script>
 <script src="data/servicios.js?v=20261224b"></script>
@@ -2371,7 +2390,7 @@ $("#guToc").addEventListener("click", function(e){ var a = e.target.closest("a[d
 var pintarTodo = function(){
   pintarEstaticos(); pintarAccesoConvocatorias(); pintarInicio(); pintarRed(); pintarNoticias(); pintarFiltrosConv(); pintarConvocatorias();
   pintarObservatorio(); pintarComunidad(); pintarFicha(); pintarSostenibilidad(); pintarProduccion(); pintarBlog(); pintarContacto(); pintarPrivacidad(); pintarServicios(); pintarImpacto(); pintarAsistente(); pintarInclusion(); pintarGuia(); pintarCreditos();
-  aplicarTema(); pintarGlobo(); pintarListaEstudios(); pintarMovilidad(); mostrar(true);
+  aplicarTema(); pintarGlobo(); pintarListaEstudios(); pintarDatosMovilidad(); pintarMovilidad(); mostrar(true);
 };
 
 /* ---------- Equipo ---------- */
@@ -2621,6 +2640,20 @@ var pintarContacto = function(){
       (mo ? '<span class="mx-act">' + '<a class="btn ' + (mo.rel ? "ghost" : "primary") + '" href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(microRotulo(mo)) + '&nbsp;↗</a>' + (mo.obras ? ' <span class="small muted">' + esc(t("mx_wip")) + '</span>' : '') + '</span>'
           : '<span class="small muted">' + esc(t("mx_soon")) + '</span>') + '</li>';
   }).join("");
+};
+/* Cifras de movilidad que publica cada universidad (data/movilidad.js), siempre con su fuente */
+var pintarDatosMovilidad = function(){
+  var M = window.MOVILIDAD_RED; $("#datosMovilidad").hidden = !M; if (!M) return;
+  var uni = function(s){ var i = instituciones.filter(function(x){ return x.slug === s; })[0], x = i && tx(i); return x ? (x.shortName || x.name) : s; };
+  var nn = function(v, k){ var l = ' data-l="' + esc(t(k)) + '"'; return v === null ? '<td class="n nd"' + l + '><span aria-hidden="true">–</span><span class="sr-only">' + esc(t("dm_nd")) + '</span></td>' : '<td class="n"' + l + '>' + Number(v).toLocaleString("en-US") + '</td>'; };
+  $("#dmTabla").innerHTML = '<table class="dm-t"><thead><tr>' + ["dm_uni", "dm_per"].map(function(k){ return '<th scope="col">' + esc(t(k)) + '</th>'; }).join("") + ["dm_es", "dm_ee", "dm_ps", "dm_pe"].map(function(k){ return '<th scope="col" class="n" style="white-space:normal">' + esc(t(k)) + '</th>'; }).join("") + '<th scope="col">' + esc(t("dm_cu")) + '</th></tr></thead><tbody>' +
+    M.filas.map(function(f){
+      return '<tr><th scope="row">' + esc(uni(f.institucion)) + '</th><td class="per">' + esc(f.periodo) + '</td>' + nn(f.est_salen, "dm_es") + nn(f.est_llegan, "dm_ee") + nn(f.per_salen, "dm_ps") + nn(f.per_llegan, "dm_pe") +
+        '<td class="cu"><span>' + esc(f.cuenta[lang] || f.cuenta.es) + (f.nota ? '. ' + esc(f.nota[lang] || f.nota.es) : '') + '</span><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(t("dm_src") + ": " + f.fuente) + ' ↗</a></td></tr>';
+    }).join("") + '</tbody></table>';
+  var L = M.sin_datos.map(uni); $("#dmSin").hidden = !L.length;
+  try { $("#dmSin").textContent = t("dm_none", {u: new Intl.ListFormat(LOCALES[lang] || lang).format(L)}); } catch (e) { $("#dmSin").textContent = t("dm_none", {u: L.join(", ")}); }
+  $("#dmFix").innerHTML = t("dm_fix", {d: esc(fecha(M.consultado))});
 };
 var ICONO_RED = {
   facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg>',
