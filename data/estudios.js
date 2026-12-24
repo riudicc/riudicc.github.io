@@ -1,5 +1,6 @@
 /* Estudios sobre movilidad: selección para la capa «Estudios» del mapa del observatorio.
-   - "pais": código de dos letras del país donde trabaja quien firma primero; "INT" si lo publica un organismo o una red internacional.
+   - "pais": código de dos letras del país donde trabaja quien firma primero o, si lo publica un organismo, donde tiene su sede u oficina. Todos deben llevar país: así salen en el mapa.
+   - "organismo": true si lo publica un organismo o una red internacional.
    - "estudia": países (código) o regiones que trata: LAC, CAM (Centroamérica), EUR, MUNDO.
    - "red": slug de la universidad de la red, si el trabajo es de una de ellas.
    - Solo se incluyen estudios que cualquiera puede leer completos, sin pagar ni pedir autorización.
@@ -208,7 +209,7 @@ window.ESTUDIOS={
   },
   {
    "id": "iesalc-2018",
-   "pais": "INT",
+   "pais": "MX",
    "estudia": [
     "LAC"
    ],
@@ -224,7 +225,7 @@ window.ESTUDIOS={
   },
   {
    "id": "granato-2024",
-   "pais": "INT",
+   "pais": "BE",
    "estudia": [
     "EUR"
    ],
@@ -237,11 +238,12 @@ window.ESTUDIOS={
    "url": "https://doi.org/10.1080/03075079.2024.2349963",
    "es": "Cerca del 90 % de la brecha socioeconómica en Erasmus se explica porque los estudiantes con menos recursos no llegan a solicitar la beca.",
    "en": "About 90% of the socioeconomic gap in Erasmus arises because disadvantaged students do not apply.",
-   "inclusion": true
+   "inclusion": true,
+   "organismo": true
   },
   {
    "id": "siem-2021",
-   "pais": "INT",
+   "pais": "BE",
    "estudia": [
     "EUR"
    ],
@@ -253,11 +255,12 @@ window.ESTUDIOS={
    "fuente": "Proyecto SIEM",
    "url": "https://zenodo.org/records/10696740/files/SIEM_Research_Report_2021_03.pdf",
    "es": "Encuesta a unos 12,000 estudiantes: adelantar los gastos iniciales es una barrera importante para la movilidad.",
-   "en": "Survey of some 12,000 students: paying initial costs upfront is a major barrier to mobility."
+   "en": "Survey of some 12,000 students: paying initial costs upfront is a major barrier to mobility.",
+   "organismo": true
   },
   {
    "id": "esnsurvey-2018",
-   "pais": "INT",
+   "pais": "BE",
    "estudia": [
     "EUR"
    ],
@@ -269,11 +272,12 @@ window.ESTUDIOS={
    "fuente": "ESNsurvey",
    "url": "https://issuu.com/esnint/docs/esnsurvey2018",
    "es": "Encuesta sobre las dificultades y los apoyos que encuentran los estudiantes con discapacidad para hacer una movilidad.",
-   "en": "Survey on the obstacles and support that students with disabilities find when going on mobility."
+   "en": "Survey on the obstacles and support that students with disabilities find when going on mobility.",
+   "organismo": true
   },
   {
    "id": "epfime",
-   "pais": "INT",
+   "pais": "BE",
    "estudia": [
     "EUR"
    ],
@@ -285,11 +289,12 @@ window.ESTUDIOS={
    "fuente": "SIHO, proyecto EPFIME",
    "url": "https://epfime.inclusivemobility.eu/docs/Website_Research_report_Inclusive_MobilityTAG.pdf",
    "es": "Señala barreras en la solicitud y en la posibilidad de llevar las ayudas y los servicios de apoyo al país de destino.",
-   "en": "Points to barriers in the application process and in taking grants and support services to the host country."
+   "en": "Points to barriers in the application process and in taking grants and support services to the host country.",
+   "organismo": true
   },
   {
    "id": "ce-inclusion-2021",
-   "pais": "INT",
+   "pais": "BE",
    "estudia": [
     "EUR"
    ],
@@ -301,7 +306,8 @@ window.ESTUDIOS={
    "fuente": "Comisión Europea",
    "url": "https://www.erasmusplus.nl/sites/default/files/2024-07/implementation-inclusion-diversity_apr21_en.pdf",
    "es": "Define a las personas con menos oportunidades y los ocho tipos de barreras que usa todo el programa Erasmus+.",
-   "en": "Defines people with fewer opportunities and the eight types of barriers used across the Erasmus+ programme."
+   "en": "Defines people with fewer opportunities and the eight types of barriers used across the Erasmus+ programme.",
+   "organismo": true
   },
   {
    "id": "rizzo-2024",

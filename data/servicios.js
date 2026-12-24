@@ -394,7 +394,9 @@ window.SERVICIOS={
     "idioma": "es",
     "url": "https://oei.int/wp-content/uploads/2017/04/atencion-educativa-a-personas-con-discapacidad-2017-oei.pdf",
     "es": "Diagnóstico regional sobre inclusión educativa de personas con discapacidad; remite al capítulo de UNESCO IESALC sobre su acceso a la educación superior.",
-    "en": "Regional assessment of educational inclusion of people with disabilities; refers to the UNESCO IESALC chapter on their access to higher education."
+    "en": "Regional assessment of educational inclusion of people with disabilities; refers to the UNESCO IESALC chapter on their access to higher education.",
+    "pais": "UY",
+    "organismo": true
    },
    {
     "grupo": "primera",
@@ -432,7 +434,9 @@ window.SERVICIOS={
     "idioma": "en",
     "url": "https://openknowledge.worldbank.org/entities/publication/fd526574-0e5e-5dbf-824e-1c6fdb95d83d",
     "es": "La mitad más pobre de la población pasó de ser el 16 % del estudiantado en 2000 a cerca del 25 % en 2013; aun así, solo la mitad de quienes entran termina sus estudios.",
-    "en": "The poorest half of the population went from 16% of students in 2000 to about 25% in 2013; even so, only half of those who enter complete their degree."
+    "en": "The poorest half of the population went from 16% of students in 2000 to about 25% in 2013; even so, only half of those who enter complete their degree.",
+    "pais": "US",
+    "organismo": true
    },
    {
     "grupo": "ingresos",
@@ -452,7 +456,9 @@ window.SERVICIOS={
     "idioma": "es",
     "url": "https://repositorio.flacsoandes.edu.ec/items/14cc8027-67c4-4179-a020-efa19a1c3bd4",
     "es": "Normas, políticas públicas y prácticas institucionales en varios países de la región para el acceso, la permanencia y la graduación de estudiantes indígenas y afrodescendientes.",
-    "en": "Laws, public policies and institutional practices in several countries for the access, retention and graduation of Indigenous and Afro-descendant students."
+    "en": "Laws, public policies and institutional practices in several countries for the access, retention and graduation of Indigenous and Afro-descendant students.",
+    "pais": "VE",
+    "organismo": true
    },
    {
     "grupo": "indigenas",
@@ -462,7 +468,9 @@ window.SERVICIOS={
     "idioma": "es",
     "url": "https://centroderecursos.cultura.pe/es/registrobibliografico/instituciones-interculturales-de-educaci%C3%B3n-superior-en-am%C3%A9rica-latina-procesos",
     "es": "Experiencias de instituciones creadas para responder a las demandas de pueblos indígenas y comunidades afrodescendientes.",
-    "en": "Experiences of institutions created to meet the demands of Indigenous peoples and Afro-descendant communities."
+    "en": "Experiences of institutions created to meet the demands of Indigenous peoples and Afro-descendant communities.",
+    "pais": "VE",
+    "organismo": true
    },
    {
     "grupo": "indigenas",
@@ -472,7 +480,9 @@ window.SERVICIOS={
     "idioma": "es",
     "url": "https://ess.iesalc.unesco.org/index.php/ess3/issue/view/3",
     "es": "Número monográfico de la revista de UNESCO IESALC dedicado al tema.",
-    "en": "Special issue of the UNESCO IESALC journal devoted to the topic."
+    "en": "Special issue of the UNESCO IESALC journal devoted to the topic.",
+    "pais": "VE",
+    "organismo": true
    },
    {
     "grupo": "migrantes",
@@ -482,7 +492,9 @@ window.SERVICIOS={
     "idioma": "es",
     "url": "https://prod.gcedclearinghouse.org/sites/default/files/resources/190471spa.pdf",
     "es": "Describe los principales obstáculos al derecho a la educación de personas migrantes y refugiadas: marcos normativos, estatus migratorio y documentación.",
-    "en": "Describes the main obstacles to the right to education of migrants and refugees: legal frameworks, migration status and documents."
+    "en": "Describes the main obstacles to the right to education of migrants and refugees: legal frameworks, migration status and documents.",
+    "pais": "CL",
+    "organismo": true
    },
    {
     "grupo": "migrantes",
@@ -492,7 +504,9 @@ window.SERVICIOS={
     "idioma": "es",
     "url": "https://redclade.org/wp-content/uploads/migrante-v5.pdf",
     "es": "Marcos jurídicos y experiencias de políticas sobre el derecho a la educación de personas jóvenes y adultas migrantes y refugiadas.",
-    "en": "Legal frameworks and policy experiences on the right to education of young and adult migrants and refugees."
+    "en": "Legal frameworks and policy experiences on the right to education of young and adult migrants and refugees.",
+    "pais": "CL",
+    "organismo": true
    },
    {
     "grupo": "genero",
@@ -502,7 +516,9 @@ window.SERVICIOS={
     "idioma": "es",
     "url": "https://www.iesalc.unesco.org/wp-content/uploads/2021/03/Las-mujeres-en-la-educacio%CC%81n-superior_12-03-21.pdf",
     "es": "Las mujeres son mayoría entre el estudiantado, pero en 2020 solo el 18 % de las universidades públicas de América Latina tenía una rectora.",
-    "en": "Women are the majority of students, but in 2020 only 18% of public universities in Latin America had a woman rector."
+    "en": "Women are the majority of students, but in 2020 only 18% of public universities in Latin America had a woman rector.",
+    "pais": "VE",
+    "organismo": true
    },
    {
     "grupo": "genero",

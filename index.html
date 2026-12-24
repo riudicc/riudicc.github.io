@@ -651,8 +651,13 @@ footer .foot-credit a{font-weight:600}
 .es-detail{width:100%;text-align:left;scroll-margin-top:110px}
 .es-detail[hidden],.globe-info[hidden],.globe-legend[hidden]{display:none}
 .lg-dot.lg-red{background:var(--coral);border-color:var(--coral)}
-.lg-ramp{width:34px;height:10px;border-radius:99px;background:linear-gradient(90deg,var(--sky-soft),var(--sky))}
-.gl-list.es-list .gl-row{grid-template-columns:190px 1fr 28px}
+.lg-dot.lg-otro{background:var(--sky);border-color:var(--sky)}
+.es-paises{display:flex;flex-wrap:wrap;gap:6px}
+.es-paises button{font:500 .9rem var(--font-body);display:inline-flex;gap:7px;align-items:center;padding:6px 11px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--text);cursor:pointer}
+.es-paises button b{color:var(--sky);font-variant-numeric:tabular-nums}
+.es-paises button:hover{border-color:var(--sky)}
+.es-paises button[aria-pressed="true"]{border-color:var(--sky);background:var(--sky-soft);color:var(--heading)}
+.es-detail h3 span{font-weight:400;color:var(--muted)}
 .el-acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 #mapaEstudios{scroll-margin-top:90px}
 .el-red{color:var(--coral);font-weight:600}
@@ -663,7 +668,6 @@ footer .foot-credit a{font-weight:600}
 .es-items li{display:grid;gap:3px}
 .es-items a{font-weight:600;line-height:1.35}
 .es-items .es-tag{color:var(--coral);font-weight:600}
-@media (max-width:640px){.gl-list.es-list .gl-row{grid-template-columns:minmax(0,1.3fr) 1fr 24px}}
 .globe-legend > span{display:inline-flex;align-items:center;gap:6px}
 .lg-dot{width:10px;height:10px;border-radius:50%;background:var(--lime);display:inline-block}
 .lg-line{width:22px;border-top:2px dashed var(--rose);display:inline-block}
@@ -1400,20 +1404,19 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
           <div id="globeWrap" class="globe-wrap"><canvas id="globe" role="img" data-i18n-aria="gl_aria"></canvas><div class="map-tip" id="mapTip" hidden></div></div>
           <div class="globe-legend small muted" id="esLegend" hidden>
             <span><i class="lg-dot lg-red"></i><span data-i18n="es_leg_red"></span></span>
-            <span><i class="lg-ramp"></i><span data-i18n="es_leg_n"></span></span>
+            <span><i class="lg-dot lg-otro"></i><span data-i18n="es_leg_n"></span></span>
           </div>
           <div class="globe-legend small muted" id="glLegend">
             <span><i class="lg-dot"></i><span data-i18n="gl_uni"></span></span>
             <span><i class="lg-line"></i><span data-i18n="gl_link"></span></span>
           </div>
           <div><button type="button" class="btn ghost small-btn" id="glSpin"></button></div>
-          <div class="gl-detail es-detail" id="esDetail" aria-live="polite" hidden></div>
         </div>
         <div class="globe-info" id="esInfo" hidden>
           <h2 data-i18n="es_h"></h2>
           <p class="muted" data-i18n="es_intro"></p>
-          <div class="filters" id="esFiltros" role="group" data-i18n-aria="es_filter"></div>
-          <div class="gl-list" id="esList"></div>
+          <div class="es-paises" id="esList" role="group" data-i18n-aria="el_pais"></div>
+          <div class="gl-detail es-detail" id="esDetail" aria-live="polite"></div>
           <p><a class="btn ghost" href="#estudios" data-i18n="el_all"></a></p>
           <p class="small muted" id="esNota"></p>
         </div>
@@ -1832,15 +1835,15 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261224c"></script>
+<script src="data/interfaz.js?v=20261224d"></script>
 <script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
 <script src="data/comunidad.js?v=20261224"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
-<script src="data/mundo.js?v=20261224"></script>
-<script src="data/estudios.js?v=20261224d"></script>
+<script src="data/mundo.js?v=20261224b"></script>
+<script src="data/estudios.js?v=20261224e"></script>
 <script src="data/observatorios.js?v=20261109f"></script>
-<script src="data/servicios.js?v=20261224"></script>
+<script src="data/servicios.js?v=20261224b"></script>
 <script src="data/impacto.js?v=20261109f"></script>
 <script src="data/asistente.js?v=20261109f"></script>
 <script src="data/sostenibilidad.js?v=20261109f"></script>
@@ -2693,7 +2696,7 @@ $$(".dd").forEach(function(d){ d.addEventListener("focusout", function(e){ if (!
 /* ---------- Globo y mapa plano del observatorio (sin librerías externas) ---------- */
 var OBS = window.OBSERVATORIO || {paises: []};
 var IND = {out: ["out", "oy", "ind_out", "ind_out_d"], inn: ["inn", "iy", "ind_in", "ind_in_d"], ger: ["ger", "gy", "ind_ger", "ind_ger_d"]};
-var glInd = "out", glSel = "DO", glVista = "globo", glCapa = "mov", esSel = "DO", esFil = "";
+var glInd = "out", glSel = "DO", glVista = "globo", glCapa = "mov", esSel = "DO";
 /* Capa de estudios: la selección de data/estudios.js más las publicaciones propias de la red */
 var ESTUDIOS = (function(){
   var E = window.ESTUDIOS || {lista: []};
@@ -2707,13 +2710,12 @@ var ESTUDIOS = (function(){
   ((SV.inclusion || {}).estudios || []).forEach(function(e){
     var ya = E.lista.filter(function(x){ return x.url === e.url; })[0];
     if (ya){ if (e.grupo !== "general") ya.inclusion = true; return; }
-    extra.push({id: "inc-" + extra.length, pais: e.pais || "INT", estudia: e.estudia || ["LAC"], anio: e.anio, idioma: e.idioma, titulo: e.titulo, autores: e.autor, fuente: "", url: e.url, es: e.es, en: e.en, inclusion: true});
+    extra.push({id: "inc-" + extra.length, pais: e.pais, organismo: e.organismo, estudia: e.estudia || ["LAC"], anio: e.anio, idioma: e.idioma, titulo: e.titulo, autores: e.autor, fuente: "", url: e.url, es: e.es, en: e.en, inclusion: true});
   });
   return {actualizado: E.actualizado, lista: propias.concat(E.lista, extra)};
 })();
 var esRegion = {LAC: "es_lac", CAM: "es_cam", EUR: "es_eur", MUNDO: "es_mundo"};
-var esEnFiltro = function(e){ return !esFil || (esFil === "red" ? !!e.red : esFil === "LAC" ? e.estudia.some(function(x){ return ["LAC", "CAM", "AR", "BR", "CL", "CO", "CR", "CU", "DO", "EC", "GT", "MX", "PA", "PE", "VE"].indexOf(x) >= 0; }) : esFil === "EUR" ? e.estudia.some(function(x){ return ["EUR", "ES", "IT", "FR", "DE", "GB", "PT", "BE", "LT"].indexOf(x) >= 0; }) : e.estudia.indexOf(esFil) >= 0); };
-var esVisibles = function(){ return ESTUDIOS.lista.filter(esEnFiltro); };
+var esVisibles = function(){ return ESTUDIOS.lista; };
 var esCuenta = function(){ var c = {}; esVisibles().forEach(function(e){ c[e.pais] = (c[e.pais] || 0) + 1; }); return c; };
 /* Cifras: punto para decimales y coma para miles en todos los idiomas (3.35 · 5,600) */
 var numero = function(v){ try { return new Intl.NumberFormat("en-US", {minimumFractionDigits: v < 10 ? 2 : 1, maximumFractionDigits: v < 10 ? 2 : 1}).format(v); } catch (e) { return String(v); } };
@@ -2773,7 +2775,7 @@ var MAPA = (function(){
     var lon = rot[0] * RAD + Math.atan2(x * Math.sin(c), rho * Math.cos(c) * Math.cos(f0) - y * Math.sin(c) * Math.sin(f0));
     var L = lon / RAD; L = ((L + 540) % 360) - 180; return [L, lat / RAD];
   };
-  var BB_MOV = {w: -122, e: 42, n: 60, s: -42}, BB_EST = {w: -140, e: 90, n: 72, s: -56}, BB = BB_MOV;
+  var BB_MOV = {w: -122, e: 42, n: 60, s: -42}, BB_EST = {w: -130, e: 42, n: 64, s: -56}, BB = BB_MOV;
   var plano = function(lon, lat){ return {x: (lon - BB.w) / (BB.e - BB.w) * W, y: (BB.n - lat) / (BB.n - BB.s) * H, v: true}; };
   var planoInv = function(px, py){ return [BB.w + px / W * (BB.e - BB.w), BB.n - py / H * (BB.n - BB.s)]; };
   /* --- tamaño --- */
@@ -2820,7 +2822,10 @@ var MAPA = (function(){
     return pts;
   };
   var valor = function(code){ var p = OBS.paises.filter(function(x){ return x.code === code; })[0]; return p ? p[IND[glInd][0]] : null; };
-  var puntosUni = [];
+  var puntosUni = [], puntosPais = [];
+  /* dónde va el círculo en los países cuya forma despista al cálculo automático */
+  var CENTROS = {US: [-98, 39], CA: [-103, 56], FR: [1.6, 45.6], GB: [-2, 53.6], BE: [4.4, 50.4], DE: [11, 51.6], ES: [-4, 39.8], IT: [12.6, 42.6], CL: [-71, -31], AR: [-65, -36], BR: [-51, -11], MX: [-102, 23.5], VE: [-66, 7], EC: [-78.5, -1.5], GT: [-90.3, 15.3], DO: [-70.3, 18.9], UY: [-56, -33]};
+  var paisCerca = function(px, py){ return puntosPais.map(function(u){ return {u: u, d: Math.hypot(u.x - px, u.y - py)}; }).filter(function(x){ return x.d < 16; }).sort(function(a, b){ return a.d - b.d; }).map(function(x){ return x.u; })[0]; };
   var dibujar = function(){
     if (!ok || !ctx) return;
     var tinta = tokenColor("--ink"), acento = tokenColor("--sky"), suave = tokenColor("--sky-soft"), linea = tokenColor("--line"), fondo = tokenColor("--card"), papel = tokenColor("--paper"), coral = tokenColor("--coral");
@@ -2834,16 +2839,16 @@ var MAPA = (function(){
       for (var la2 = -60; la2 <= 60; la2 += 30){ ctx.beginPath(); var on2 = false; for (var lo2 = -180; lo2 <= 180; lo2 += 5){ var q2 = ortho(lo2, la2); if (q2.v){ if (on2) ctx.lineTo(q2.x, q2.y); else ctx.moveTo(q2.x, q2.y); on2 = true; } else on2 = false; } ctx.stroke(); }
     }
     var est = glCapa === "est", cuenta = est ? esCuenta() : null, sel = est ? esSel : glSel;
-    if (est) max = Math.max.apply(null, [1].concat(Object.keys(cuenta).filter(function(k){ return k !== "INT"; }).map(function(k){ return cuenta[k]; })));
+    if (est) max = Math.max.apply(null, [1].concat(Object.keys(cuenta).map(function(k){ return cuenta[k]; })));
     paises.forEach(function(p){
       var v = !p.code ? null : est ? (cuenta[p.code] || null) : valor(p.code);
-      ctx.fillStyle = v !== null ? mezclar(suave, acento, 0.3 + 0.7 * v / max) : linea;
+      ctx.fillStyle = v !== null ? mezclar(suave, acento, est ? 0.12 + 0.4 * v / max : 0.3 + 0.7 * v / max) : linea;
       p.rings.forEach(function(r){ ctx.beginPath(); if (trazarAnillo(r)){ ctx.fill(); ctx.strokeStyle = fondo; ctx.lineWidth = 0.6; ctx.stroke(); } });
     });
     if (porCodigo[sel]){ ctx.strokeStyle = tinta; ctx.lineWidth = 2.2; porCodigo[sel].rings.forEach(function(r){ ctx.beginPath(); if (trazarAnillo(r)) ctx.stroke(); }); }
     /* intercambios entre universidades de la red: rutas entre todos los países, en ambos sentidos */
     var U = unis(), rutas = est ? [] : rutasRed(U), conEst = {};
-    if (est){ esVisibles().forEach(function(e){ if (e.red) conEst[e.red] = true; }); U = U.filter(function(s){ return conEst[s.slug]; }); }
+    if (est){ esVisibles().forEach(function(e){ if (e.red) conEst[e.pais] = true; }); U = []; }
     var trazos = rutas.map(function(r){ return arco([r[0].lng, r[0].lat], [r[1].lng, r[1].lat]); });
     var linea2 = function(pts, a, b){ ctx.beginPath(); var on = false; for (var k = a; k <= b; k++){ var q = pts[k]; if (q && q.v){ if (on) ctx.lineTo(q.x, q.y); else ctx.moveTo(q.x, q.y); on = true; } else on = false; } ctx.stroke(); };
     ctx.strokeStyle = tinta; ctx.lineWidth = 1; ctx.globalAlpha = 0.16;
@@ -2871,9 +2876,22 @@ var MAPA = (function(){
     U.forEach(function(s){
       var q = glVista === "globo" ? ortho(s.lng, s.lat) : plano(s.lng, s.lat);
       if (!q.v) return;
-      ctx.beginPath(); ctx.arc(q.x, q.y, est ? 5.5 : 4.5, 0, 2 * Math.PI); ctx.fillStyle = est ? coral : fondo; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = est ? fondo : tinta; ctx.stroke();
+      ctx.beginPath(); ctx.arc(q.x, q.y, 4.5, 0, 2 * Math.PI); ctx.fillStyle = fondo; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = tinta; ctx.stroke();
       puntosUni.push({x: q.x, y: q.y, s: s});
     });
+    /* capa de estudios: en cada país, un círculo con el número de estudios */
+    puntosPais = [];
+    if (est){
+      var rad = W < 400 ? 8 : 10;
+      Object.keys(cuenta).sort(function(a, b){ return (a === sel) - (b === sel); }).forEach(function(k){
+        if (!porCodigo[k]) return;
+        var c = CENTROS[k] || centroide(porCodigo[k]), q = glVista === "globo" ? ortho(c[0], c[1]) : plano(c[0], c[1]); if (!q.v) return;
+        var rr = k === sel ? rad + 3 : rad;
+        ctx.beginPath(); ctx.arc(q.x, q.y, rr, 0, 2 * Math.PI); ctx.fillStyle = conEst[k] ? coral : acento; ctx.fill(); ctx.lineWidth = k === sel ? 2.5 : 1.5; ctx.strokeStyle = k === sel ? tinta : fondo; ctx.stroke();
+        ctx.fillStyle = fondo; ctx.font = "600 " + (rr + 2) + "px " + (getComputedStyle(document.body).fontFamily || "sans-serif"); ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(cuenta[k], q.x, q.y + 0.5);
+        puntosPais.push({x: q.x, y: q.y, code: k, n: cuenta[k]});
+      });
+    }
     if (glVista === "globo"){ ctx.restore(); ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.strokeStyle = linea; ctx.lineWidth = 1; ctx.stroke(); }
   };
   var animar = function(){
@@ -2912,6 +2930,8 @@ var MAPA = (function(){
         if (Math.abs(dx) + Math.abs(dy) > 3){ movido = true; if (auto){ auto = false; botonGiro(); } }
         rot[0] -= dx * 0.4; rot[1] = Math.max(-75, Math.min(75, rot[1] + dy * 0.4)); arrastre = [e.clientX, e.clientY]; dibujar(); return;
       }
+      var enPais = glCapa === "est" ? paisCerca(px, py) : null;
+      if (enPais){ tip.textContent = nombrePais(enPais.code, enPais.code) + " · " + t(enPais.n === 1 ? "el_one" : "el_many", {n: enPais.n}); tip.hidden = false; tip.style.left = Math.min(px + 12, W - 200) + "px"; tip.style.top = (py + 14) + "px"; canvas.style.cursor = "pointer"; return; }
       var cerca = puntosUni.filter(function(u){ return Math.hypot(u.x - px, u.y - py) < 9; })[0];
       if (cerca){ var x = tx(cerca.s); tip.textContent = x.name + " · " + cerca.s.ciudad; tip.hidden = false; tip.style.left = Math.min(px + 12, W - 200) + "px"; tip.style.top = (py + 14) + "px"; canvas.style.cursor = "pointer"; }
       else { tip.hidden = true; canvas.style.cursor = glVista === "globo" ? "grab" : "default"; }
@@ -2921,9 +2941,11 @@ var MAPA = (function(){
     canvas.addEventListener("pointerleave", function(){ tip.hidden = true; });
     canvas.addEventListener("click", function(e){
       if (movido){ movido = false; return; }
-      var r = canvas.getBoundingClientRect(), ll = aLonLat(e.clientX - r.left, e.clientY - r.top); if (!ll) return;
+      var r = canvas.getBoundingClientRect(), ll = aLonLat(e.clientX - r.left, e.clientY - r.top);
+      var pc = glCapa === "est" ? paisCerca(e.clientX - r.left, e.clientY - r.top) : null; if (pc){ elegirPais(pc.code); return; }
+      if (!ll) return;
       var p = paises.filter(function(x){ return x.code && x.rings.some(function(rg){ return dentro(ll, rg); }); })[0];
-      if (p && glCapa === "est"){ if (esCuenta()[p.code]){ esSel = p.code; pintarEstudiosMapa(); } }
+      if (p && glCapa === "est"){ if (esCuenta()[p.code]) elegirPais(p.code); }
       else if (p && valor(p.code) !== null){ glSel = p.code; pintarGlobo(); }
     });
     window.addEventListener("resize", function(){ medir(); dibujar(); });
@@ -2941,28 +2963,22 @@ var GLOBO = MAPA;
 var esLugar = function(x){ return esRegion[x] ? t(esRegion[x]) : nombrePais(x, x); };
 var pintarEstudiosMapa = function(){
   var est = glCapa === "est";
-  $("#esInfo").hidden = $("#esLegend").hidden = $("#esDetail").hidden = !est; $("#glInfo").hidden = $("#glLegend").hidden = est;
+  $("#esInfo").hidden = $("#esLegend").hidden = !est; $("#glInfo").hidden = $("#glLegend").hidden = est;
   $$("#glCapas button").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-c") === glCapa ? "true" : "false"); });
   $("#globe").setAttribute("aria-label", t(est ? "es_aria" : "gl_aria"));
   if (!est) return;
-  var filtros = [["", "es_all"], ["red", "es_red"], ["LAC", "es_lac"], ["EUR", "es_eur"], ["MUNDO", "es_mundo"]];
-  $("#esFiltros").innerHTML = filtros.map(function(f){ return '<button type="button" data-f="' + f[0] + '" aria-pressed="' + (f[0] === esFil) + '">' + esc(t(f[1])) + '</button>'; }).join("");
-  var c = esCuenta(), nom = function(k){ return k === "INT" ? t("es_int") : nombrePais(k, k); };
-  var ks = Object.keys(c).sort(function(a, b){ return (a === "INT") - (b === "INT") || c[b] - c[a] || nom(a).localeCompare(nom(b), lang); });
+  var c = esCuenta(), nom = function(k){ return nombrePais(k, k); };
+  var ks = Object.keys(c).sort(function(a, b){ return c[b] - c[a] || nom(a).localeCompare(nom(b), lang); });
   if (ks.length && !c[esSel]) esSel = ks[0];
-  var max = Math.max.apply(null, [1].concat(ks.map(function(k){ return c[k]; })));
-  $("#esList").className = "gl-list es-list";
-  $("#esList").innerHTML = ks.map(function(k){
-    return '<button type="button" class="gl-row' + (k === esSel ? ' sel' : '') + '" data-code="' + k + '" aria-pressed="' + (k === esSel) + '"><span class="gl-name">' + esc(nom(k)) + '</span><span class="track"><span class="fill" style="width:' + (c[k] / max * 100) + '%"></span></span><b>' + c[k] + '</b></button>';
-  }).join("") || '<p class="muted">' + esc(t("es_none")) + '</p>';
-  $("#esDetail").innerHTML = ks.length ? '<h3>' + esc(nom(esSel)) + '</h3><ul class="es-items">' + esVisibles().filter(function(e){ return e.pais === esSel; }).map(function(e){
-    var meta = [e.propia ? e.tipo : "", e.estudia.length ? t("es_about", {x: e.estudia.map(esLugar).join(", ")}) : ""].filter(Boolean).join(" · ");
-    return '<li>' + (e.red ? '<span class="small es-tag">' + esc(t("es_red")) + '</span>' : '') +
+  $("#esList").innerHTML = ks.map(function(k){ return '<button type="button" data-code="' + k + '" aria-pressed="' + (k === esSel) + '">' + esc(nom(k)) + ' <b>' + c[k] + '</b></button>'; }).join("");
+  $("#esDetail").innerHTML = '<h3>' + esc(nom(esSel)) + ' <span>· ' + esc(t(c[esSel] === 1 ? "el_one" : "el_many", {n: c[esSel]})) + '</span></h3><ul class="es-items">' + esVisibles().filter(function(e){ return e.pais === esSel; }).sort(function(a, b){ return (b.red ? 1 : 0) - (a.red ? 1 : 0) || (+b.anio || 0) - (+a.anio || 0); }).map(function(e){
+    var meta = [e.propia ? e.tipo : "", e.organismo ? t("es_int") : "", e.estudia.length ? t("es_about", {x: e.estudia.map(esLugar).join(", ")}) : ""].filter(Boolean).join(" · ");
+    return '<li>' + (e.red ? '<span class="small es-tag">' + esc(t("es_red") + " · " + elRotulo.red(e.red)) + '</span>' : '') +
       '<a href="' + esc(e.url) + '"' + (e.propia ? '' : ' target="_blank" rel="noopener"') + (e.idioma && e.idioma !== lang ? ' lang="' + esc(e.idioma) + '"' : '') + '>' + esc(e.titulo) + '</a>' +
       '<span class="small muted">' + esc([e.autores, e.fuente, e.anio].filter(Boolean).join(" · ")) + '</span>' +
       (e.es ? '<span class="small">' + esc(e[lang] || (lang === "es" ? e.es : e.en)) + '</span>' : '') +
       (meta ? '<span class="small muted">' + esc(meta) + '</span>' : '') + '</li>';
-  }).join("") + '</ul>' : "";
+  }).join("") + '</ul>';
   $("#esNota").textContent = t("es_note", {d: fecha(ESTUDIOS.actualizado)});
   if (GLOBO.ok()) GLOBO.dibujar();
 };
@@ -2972,7 +2988,7 @@ var nombreIdioma = function(c){ try { var n = new Intl.DisplayNames([LOCALES[lan
 var elRotulo = {
   red: function(v){ var i = instituciones.filter(function(x){ return x.slug === v; })[0], x = i && tx(i); return x ? (x.shortName || x.name) : v; },
   tema: function(){ return t("el_inc"); }, lugar: function(v){ return esLugar(v); },
-  pais: function(v){ return v === "INT" ? t("es_int") : nombrePais(v, v); }, idioma: function(v){ return nombreIdioma(v); }
+  pais: function(v){ return nombrePais(v, v); }, idioma: function(v){ return nombreIdioma(v); }
 };
 var elCampos = {red: function(e){ return e.red ? [e.red] : []; }, tema: function(e){ return e.inclusion ? ["inc"] : []; }, lugar: function(e){ return e.estudia; }, pais: function(e){ return [e.pais]; }, idioma: function(e){ return e.idioma ? [e.idioma] : []; }};
 var pintarListaEstudios = function(){
@@ -3003,8 +3019,8 @@ var pintarListaEstudios = function(){
         '<h3' + (e.idioma && e.idioma !== lang ? ' lang="' + esc(e.idioma) + '"' : '') + '><a href="' + esc(e.url) + '"' + (e.propia ? '' : ' target="_blank" rel="noopener"') + '>' + esc(e.titulo) + '</a></h3>' +
         '<p class="pf-aut">' + esc([e.autores, e.anio].filter(Boolean).join(" · ")) + '</p>' + (e.fuente ? '<p class="pf-src small muted">' + esc(e.fuente) + '</p>' : '') +
         (res ? '<p class="el-res"' + (lang !== "es" && lang !== "en" ? ' lang="en"' : '') + '>' + esc(res) + '</p>' : '') +
-        '<p class="pf-tags">' + (e.inclusion ? '<span class="chip">' + esc(t("el_inc")) + '</span>' : '') + (e.estudia.length ? '<span class="chip">' + esc(t("es_about", {x: e.estudia.map(esLugar).join(", ")})) + '</span>' : '') +
-        (e.idioma ? '<span class="chip">' + esc(nombreIdioma(e.idioma)) + '</span>' : '') + (e.pais !== "INT" ? '<a class="el-mapa" href="#mapaEstudios" data-mapa="' + e.pais + '">' + esc(t("el_map") + ": " + elRotulo.pais(e.pais)) + '</a>' : '') + '</p></li>';
+        '<p class="pf-tags">' + (e.organismo ? '<span class="chip">' + esc(t("es_int")) + '</span>' : '') + (e.inclusion ? '<span class="chip">' + esc(t("el_inc")) + '</span>' : '') + (e.estudia.length ? '<span class="chip">' + esc(t("es_about", {x: e.estudia.map(esLugar).join(", ")})) + '</span>' : '') +
+        (e.idioma ? '<span class="chip">' + esc(nombreIdioma(e.idioma)) + '</span>' : '') + (e.pais ? '<a class="el-mapa" href="#mapaEstudios" data-mapa="' + e.pais + '">' + esc(t("el_map") + ": " + elRotulo.pais(e.pais)) + '</a>' : '') + '</p></li>';
     }).join("") + '</ol>' : '<div class="empty"><h3>' + esc(t("el_none")) + '</h3><p class="muted">' + esc(t("pr_none_p")) + '</p></div>') + '</div></div>';
 };
 $("#estLista").addEventListener("input", function(e){ if (e.target.id !== "elQ") return; elQ = e.target.value; var pos = e.target.selectionStart; pintarListaEstudios(); var n = $("#elQ"); n.focus(); try { n.setSelectionRange(pos, pos); } catch (x) {} });
@@ -3016,15 +3032,19 @@ $("#estLista").addEventListener("change", function(e){
   pintarListaEstudios(); var n = $$("#estLista .pf-op input").filter(function(x){ return x.getAttribute("data-f") === f && x.value === v; })[0]; if (n) n.focus({preventScroll: true});
 });
 $("#estLista").addEventListener("click", function(e){
-  var m = e.target.closest("[data-mapa]"); if (m){ esSel = m.getAttribute("data-mapa"); esFil = ""; return; }
+  var m = e.target.closest("[data-mapa]"); if (m){ esSel = m.getAttribute("data-mapa"); return; }
   var b = e.target.closest(".pf-chip, .pf-clear"); if (!b) return;
   if (b.classList.contains("pf-clear")){ elQ = ""; Object.keys(elSel).forEach(function(f){ elSel[f] = {}; }); }
   else if (b.getAttribute("data-q")) elQ = ""; else delete elSel[b.getAttribute("data-f")][b.getAttribute("data-v")];
   pintarListaEstudios();
 });
 $("#glCapas").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; glCapa = b.getAttribute("data-c"); pintarEstudiosMapa(); MAPA.vista(glVista); });
-$("#esFiltros").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; esFil = b.getAttribute("data-f"); pintarEstudiosMapa(); });
-$("#esList").addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; esSel = b.getAttribute("data-code"); pintarEstudiosMapa(); MAPA.enfocar(esSel); var d = $("#esDetail").getBoundingClientRect(); if (d.top < 90 || d.top > innerHeight - 160) $("#esDetail").scrollIntoView({block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
+/* Elegir un país, en el mapa o en los botones: se detiene el giro, se enfoca y se muestran sus estudios */
+var elegirPais = function(code){
+  esSel = code; pintarEstudiosMapa(); MAPA.enfocar(code);
+  var d = $("#esDetail").getBoundingClientRect(); if (d.top < 90 || d.top > innerHeight - 160) $("#esDetail").scrollIntoView({block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+};
+$("#esList").addEventListener("click", function(e){ var b = e.target.closest("button"); if (b) elegirPais(b.getAttribute("data-code")); });
 var pintarGlobo = function(){
   var I = IND[glInd], max = Math.max.apply(null, OBS.paises.map(function(p){ return p[I[0]]; }));
   $("#glInds").innerHTML = Object.keys(IND).map(function(k){ return '<button type="button" data-ind="' + k + '" aria-pressed="' + (k === glInd) + '">' + esc(t(IND[k][2])) + '</button>'; }).join("");
@@ -3448,7 +3468,7 @@ function mostrar(sinScroll){
   LECTOR.montar(vista);
   /* Algunos móviles Android dejan restos de la página anterior al cambiar de vista: se fuerza un repintado completo */
   requestAnimationFrame(function(){ document.body.style.opacity = ".999"; requestAnimationFrame(function(){ document.body.style.opacity = ""; }); });
-  if (h === "mapaEstudios"){ glCapa = "est"; pintarEstudiosMapa(); if (GLOBO.ok()){ MAPA.vista(glVista); if (esSel !== "INT") MAPA.enfocar(esSel); } }
+  if (h === "mapaEstudios"){ glCapa = "est"; pintarEstudiosMapa(); if (GLOBO.ok()){ MAPA.vista(glVista); MAPA.enfocar(esSel); } }
   if (vista === "observatorio" && window.MAPA_MEDIR){ window.MAPA_MEDIR(); if (window.MAPA_GIRAR) window.MAPA_GIRAR(); if (typeof pintarMovilidad === "function") pintarMovilidad(); }
   if (window.CONTAR){ var intentos = 0, cuenta1 = function(){ if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: "/" + h, title: document.title}); else if (++intentos < 10) setTimeout(cuenta1, 600); }; setTimeout(cuenta1, 50); }
   var activa = PADRE[vista] || vista;
