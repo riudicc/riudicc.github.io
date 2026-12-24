@@ -27,7 +27,7 @@ Es un sitio estático: no necesita servidor, base de datos ni instalación.
 | `data/asistente.js` | Preguntas frecuentes del asistente de movilidad |
 | `data/impacto.js` | Página «Capacitación e impacto» |
 | `data/interfaz.js` | Textos de la interfaz en los cuatro idiomas |
-| `data/observatorio*.js`, `data/mundo.js` | Datos y mapa del observatorio. El archivo `mundo.js` no se edita a mano |
+| `data/observatorio.js`, `data/movilidad.js`, `data/estudios.js`, `data/mundo.js` | Datos y mapa del observatorio. El archivo `mundo.js` no se edita a mano |
 | `img/` | Logos, noticias, menciones y fotos de testimonios |
 | `.nojekyll` | Indica a GitHub Pages que publique los archivos tal cual |
 
