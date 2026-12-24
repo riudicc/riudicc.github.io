@@ -106,6 +106,12 @@ Copia una entrada existente y cambia sus datos. Al principio del archivo se expl
 - Las publicaciones de `produccion` aparecen solas en el mapa: no las repitas.
 - Al terminar, cambia la fecha de `actualizado`.
 
+### Datos de movilidad de cada universidad (`data/movilidad.js`)
+
+- **Sin fuente no se publica.** La cifra debe salir de un documento o página de la propia universidad, y `url` lleva a él.
+- `cuenta` dice qué se contó. Si la fuente no da un dato, se pone `null`, nunca `0`.
+- No se publican datos personales ni se suman universidades entre sí.
+
 ### Enlace de cada universidad en el Observatorio (`data/comunidad.js` → `micro_observatorios`)
 
 - `"tipo": "observatorio"` si la universidad ya tiene micro-observatorio; `"tipo": "relaciones"` si el enlace es a su página de relaciones internacionales.
