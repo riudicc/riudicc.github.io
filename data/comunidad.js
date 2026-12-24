@@ -649,19 +649,54 @@ window.COMUNIDAD={
  "micro_observatorios": [
   {
    "institucion": "universidad_autonoma_santo_domingo",
-   "url": "https://riudicc-uasd.pages.dev/#observatorio"
+   "url": "https://riudicc-uasd.pages.dev/#observatorio",
+   "tipo": "observatorio"
   },
   {
    "institucion": "universidad_ciencias_artes_chiapas",
-   "url": "https://movilidad.unicach.mx/index.php?p=page&v=NDA="
+   "url": "https://movilidad.unicach.mx/index.php?p=page&v=NDA=",
+   "tipo": "relaciones"
   },
   {
    "institucion": "universidad_valle_guatemala",
-   "url": "https://www.uvg.edu.gt/vida-estudiantil/relaciones-internacionales/"
+   "url": "https://www.uvg.edu.gt/vida-estudiantil/relaciones-internacionales/",
+   "tipo": "relaciones"
   },
   {
    "institucion": "universidad_politecnica_chiapas",
-   "url": "https://upchiapas.edu.mx/Internacionalizacion_Vinculacion"
+   "url": "https://upchiapas.edu.mx/Internacionalizacion_Vinculacion",
+   "tipo": "relaciones"
+  },
+  {
+   "institucion": "universidad_del_azuay",
+   "url": "https://international.uazuay.edu.ec/",
+   "tipo": "relaciones"
+  },
+  {
+   "institucion": "universidad_caribe_unicaribe",
+   "url": "https://unicaribe.edu.do/vicerrectoria/vicerrectoria-de-extension/",
+   "tipo": "relaciones",
+   "nombre": "Vicerrectoría de Extensión"
+  },
+  {
+   "institucion": "universita_studi_messina",
+   "url": "https://international.unime.it/mobility",
+   "tipo": "relaciones"
+  },
+  {
+   "institucion": "universidad_complutense_madrid",
+   "url": "https://www.ucm.es/internacional",
+   "tipo": "relaciones"
+  },
+  {
+   "institucion": "universidad_politecnica_salesiana",
+   "url": "https://international.ups.edu.ec/",
+   "tipo": "relaciones"
+  },
+  {
+   "institucion": "universidad_san_carlos_guatemala",
+   "url": "https://cooperacioninternacional.usac.edu.gt/",
+   "tipo": "relaciones"
   }
  ],
  "buzones": [

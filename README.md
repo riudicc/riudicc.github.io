@@ -106,6 +106,11 @@ Copia una entrada existente y cambia sus datos. Al principio del archivo se expl
 - Las publicaciones de `produccion` aparecen solas en el mapa: no las repitas.
 - Al terminar, cambia la fecha de `actualizado`.
 
+### Enlace de cada universidad en el Observatorio (`data/comunidad.js` → `micro_observatorios`)
+
+- `"tipo": "observatorio"` si la universidad ya tiene micro-observatorio; `"tipo": "relaciones"` si el enlace es a su página de relaciones internacionales.
+- `nombre` es opcional: cambia el texto del botón (por ejemplo, «Vicerrectoría de Extensión»).
+
 ### Añadir una publicación (`data/comunidad.js` → `produccion`)
 
 Sube el PDF a `docs/publicaciones/` y copia una entrada existente. Campos: `slug` (único, sin espacios), `tipo` (Artículo, Ponencia, Conferencia, Discurso…), `anio`, `titulo`, `autores` (lista), `autores_cita` (como deben aparecer al citar, p. ej. `"Ruiz San Román, J. A."`), `orcid` (lista en el mismo orden que `autores`, p. ej. `"0000-0002-1825-0097"`; deja `""` si alguien no tiene), `doi` (solo el código, p. ej. `"10.5281/zenodo.1234567"`), `institucion`, `revista_evento`, `temas` (2 o 3, para la «Huella temática»), `resumen`, `palabras_clave`, `texto` (párrafos en HTML: `<p>…</p>`, subtítulos con `<h3>`), `nota` y `pdf`. Si solo hay enlace externo, usa `enlace` en lugar de `texto` y `pdf`.
