@@ -92,8 +92,8 @@ window.ESTUDIOS={
    "fuente": "RIAEE – Revista Ibero-Americana de Estudos em Educação, vol. 15, núm. esp. 4",
    "url": "https://doi.org/10.21723/riaee.v15iesp4.14504",
    "abierto": true,
-   "es": "La Argentina recibe una proporción baja de estudiantes extranjeros (3.4 %), mientras crece su cooperación científica internacional.",
-   "en": "Argentina hosts a low share of foreign students (3.4%), while its international scientific cooperation grows."
+   "es": "En 2017, el 3.4 % de los estudiantes de la Argentina eran extranjeros, en su mayoría de América Latina. La cooperación científica internacional avanzó, aunque después se estancó.",
+   "en": "In 2017, 3.4% of students in Argentina were foreign, mostly from Latin America. International scientific cooperation advanced but later stalled."
   },
   {
    "id": "bueno-2024",
@@ -262,8 +262,8 @@ window.ESTUDIOS={
    "fuente": "International Journal of Educational Research",
    "url": "https://doi.org/10.1016/j.ijer.2024.102482",
    "abierto": false,
-   "es": "Revisa cerca de 10,000 publicaciones de Scopus: el campo crece desde 2005 y dominan los países de habla inglesa.",
-   "en": "Reviews nearly 10,000 Scopus publications: the field has grown since 2005 and English-speaking countries dominate."
+   "es": "Revisa cerca de 10,000 publicaciones de Scopus: el campo crece con fuerza desde 2005 y se centra sobre todo en la adaptación social, emocional y cultural de los estudiantes.",
+   "en": "Reviews nearly 10,000 Scopus publications: the field has grown strongly since 2005 and focuses mainly on how students adapt socially, emotionally and culturally."
   },
   {
    "id": "iesalc-2018",

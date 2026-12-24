@@ -2678,7 +2678,7 @@ var ESTUDIOS = (function(){
   var E = window.ESTUDIOS || {lista: []};
   var propias = (C.produccion || []).map(function(p){
     var i = instituciones.filter(function(x){ return Object.keys(x.textos).some(function(l){ var n = x.textos[l]; return n && ((n.name && p.institucion.indexOf(n.name) === 0) || (n.shortName && p.institucion.indexOf("(" + n.shortName + ")") > 0)); }); })[0];
-    return i ? {id: p.slug, pais: i.paisCode, red: i.slug, estudia: [], tipo: p.tipo, anio: p.anio, idioma: p.idioma, titulo: p.titulo, autores: (p.autores || []).join(", "), fuente: p.institucion, url: "#publicacion=" + p.slug, abierto: true, propia: true} : null;
+    return i ? {id: p.slug, pais: i.paisCode, red: i.slug, estudia: [], tipo: p.tipo, anio: p.anio, idioma: p.idioma, titulo: p.titulo, autores: (p.autores || []).join(", "), fuente: p.institucion, url: "#publicacion-" + p.slug, abierto: true, propia: true} : null;
   }).filter(Boolean);
   return {actualizado: E.actualizado, lista: propias.concat(E.lista)};
 })();
