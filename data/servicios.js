@@ -359,8 +359,8 @@ window.SERVICIOS={
    {
     "grupo": "general",
     "titulo": "Movilidad estudiantil: desafíos, barreras y beneficios en la internacionalización de la educación superior",
-    "autor": "Revista Educación Médica Superior",
-    "anio": "",
+    "autor": "Z. Ávila González y Y. López Peña · Educación Médica Superior",
+    "anio": "2025",
     "idioma": "es",
     "url": "https://ems.sld.cu/index.php/ems/article/download/4346/1624/48563",
     "es": "Revisión de 23 artículos: los desafíos de la movilidad estudiantil se intensifican en los países de América Latina.",
@@ -368,11 +368,11 @@ window.SERVICIOS={
    },
    {
     "grupo": "discapacidad",
-    "titulo": "Inclusive Mobility: making mobility programmes more inclusive for students with disabilities (EPFIME)",
-    "autor": "SIHO, AHEAD, Erasmus Student Network e IUA",
-    "anio": "",
+    "titulo": "Making mobility programmes more inclusive for students with disabilities. Inclusive Mobility – Research Report (EPFIME)",
+    "autor": "V. Van Hees y otros · SIHO",
+    "anio": "2020",
     "idioma": "en",
-    "url": "https://www.inclusivemobility.eu",
+    "url": "https://epfime.inclusivemobility.eu/docs/Website_Research_report_Inclusive_MobilityTAG.pdf",
     "es": "Señala barreras en el proceso de solicitud y en la posibilidad de llevar las ayudas y los servicios de apoyo al país de destino.",
     "en": "Points to barriers in the application process and in taking grants and support services abroad."
    },
@@ -388,7 +388,7 @@ window.SERVICIOS={
    },
    {
     "grupo": "discapacidad",
-    "titulo": "Atención educativa a personas con discapacidad",
+    "titulo": "La atención educativa de personas con discapacidad: Panorama nacional y recomendaciones para las políticas públicas",
     "autor": "OEI",
     "anio": "2017",
     "idioma": "es",
@@ -400,21 +400,29 @@ window.SERVICIOS={
     "grupo": "primera",
     "titulo": "Análisis crítico del estado de la investigación sobre estudiantes de primera generación en Latinoamérica",
     "autor": "A. Flanagan-Bórquez y otros · Revista Mexicana de Investigación Educativa",
-    "anio": "",
+    "anio": "2023",
     "idioma": "es",
     "url": "https://www.redalyc.org/journal/140/14075366002/14075366002.pdf",
     "es": "Revisión de 19 artículos latinoamericanos publicados entre 2002 y 2020 sobre quienes son la primera generación de su familia en la universidad.",
-    "en": "Review of 19 Latin American articles published between 2002 and 2020 on students who are the first in their family at university."
+    "en": "Review of 19 Latin American articles published between 2002 and 2020 on students who are the first in their family at university.",
+    "pais": "CL",
+    "estudia": [
+     "LAC"
+    ]
    },
    {
     "grupo": "primera",
-    "titulo": "Procesos de inclusión de estudiantes indígenas de primera generación universitaria",
-    "autor": "F. Segovia González y A. Flanagan-Bórquez",
-    "anio": "",
+    "titulo": "Desafíos de ser un estudiante indígena de primera generación en la universidad chilena de hoy",
+    "autor": "F. Segovia González y A. Flanagan-Bórquez · Revista Mexicana de Investigación Educativa",
+    "anio": "2019",
     "idioma": "es",
     "url": "https://dialnet.unirioja.es/descarga/articulo/7268792.pdf",
     "es": "Estudio cualitativo con estudiantes mapuche de primera generación en universidades chilenas: dos desventajas que se suman.",
-    "en": "Qualitative study of first-generation Mapuche students at Chilean universities: two disadvantages that add up."
+    "en": "Qualitative study of first-generation Mapuche students at Chilean universities: two disadvantages that add up.",
+    "pais": "CL",
+    "estudia": [
+     "CL"
+    ]
    },
    {
     "grupo": "ingresos",
@@ -442,7 +450,7 @@ window.SERVICIOS={
     "autor": "D. Mato (coord.) · UNESCO IESALC",
     "anio": "2012",
     "idioma": "es",
-    "url": "https://webarchive.unesco.org/web/20170619121544/http:/www.iesalc.unesco.org.ve/dmdocuments/diversidad_libro4.pdf",
+    "url": "https://repositorio.flacsoandes.edu.ec/items/14cc8027-67c4-4179-a020-efa19a1c3bd4",
     "es": "Normas, políticas públicas y prácticas institucionales en varios países de la región para el acceso, la permanencia y la graduación de estudiantes indígenas y afrodescendientes.",
     "en": "Laws, public policies and institutional practices in several countries for the access, retention and graduation of Indigenous and Afro-descendant students."
    },
@@ -452,7 +460,7 @@ window.SERVICIOS={
     "autor": "D. Mato (coord.) · UNESCO IESALC",
     "anio": "2009",
     "idioma": "es",
-    "url": "https://webarchive.unesco.org/web/20170620144420/http:/www.iesalc.unesco.org.ve/dmdocuments/biblioteca/publicaciones2009/institucionesinterculturales.pdf",
+    "url": "https://centroderecursos.cultura.pe/es/registrobibliografico/instituciones-interculturales-de-educaci%C3%B3n-superior-en-am%C3%A9rica-latina-procesos",
     "es": "Experiencias de instituciones creadas para responder a las demandas de pueblos indígenas y comunidades afrodescendientes.",
     "en": "Experiences of institutions created to meet the demands of Indigenous peoples and Afro-descendant communities."
    },
@@ -478,9 +486,9 @@ window.SERVICIOS={
    },
    {
     "grupo": "migrantes",
-    "titulo": "Educación para personas jóvenes y adultas migrantes y refugiadas en América Latina y el Caribe",
-    "autor": "CLADE y UNESCO OREALC Santiago",
-    "anio": "2021",
+    "titulo": "Educación para personas jóvenes y adultas migrantes y refugiadas en América Latina. Contexto, experiencias y situación en el marco de la pandemia",
+    "autor": "UNESCO, con la colaboración de CLADE",
+    "anio": "2022",
     "idioma": "es",
     "url": "https://redclade.org/wp-content/uploads/migrante-v5.pdf",
     "es": "Marcos jurídicos y experiencias de políticas sobre el derecho a la educación de personas jóvenes y adultas migrantes y refugiadas.",
@@ -488,23 +496,27 @@ window.SERVICIOS={
    },
    {
     "grupo": "genero",
-    "titulo": "Las mujeres en la educación superior: ¿la ventaja femenina ha puesto fin a las desigualdades de género?",
+    "titulo": "Mujeres en la educación superior: ¿la ventaja femenina ha puesto fin a las desigualdades de género?",
     "autor": "UNESCO IESALC",
     "anio": "2021",
     "idioma": "es",
-    "url": "https://www.redem.org/?p=38271",
+    "url": "https://www.iesalc.unesco.org/wp-content/uploads/2021/03/Las-mujeres-en-la-educacio%CC%81n-superior_12-03-21.pdf",
     "es": "Las mujeres son mayoría entre el estudiantado, pero en 2020 solo el 18 % de las universidades públicas de América Latina tenía una rectora.",
     "en": "Women are the majority of students, but in 2020 only 18% of public universities in Latin America had a woman rector."
    },
    {
     "grupo": "genero",
-    "titulo": "La brecha de género en el sector STEM en América Latina: una propuesta europea (proyecto W-STEM)",
-    "autor": "Universidad de Salamanca · CINAIC",
+    "titulo": "La brecha de género en el sector STEM en América Latina: una propuesta europea",
+    "autor": "A. García-Holgado, A. Camacho Díaz y F. J. García-Peñalvo · CINAIC 2019",
     "anio": "2019",
     "idioma": "es",
-    "url": "https://gredos.usal.es/handle/10366/140537",
+    "url": "https://zenodo.org/records/3490579",
     "es": "Proyecto europeo con universidades latinoamericanas para atraer, acompañar y orientar a mujeres en carreras de ciencia y tecnología.",
-    "en": "European project with Latin American universities to attract, support and guide women in science and technology degrees."
+    "en": "European project with Latin American universities to attract, support and guide women in science and technology degrees.",
+    "pais": "ES",
+    "estudia": [
+     "LAC"
+    ]
    }
   ],
   "apoyos": {
