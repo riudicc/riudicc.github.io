@@ -633,7 +633,8 @@ footer .foot-credit a{font-weight:600}
 .mx-list li:not(.on) b{color:var(--muted);font-weight:600}
 .mx-act{display:flex;align-items:center;gap:12px;flex-shrink:0}
 .mx-here{font-size:.88rem;font-weight:600;text-decoration:none}
-.mx-act .btn{padding:6px 12px;font-size:.88rem}
+.mx-act .btn{padding:6px 12px;font-size:.88rem;max-width:260px;white-space:normal;text-align:left;line-height:1.3}
+@media (max-width:520px){.mx-act .btn{max-width:165px}}
 .pubs{display:grid;gap:12px}
 .pub{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;display:grid;gap:6px}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
@@ -1838,7 +1839,7 @@ if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; 
 <script src="data/interfaz.js?v=20261224e"></script>
 <script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
-<script src="data/comunidad.js?v=20261224b"></script>
+<script src="data/comunidad.js?v=20261224c"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
 <script src="data/mundo.js?v=20261224b"></script>
 <script src="data/estudios.js?v=20261224e"></script>
@@ -2617,7 +2618,7 @@ var pintarContacto = function(){
   $("#mxList").innerHTML = instituciones.filter(function(i){ return i.tipo === "universidad"; }).map(function(i){
     var x = tx(i), mo = microObs(i.slug);
     return '<li' + (mo ? ' class="on"' : '') + '><span class="mx-name"><b>' + esc(x.shortName || x.name) + '</b><span class="small muted">' + esc(x.name) + ' · ' + esc(nombrePais(i.paisCode, i.pais)) + '</span></span>' +
-      (mo ? '<span class="mx-act">' + '<a class="btn ' + (mo.rel ? "ghost" : "primary") + '" href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(microRotulo(mo)) + ' ↗</a>' + (mo.obras ? ' <span class="small muted">' + esc(t("mx_wip")) + '</span>' : '') + '</span>'
+      (mo ? '<span class="mx-act">' + '<a class="btn ' + (mo.rel ? "ghost" : "primary") + '" href="' + esc(mo.url) + '" target="_blank" rel="noopener">' + esc(microRotulo(mo)) + '&nbsp;↗</a>' + (mo.obras ? ' <span class="small muted">' + esc(t("mx_wip")) + '</span>' : '') + '</span>'
           : '<span class="small muted">' + esc(t("mx_soon")) + '</span>') + '</li>';
   }).join("");
 };
