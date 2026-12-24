@@ -152,7 +152,7 @@ window.MOVILIDAD_RED={
     "it": "86 mobilità registrate: 73 in uscita e 13 in entrata. Dati provvisori",
     "fr": "86 mobilités enregistrées : 73 sortantes et 13 entrantes. Données provisoires"
    },
-   "fuente": "Observatorio de movilidad de la UASD (más información)",
+   "fuente": "Micro-observatorio de movilidad de la UASD (más información)",
    "url": "https://riudicc-uasd.pages.dev/#observatorio",
    "fecha_fuente": "2026-11-07",
    "nota": {
