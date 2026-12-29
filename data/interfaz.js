@@ -216,13 +216,13 @@ window.INTERFAZ={
     "pv_draft": "Borrador pendiente de revisión por la coordinación de la red.",
     "pv_body": [
       "Este sitio no usa cookies. Para saber cuántas personas lo visitan usa GoatCounter, un contador de visitas sin cookies que no guarda direcciones IP ni datos personales y no sigue a nadie entre sitios: solo registra cifras agregadas, como las páginas vistas, el país aproximado, el tipo de navegador y la página desde la que se llega.",
-      "Tu navegador guarda solo dos preferencias en tu propio equipo: el idioma y la apariencia. No se envían a ningún lado y puedes borrarlas limpiando los datos del sitio en tu navegador.",
+      "Tu navegador guarda solo tres preferencias en tu propio equipo: el idioma, la apariencia y la velocidad de la lectura en voz alta. No se envían a ningún lado y puedes borrarlas limpiando los datos del sitio en tu navegador. La lectura en voz alta usa las voces de tu navegador o de tu sistema; algunas de esas voces funcionan en línea y procesan el texto en los servidores de quien hizo el navegador.",
       "Las tipografías están alojadas en el propio sitio: no se cargan desde Google ni desde ningún otro servicio externo.",
       "Los formularios de contacto y de testimonios no envían nada por sí mismos: preparan un mensaje que tú mandas desde tu propio correo, si quieres. La foto de un testimonio se queda en tu equipo hasta que la adjuntas. Lo que envíes lo recibe la coordinación de la red, que lo usa solo para responderte, revisar y publicar tu propuesta.",
       "Un testimonio se publica con tu nombre, tu universidad, tu carrera y, si la enviaste, tu foto, solo si marcaste la autorización. Puedes pedir en cualquier momento que se corrija o se retire.",
       "En Contacto solo aparecen datos profesionales: nombre, cargo e institución. Los correos personales se publican únicamente con permiso de cada persona. Cualquiera puede pedir que sus datos se corrijan o se retiren.",
       "El observatorio muestra solo cifras agregadas de movilidad, nunca nombres ni datos que permitan identificar a una persona.",
-      "Los enlaces a otros sitios (convocatorias, universidades, redes sociales) llevan a páginas con sus propias políticas de privacidad."
+      "El sitio se aloja en GitHub Pages, que, como cualquier servidor web, registra datos técnicos básicos de conexión por seguridad.", "Los enlaces a otros sitios (convocatorias, universidades, redes sociales) llevan a páginas con sus propias políticas de privacidad."
     ],
     "nf_title": "Esta página no existe",
     "nf_p": "Puede que el enlace esté mal escrito o que la página se haya movido.",
@@ -889,13 +889,13 @@ window.INTERFAZ={
     "pv_draft": "Draft pending review by the network's coordination team.",
     "pv_body": [
       "This site uses no cookies. To know how many people visit it, it uses GoatCounter, a cookie-free visit counter that stores no IP addresses or personal data and does not track anyone across sites: it only records aggregated figures such as page views, approximate country, browser type and referring page.",
-      "Your browser stores only two preferences on your own device: language and appearance. They are not sent anywhere and you can delete them by clearing the site data in your browser.",
+      "Your browser stores only three preferences on your own device: language, appearance and read-aloud speed. They are not sent anywhere and you can delete them by clearing the site data in your browser. Read-aloud uses your browser's or system's voices; some of those voices work online and process the text on the browser maker's servers.",
       "Fonts are hosted on the site itself: they are not loaded from Google or any other external service.",
       "The contact and testimonial forms send nothing by themselves: they prepare a message that you send from your own email, if you wish. A testimonial photo stays on your device until you attach it. What you send is received by the network's coordination team, which uses it only to reply, review and publish your proposal.",
       "A testimonial is published with your name, university, degree programme and, if you sent one, your photo, only if you ticked the authorisation. You may ask at any time for it to be corrected or removed.",
       "The Contact page shows only professional details: name, position and institution. Personal email addresses are published only with each person's permission. Anyone may ask for their details to be corrected or removed.",
       "The observatory shows only aggregated mobility figures, never names or data that could identify a person.",
-      "Links to other sites (calls, universities, social media) lead to pages with their own privacy policies."
+      "The site is hosted on GitHub Pages, which, like any web server, logs basic technical connection data for security.", "Links to other sites (calls, universities, social media) lead to pages with their own privacy policies."
     ],
     "nf_title": "This page does not exist",
     "nf_p": "The link may be mistyped, or the page may have moved.",
@@ -1562,13 +1562,13 @@ window.INTERFAZ={
     "pv_draft": "Bozza in attesa di revisione da parte del coordinamento della rete.",
     "pv_body": [
       "Questo sito non usa cookie. Per sapere quante persone lo visitano usa GoatCounter, un contatore di visite senza cookie che non conserva indirizzi IP né dati personali e non segue nessuno tra siti diversi: registra solo dati aggregati, come pagine viste, paese approssimativo, tipo di browser e pagina di provenienza.",
-      "Il tuo browser salva solo due preferenze sul tuo dispositivo: lingua e aspetto. Non vengono inviate da nessuna parte e puoi cancellarle eliminando i dati del sito dal browser.",
+      "Il tuo browser salva solo tre preferenze sul tuo dispositivo: lingua, aspetto e velocità della lettura ad alta voce. Non vengono inviate da nessuna parte e puoi cancellarle eliminando i dati del sito dal browser. La lettura ad alta voce usa le voci del tuo browser o del tuo sistema; alcune di queste voci funzionano online ed elaborano il testo sui server di chi ha creato il browser.",
       "I caratteri tipografici sono ospitati sul sito stesso: non vengono caricati da Google né da altri servizi esterni.",
       "I moduli di contatto e delle testimonianze non inviano nulla da soli: preparano un messaggio che invii dalla tua email, se lo desideri. La foto di una testimonianza resta sul tuo dispositivo finché non la alleghi. Ciò che invii lo riceve il coordinamento della rete, che lo usa solo per risponderti, rivedere e pubblicare la tua proposta.",
       "Una testimonianza viene pubblicata con il tuo nome, la tua università, il tuo corso di studi e, se l'hai inviata, la tua foto, solo se hai spuntato l'autorizzazione. Puoi chiedere in qualsiasi momento che venga corretta o rimossa.",
       "Nella pagina Contatti compaiono solo dati professionali: nome, ruolo e istituzione. Gli indirizzi email personali sono pubblicati solo con il permesso di ciascuna persona. Chiunque può chiedere che i propri dati vengano corretti o rimossi.",
       "L'osservatorio mostra solo cifre aggregate sulla mobilità, mai nomi o dati che permettano di identificare una persona.",
-      "I link ad altri siti (bandi, università, social network) portano a pagine con proprie politiche sulla privacy."
+      "Il sito è ospitato su GitHub Pages che, come qualsiasi server web, registra dati tecnici di base sulle connessioni per motivi di sicurezza.", "I link ad altri siti (bandi, università, social network) portano a pagine con proprie politiche sulla privacy."
     ],
     "nf_title": "Questa pagina non esiste",
     "nf_p": "Il link potrebbe essere scritto male o la pagina potrebbe essere stata spostata.",
@@ -2235,13 +2235,13 @@ window.INTERFAZ={
     "pv_draft": "Version provisoire en attente de relecture par la coordination du réseau.",
     "pv_body": [
       "Ce site n'utilise pas de cookies. Pour savoir combien de personnes le visitent, il utilise GoatCounter, un compteur de visites sans cookies qui ne conserve ni adresses IP ni données personnelles et ne suit personne d'un site à l'autre : il n'enregistre que des chiffres agrégés, comme les pages vues, le pays approximatif, le type de navigateur et la page de provenance.",
-      "Votre navigateur conserve seulement deux préférences sur votre appareil : la langue et l'apparence. Elles ne sont envoyées nulle part et vous pouvez les effacer en supprimant les données du site dans votre navigateur.",
+      "Votre navigateur conserve seulement trois préférences sur votre appareil : la langue, l'apparence et la vitesse de lecture à voix haute. Elles ne sont envoyées nulle part et vous pouvez les effacer en supprimant les données du site dans votre navigateur. La lecture à voix haute utilise les voix de votre navigateur ou de votre système ; certaines fonctionnent en ligne et traitent le texte sur les serveurs de l'éditeur du navigateur.",
       "Les polices sont hébergées sur le site lui-même : elles ne sont pas chargées depuis Google ni depuis un autre service externe.",
       "Les formulaires de contact et de témoignage n'envoient rien par eux-mêmes : ils préparent un message que vous envoyez depuis votre propre messagerie, si vous le souhaitez. La photo d'un témoignage reste sur votre appareil jusqu'à ce que vous la joigniez. Ce que vous envoyez est reçu par la coordination du réseau, qui l'utilise uniquement pour vous répondre, examiner et publier votre proposition.",
       "Un témoignage est publié avec votre nom, votre université, votre filière et, si vous l'avez envoyée, votre photo, uniquement si vous avez coché l'autorisation. Vous pouvez demander à tout moment sa correction ou son retrait.",
       "La page Contact n'affiche que des données professionnelles : nom, fonction et institution. Les adresses personnelles ne sont publiées qu'avec l'accord de chaque personne. Chacun peut demander la correction ou le retrait de ses données.",
       "L'observatoire n'affiche que des chiffres agrégés de mobilité, jamais de noms ni de données permettant d'identifier une personne.",
-      "Les liens vers d'autres sites (appels, universités, réseaux sociaux) mènent à des pages ayant leurs propres politiques de confidentialité."
+      "Le site est hébergé sur GitHub Pages qui, comme tout serveur web, enregistre des données techniques de connexion de base pour des raisons de sécurité.", "Les liens vers d'autres sites (appels, universités, réseaux sociaux) mènent à des pages ayant leurs propres politiques de confidentialité."
     ],
     "nf_title": "Cette page n'existe pas",
     "nf_p": "Le lien est peut-être mal écrit, ou la page a été déplacée.",
