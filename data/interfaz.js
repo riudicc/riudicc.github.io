@@ -213,7 +213,6 @@ window.INTERFAZ={
     "ct_people": "Personas de contacto",
     "pv_kicker": "Aviso legal",
     "pv_title": "Privacidad",
-    "pv_draft": "Borrador pendiente de revisión por la coordinación de la red.",
     "pv_body": [
       "Este sitio no usa cookies. Para saber cuántas personas lo visitan usa GoatCounter, un contador de visitas sin cookies que no guarda direcciones IP ni datos personales y no sigue a nadie entre sitios: solo registra cifras agregadas, como las páginas vistas, el país aproximado, el tipo de navegador y la página desde la que se llega.",
       "Tu navegador guarda solo tres preferencias en tu propio equipo: el idioma, la apariencia y la velocidad de la lectura en voz alta. No se envían a ningún lado y puedes borrarlas limpiando los datos del sitio en tu navegador. La lectura en voz alta usa las voces de tu navegador o de tu sistema; algunas de esas voces funcionan en línea y procesan el texto en los servidores de quien hizo el navegador.",
@@ -886,7 +885,6 @@ window.INTERFAZ={
     "ct_people": "Contact people",
     "pv_kicker": "Legal notice",
     "pv_title": "Privacy",
-    "pv_draft": "Draft pending review by the network's coordination team.",
     "pv_body": [
       "This site uses no cookies. To know how many people visit it, it uses GoatCounter, a cookie-free visit counter that stores no IP addresses or personal data and does not track anyone across sites: it only records aggregated figures such as page views, approximate country, browser type and referring page.",
       "Your browser stores only three preferences on your own device: language, appearance and read-aloud speed. They are not sent anywhere and you can delete them by clearing the site data in your browser. Read-aloud uses your browser's or system's voices; some of those voices work online and process the text on the browser maker's servers.",
@@ -1559,7 +1557,6 @@ window.INTERFAZ={
     "ct_people": "Persone di contatto",
     "pv_kicker": "Note legali",
     "pv_title": "Privacy",
-    "pv_draft": "Bozza in attesa di revisione da parte del coordinamento della rete.",
     "pv_body": [
       "Questo sito non usa cookie. Per sapere quante persone lo visitano usa GoatCounter, un contatore di visite senza cookie che non conserva indirizzi IP né dati personali e non segue nessuno tra siti diversi: registra solo dati aggregati, come pagine viste, paese approssimativo, tipo di browser e pagina di provenienza.",
       "Il tuo browser salva solo tre preferenze sul tuo dispositivo: lingua, aspetto e velocità della lettura ad alta voce. Non vengono inviate da nessuna parte e puoi cancellarle eliminando i dati del sito dal browser. La lettura ad alta voce usa le voci del tuo browser o del tuo sistema; alcune di queste voci funzionano online ed elaborano il testo sui server di chi ha creato il browser.",
@@ -2232,7 +2229,6 @@ window.INTERFAZ={
     "ct_people": "Personnes de contact",
     "pv_kicker": "Mentions légales",
     "pv_title": "Confidentialité",
-    "pv_draft": "Version provisoire en attente de relecture par la coordination du réseau.",
     "pv_body": [
       "Ce site n'utilise pas de cookies. Pour savoir combien de personnes le visitent, il utilise GoatCounter, un compteur de visites sans cookies qui ne conserve ni adresses IP ni données personnelles et ne suit personne d'un site à l'autre : il n'enregistre que des chiffres agrégés, comme les pages vues, le pays approximatif, le type de navigateur et la page de provenance.",
       "Votre navigateur conserve seulement trois préférences sur votre appareil : la langue, l'apparence et la vitesse de lecture à voix haute. Elles ne sont envoyées nulle part et vous pouvez les effacer en supprimant les données du site dans votre navigateur. La lecture à voix haute utilise les voix de votre navigateur ou de votre système ; certaines fonctionnent en ligne et traitent le texte sur les serveurs de l'éditeur du navigateur.",
