@@ -672,7 +672,9 @@ window.INTERFAZ={
     "lec_none": "Este dispositivo no tiene una voz disponible para leer en este idioma. Prueba con otro navegador o instala una voz en los ajustes del teléfono.",
     "news_official": "Nota oficial",
     "news_official_read": "Leer la nota en {sitio}",
-    "news_press": "También en la prensa"
+    "news_press": "También en la prensa",
+    "nav_formacion": "Formación",
+    "nav_formacion_title": "Cursos gratuitos de la red en el portal RIUDICC-UASD (se abre en otra pestaña)"
   },
   "en": {
     "lang_name": "English",
@@ -1342,7 +1344,9 @@ window.INTERFAZ={
     "lec_none": "This device has no voice available to read in this language. Try another browser or install a voice in your phone settings.",
     "news_official": "Official release",
     "news_official_read": "Read it on {sitio}",
-    "news_press": "Also in the press"
+    "news_press": "Also in the press",
+    "nav_formacion": "Training",
+    "nav_formacion_title": "Free courses from the network on the RIUDICC-UASD portal (opens in a new tab)"
   },
   "it": {
     "lang_name": "Italiano",
@@ -2012,7 +2016,9 @@ window.INTERFAZ={
     "lec_none": "Questo dispositivo non ha una voce disponibile per leggere in questa lingua. Prova un altro browser o installa una voce nelle impostazioni del telefono.",
     "news_official": "Comunicato ufficiale",
     "news_official_read": "Leggi la notizia su {sitio}",
-    "news_press": "Anche sulla stampa"
+    "news_press": "Anche sulla stampa",
+    "nav_formacion": "Formazione",
+    "nav_formacion_title": "Corsi gratuiti della rete sul portale RIUDICC-UASD (si apre in una nuova scheda)"
   },
   "fr": {
     "lang_name": "Français",
@@ -2682,6 +2688,8 @@ window.INTERFAZ={
     "lec_none": "Cet appareil n’a pas de voix disponible pour lire dans cette langue. Essayez un autre navigateur ou installez une voix dans les réglages du téléphone.",
     "news_official": "Communiqué officiel",
     "news_official_read": "Lire l'article sur {sitio}",
-    "news_press": "Également dans la presse"
+    "news_press": "Également dans la presse",
+    "nav_formacion": "Formation",
+    "nav_formacion_title": "Cours gratuits du réseau sur le portail RIUDICC-UASD (s'ouvre dans un nouvel onglet)"
   }
 };

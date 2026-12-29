@@ -1227,6 +1227,7 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
         </div>
       </div>
       <a class="top-link" href="#noticias" data-i18n="nav_noticias"></a>
+      <a class="top-link" href="https://riudicc-uasd.pages.dev/formacion/" target="_blank" rel="noopener" data-i18n-title="nav_formacion_title"><span data-i18n="nav_formacion"></span> <span aria-hidden="true">↗</span></a>
       <a class="top-link nav-cta" href="#convocatorias"><span data-i18n="nav_convocatorias"></span><b class="cta-n" id="ctaN" aria-hidden="true"></b></a>
     </nav>
     <div class="utils">
@@ -1800,7 +1801,7 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261224h"></script>
+<script src="data/interfaz.js?v=20261229a"></script>
 <script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
 <script src="data/comunidad.js?v=20261224c"></script>
@@ -1930,6 +1931,7 @@ var pintarEstaticos = function(){
   $$("[data-i18n-html]").forEach(function(el){ el.innerHTML = t(el.getAttribute("data-i18n-html")); });
   $$("[data-i18n-ph]").forEach(function(el){ el.setAttribute("placeholder", t(el.getAttribute("data-i18n-ph"))); });
   $$("[data-i18n-aria]").forEach(function(el){ el.setAttribute("aria-label", t(el.getAttribute("data-i18n-aria"))); });
+  $$("[data-i18n-title]").forEach(function(el){ el.setAttribute("title", t(el.getAttribute("data-i18n-title"))); });
   $("#mainNav").setAttribute("aria-label", t("menu"));
   $("#newsFilters").setAttribute("aria-label", t("filter_country"));
   $("#footerText").innerHTML = t("footer_text", {mail: esc(C.correo_red || "")});
