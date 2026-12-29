@@ -7,11 +7,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icono-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<title>RIUDICC Comunidad</title>
-<meta name="description" content="Espacio comunitario de la Red Internacional de Universidades para el Desarrollo Inclusivo y el Intercambio Científico y Cultural (RIUDICC), cofinanciada por la Unión Europea.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Source+Sans+3:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<title>RIUDICC Comunidad: red universitaria inclusiva · Erasmus+</title>
+<meta name="description" content="Comunidad de RIUDICC: red de universidades para el desarrollo inclusivo y el intercambio científico y cultural, cofinanciada por la Unión Europea.">
+<link rel="preload" href="fuentes/source-sans-3.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="fuentes/fuentes.css">
 <style>
 /* Plan: el azul violáceo del logo de RIUDICC como tinta y sus cuatro colores (lima, turquesa,
    coral, amarillo) para marcar países y tipos; el azul del cielo de la portada para enlaces. Cabecera fija, vistas por ancla (#inicio, #noticias…),
@@ -1801,7 +1800,7 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261229a"></script>
+<script src="data/interfaz.js?v=20261229b"></script>
 <script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
 <script src="data/comunidad.js?v=20261224c"></script>
@@ -3261,7 +3260,7 @@ function mostrar(sinScroll){
   if (ancla && $("#" + ancla)) setTimeout(function(){ $("#" + ancla).scrollIntoView(); }, 0);
   else if (sinScroll !== true) window.scrollTo(0, 0);
   if (!titulo && TITULOS[vista]) titulo = t(TITULOS[vista]);
-  document.title = (titulo ? titulo + " · " : "") + t("site_name");
+  document.title = titulo ? titulo + " · " + t("site_name") : t("site_title_home");
 }
 $("#menuBtn").addEventListener("click", function(){ var o = $("#mainNav").classList.toggle("open"); this.setAttribute("aria-expanded", o ? "true" : "false"); });
 window.addEventListener("hashchange", mostrar);
