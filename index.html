@@ -459,6 +459,8 @@ a.tm-link:hover h3{color:var(--sky)}
 .tmd-wrap{max-width:1040px}
 .tmd{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:36px;align-items:start}
 .tmd-foto{position:sticky;top:90px}.tmd-foto img{width:100%;display:block}
+/* Fotos de testimonios: cedidas solo para publicarse aquí; sin menú «Guardar imagen», sin arrastrar ni mantener pulsado */
+.tm-foto img,.tmd-foto img{pointer-events:none;-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .tmd-txt{display:grid;gap:10px;justify-items:start}
 .tmd-txt .content{display:block;font-size:1.06rem;line-height:1.65}.tmd-txt .content p{margin:0 0 14px}
 .tmd-mov{margin:2px 0 8px;padding:6px 10px;background:var(--neutral)}
@@ -1800,7 +1802,7 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261229b"></script>
+<script src="data/interfaz.js?v=20261229c"></script>
 <script src="data/contenido.js?v=20261222b"></script>
 <script src="data/ofertas.js?v=20261221"></script>
 <script src="data/comunidad.js?v=20261224c"></script>
@@ -2383,7 +2385,7 @@ var pintarTestimonio = function(x){
   var i = instituciones.filter(function(y){ return y.slug === x.institucion || tx(y).shortName === x.institucion; })[0], ix = i ? tx(i) : null;
   var lg = x.idioma && x.idioma !== lang ? ' lang="' + esc(x.idioma) + '"' : '';
   $("#tmDetalle").innerHTML = '<a class="back" href="#testimonios">' + esc(t("t_back")) + '</a>' +
-    '<div class="tmd">' + (x.foto ? '<div class="tmd-foto"><img src="' + esc(x.foto) + '" alt="' + esc(x.foto_alt || x.nombre) + '"></div>' : '') +
+    '<div class="tmd">' + (x.foto ? '<div class="tmd-foto"><img src="' + esc(x.foto) + '" alt="' + esc(x.foto_alt || x.nombre) + '" draggable="false"></div>' : '') +
     '<div class="tmd-txt"><div class="tm-meta">' + esc([i ? nombrePais(i.paisCode, i.pais) : x.pais, ix ? ix.name : x.institucion].filter(Boolean).join(" · ")) + '</div>' +
     '<h1>' + esc(x.nombre) + '</h1>' + ((x.carrera || x.rol) ? '<div class="muted">' + esc(x.carrera || x.rol) + '</div>' : '') +
     (x.movilidad ? '<p class="small tmd-mov">' + esc(x.movilidad) + '</p>' : '') +
@@ -2410,7 +2412,7 @@ var pintarTestimonios = function(){
     var largo = (x.parrafos && x.parrafos.length) || (x.completo && x.completo.length) || x.consejo;
     var abre = largo ? '<a class="tm tm-link" href="#' + tmId(x) + '"' : '<article class="tm"', cierra = largo ? '</a>' : '</article>';
     return abre + (x.idioma && x.idioma !== lang ? ' lang="' + esc(x.idioma) + '"' : '') + '><div class="tm-foto' + (x.foto && x.foto_vertical ? ' vert' : '') + '">' +
-      (x.foto ? '<img src="' + esc(x.foto) + '" alt="' + esc(x.foto_alt || x.nombre) + '" loading="lazy"' + (x.foto_posicion ? ' style="object-position:' + esc(x.foto_posicion) + '"' : '') + '>' : ilustracion((x.nombre || "") + sigla + k)) +
+      (x.foto ? '<img src="' + esc(x.foto) + '" alt="' + esc(x.foto_alt || x.nombre) + '" loading="lazy" draggable="false"' + (x.foto_posicion ? ' style="object-position:' + esc(x.foto_posicion) + '"' : '') + '>' : ilustracion((x.nombre || "") + sigla + k)) +
       (x.ejemplo ? '<span class="tm-tag">' + esc(t("t_sample_tag")) + '</span>' : '') + '</div>' +
       '<div class="tm-meta">' + esc([i ? nombrePais(i.paisCode, i.pais) : x.pais, sigla].filter(Boolean).join(" · ")) + '</div>' +
       '<h3>' + esc(x.nombre) + '</h3>' + ((x.carrera || x.rol) ? '<div class="small muted">' + esc(x.carrera || x.rol) + '</div>' : '') +
