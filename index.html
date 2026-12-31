@@ -1189,6 +1189,12 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
 .mob-card img{width:170px;height:auto;display:block;border:1px solid rgba(0,0,0,.15)}
 .mob-body{flex:1 1 220px;display:grid;gap:8px}
 .mob-langs{display:flex;flex-wrap:wrap;gap:8px}
+/* ancho del texto en pantallas anchas */
+@media (min-width:900px){
+.view .prose,.view .lead,.view .wrap p{max-width:92ch}
+.view .prose:has(> p + p):not(:has(> :not(p))){max-width:none;grid-template-columns:1fr 1fr;column-gap:48px;align-items:start}
+.view .article{margin-inline:auto;width:100%}
+}
 </style>
 </head>
 <body>
