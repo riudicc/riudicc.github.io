@@ -728,6 +728,94 @@ window.RIUDICC={
  ],
  "noticias": [
   {
+   "slug": "mobilitas-boletin-de-la-red",
+   "fecha": "2026-12-30",
+   "pais": "Red RIUDICC",
+   "paisCode": "",
+   "ciudad": "",
+   "tags": [
+    "mobilitas",
+    "boletín",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/mobilitas-boletin-2026.jpg",
+     "alt": "Portadas de los dos primeros números del boletín Mobilitas."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [],
+   "textos": {
+    "es": {
+     "title": "Nace Mobilitas, el boletín de la Red RIUDICC",
+     "contentDescription": "La red cuenta con un órgano de difusión para compartir periódicamente sus avances. Sus dos primeros números ya se pueden descargar.",
+     "content": "<p>La Red RIUDICC presenta Mobilitas, su órgano de difusión. El nombre viene del latín y significa movilidad o capacidad de moverse.</p><p>El primer número, una edición especial de cierre, reúne el trabajo realizado en 2025 y 2026. El segundo presenta las actualizaciones del portal.</p><p>La intención es dar a conocer periódicamente las novedades de la comunidad y mantener a la red conectada, activa y al día después del proyecto.</p><p><a href=\"#mobilitas\">Leer y descargar los números en cuatro idiomas</a>.</p>"
+    },
+    "en": {
+     "title": "Mobilitas, the bulletin of the RIUDICC Network, is launched",
+     "contentDescription": "The network now has a bulletin to share its progress periodically. The first two issues can already be downloaded.",
+     "content": "<p>The RIUDICC Network presents Mobilitas, its bulletin. The name comes from Latin and means mobility or the ability to move.</p><p>The first issue, a special closing edition, brings together the work done in 2025 and 2026. The second presents the updates to the portal.</p><p>The aim is to report periodically on the community’s news and keep the network connected, active and up to date after the project.</p><p><a href=\"#mobilitas\">Read and download the issues in four languages</a>.</p>"
+    },
+    "it": {
+     "title": "Nasce Mobilitas, il bollettino della Rete RIUDICC",
+     "contentDescription": "La rete dispone di un bollettino per condividere periodicamente i suoi progressi. I primi due numeri sono già scaricabili.",
+     "content": "<p>La Rete RIUDICC presenta Mobilitas, il suo organo di diffusione. Il nome viene dal latino e significa mobilità o capacità di muoversi.</p><p>Il primo numero, un’edizione speciale di chiusura, raccoglie il lavoro svolto nel 2025 e nel 2026. Il secondo presenta gli aggiornamenti del portale.</p><p>L’intenzione è far conoscere periodicamente le novità della comunità e mantenere la rete connessa, attiva e aggiornata dopo il progetto.</p><p><a href=\"#mobilitas\">Leggere e scaricare i numeri in quattro lingue</a>.</p>"
+    },
+    "fr": {
+     "title": "Naissance de Mobilitas, le bulletin du réseau RIUDICC",
+     "contentDescription": "Le réseau dispose d’un bulletin pour partager périodiquement ses avancées. Les deux premiers numéros peuvent déjà être téléchargés.",
+     "content": "<p>Le réseau RIUDICC présente Mobilitas, son bulletin. Son nom vient du latin et signifie mobilité ou capacité de se mouvoir.</p><p>Le premier numéro, une édition spéciale de clôture, réunit le travail accompli en 2025 et 2026. Le second présente les mises à jour du portail.</p><p>L’objectif est de faire connaître périodiquement les nouvelles de la communauté et de garder le réseau connecté, actif et à jour après le projet.</p><p><a href=\"#mobilitas\">Lire et télécharger les numéros en quatre langues</a>.</p>"
+    }
+   }
+  },
+  {
+   "slug": "curso-como-participar-en-proyectos-erasmus-cbhe",
+   "fecha": "2026-12-30",
+   "pais": "República Dominicana",
+   "paisCode": "DO",
+   "ciudad": "Santo Domingo",
+   "tags": [
+    "formación",
+    "erasmus+",
+    "cbhe",
+    "uasd",
+    "riudicc"
+   ],
+   "imagenes": [
+    {
+     "url": "img/noticias/curso-erasmus-cbhe-2026.jpg",
+     "alt": "Página inicial del curso «Cómo participar en proyectos Erasmus+ CBHE»."
+    }
+   ],
+   "enlaces": [],
+   "instituciones": [
+    "universidad_autonoma_santo_domingo"
+   ],
+   "textos": {
+    "es": {
+     "title": "Un curso abierto prepara para participar en proyectos Erasmus+ CBHE",
+     "contentDescription": "Cinco módulos, unas tres horas, gratis y sin registro. El curso ya está disponible y se pondrá en circulación en enero de 2027.",
+     "content": "<p>La Red RIUDICC pone a disposición de su comunidad el curso «Cómo participar en proyectos Erasmus+ CBHE». Ya se puede acceder a él y su puesta en circulación está prevista para enero de 2027.</p><h3>Objetivo</h3><p>Preparar a las personas interesadas en acceder a fondos CBHE: identificar oportunidades, buscar socios, preparar a la universidad y elaborar una primera nota conceptual.</p><h3>Los cinco módulos</h3><ul><li>Comprender CBHE e identificar oportunidades (20 min)</li><li>Identificar socios y construir un consorcio (25 min)</li><li>Preparar la universidad para participar (30 min)</li><li>Estructurar una propuesta CBHE (35 min)</li><li>Elaborar la primera nota conceptual (60 min)</li></ul><p>Lo desarrolló Suany Rosario, docente investigadora de la Universidad Autónoma de Santo Domingo (UASD). Se entra desde «Formación», en la barra superior del portal.</p><p>La intención es seguir ofreciendo capacitaciones.</p><p><a href=\"https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/\">Entrar al curso</a>.</p>"
+    },
+    "en": {
+     "title": "An open course prepares participants for Erasmus+ CBHE projects",
+     "contentDescription": "Five modules, about three hours, free and with no registration. The course is already available and will be launched in January 2027.",
+     "content": "<p>The RIUDICC Network offers its community the course “How to take part in Erasmus+ CBHE projects”. It can already be accessed, and its launch is planned for January 2027.</p><h3>Aim</h3><p>To prepare people who want to access CBHE funding: identifying opportunities, finding partners, preparing the university and writing a first concept note.</p><h3>The five modules</h3><ul><li>Understanding CBHE and identifying opportunities (20 min)</li><li>Identifying partners and building a consortium (25 min)</li><li>Preparing the university to take part (30 min)</li><li>Structuring a CBHE proposal (35 min)</li><li>Writing the first concept note (60 min)</li></ul><p>It was developed by Suany Rosario, professor and researcher at the Autonomous University of Santo Domingo (UASD). It is reached through “Training” in the portal’s top bar.</p><p>The intention is to keep offering training.</p><p><a href=\"https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/en/\">Go to the course</a>.</p>"
+    },
+    "it": {
+     "title": "Un corso aperto prepara a partecipare ai progetti Erasmus+ CBHE",
+     "contentDescription": "Cinque moduli, circa tre ore, gratuito e senza registrazione. Il corso è già disponibile e sarà lanciato a gennaio 2027.",
+     "content": "<p>La Rete RIUDICC mette a disposizione della sua comunità il corso «Come partecipare ai progetti Erasmus+ CBHE». È già accessibile e il lancio è previsto per gennaio 2027.</p><h3>Obiettivo</h3><p>Preparare chi vuole accedere ai fondi CBHE: individuare opportunità, cercare partner, preparare l’università e scrivere una prima nota concettuale.</p><h3>I cinque moduli</h3><ul><li>Comprendere CBHE e individuare opportunità (20 min)</li><li>Individuare i partner e costruire un consorzio (25 min)</li><li>Preparare l’università a partecipare (30 min)</li><li>Strutturare una proposta CBHE (35 min)</li><li>Scrivere la prima nota concettuale (60 min)</li></ul><p>Lo ha sviluppato Suany Rosario, docente ricercatrice dell’Università Autonoma di Santo Domingo (UASD). Si accede da «Formazione», nella barra superiore del portale.</p><p>L’intenzione è continuare a offrire formazione.</p><p><a href=\"https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/it/\">Entrare nel corso</a>.</p>"
+    },
+    "fr": {
+     "title": "Un cours ouvert prépare à participer aux projets Erasmus+ CBHE",
+     "contentDescription": "Cinq modules, environ trois heures, gratuit et sans inscription. Le cours est déjà disponible et sera lancé en janvier 2027.",
+     "content": "<p>Le réseau RIUDICC met à la disposition de sa communauté le cours « Comment participer à des projets Erasmus+ CBHE ». Il est déjà accessible et son lancement est prévu en janvier 2027. Il est proposé en espagnol, en anglais et en italien.</p><h3>Objectif</h3><p>Préparer les personnes qui souhaitent accéder aux fonds CBHE : repérer les possibilités, chercher des partenaires, préparer l’université et rédiger une première note conceptuelle.</p><h3>Les cinq modules</h3><ul><li>Comprendre CBHE et repérer les possibilités (20 min)</li><li>Identifier les partenaires et bâtir un consortium (25 min)</li><li>Préparer l’université à participer (30 min)</li><li>Structurer une proposition CBHE (35 min)</li><li>Rédiger la première note conceptuelle (60 min)</li></ul><p>Il a été développé par Suany Rosario, enseignante-chercheuse à l’Université autonome de Saint-Domingue (UASD). On y accède par « Formation », dans la barre supérieure du portail.</p><p>L’intention est de continuer à proposer des formations.</p><p><a href=\"https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/en/\">Accéder au cours (version anglaise)</a>.</p>"
+    }
+   }
+  },
+  {
    "slug": "uasd-incorpora-coursera-microcredenciales",
    "fecha": "2026-12-22",
    "pais": "República Dominicana",
@@ -1622,5 +1710,49 @@ window.RIUDICC={
    "it": false,
    "fr": false
   }
- }
+ },
+ "boletines": [
+  {
+   "numero": 2,
+   "titulo": {
+    "es": "Actualizaciones en el portal de la Red RIUDICC",
+    "en": "Updates to the RIUDICC Network portal",
+    "it": "Aggiornamenti del portale della Rete RIUDICC",
+    "fr": "Mises à jour du portail du réseau RIUDICC"
+   },
+   "resumen": {
+    "es": "Becas y convocatorias, observatorio, formación, noticias, testimonios y buenas prácticas de movilidad inclusiva.",
+    "en": "Scholarships and calls, observatory, training, news, testimonials and good practices for inclusive mobility.",
+    "it": "Borse e bandi, osservatorio, formazione, notizie, testimonianze e buone pratiche per una mobilità inclusiva.",
+    "fr": "Bourses et appels, observatoire, formation, actualités, témoignages et bonnes pratiques de mobilité inclusive."
+   },
+   "fecha": {
+    "es": "Diciembre de 2026",
+    "en": "December 2026",
+    "it": "Dicembre 2026",
+    "fr": "Décembre 2026"
+   }
+  },
+  {
+   "numero": 1,
+   "titulo": {
+    "es": "Edición especial de cierre, 2025–2026",
+    "en": "Special closing edition, 2025–2026",
+    "it": "Edizione speciale di chiusura, 2025–2026",
+    "fr": "Édition spéciale de clôture, 2025–2026"
+   },
+   "resumen": {
+    "es": "Los cuatro encuentros, el trabajo de los siete paquetes, el Observatorio Regional de Internacionalización y la continuidad de la red.",
+    "en": "The four meetings, the work of the seven work packages, the Regional Observatory on Internationalisation and the future of the network.",
+    "it": "I quattro incontri, il lavoro dei sette work package, l’Osservatorio Regionale sull’Internazionalizzazione e la continuità della rete.",
+    "fr": "Les quatre rencontres, le travail des sept lots, l’Observatoire régional de l’internationalisation et la continuité du réseau."
+   },
+   "fecha": {
+    "es": "Diciembre de 2026",
+    "en": "December 2026",
+    "it": "Dicembre 2026",
+    "fr": "Décembre 2026"
+   }
+  }
+ ]
 };

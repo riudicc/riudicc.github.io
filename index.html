@@ -1183,6 +1183,13 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
 .nav-cta .cta-n:empty{display:none}
 @media (min-width:1141px) and (max-width:1400px){header.top nav.main > a.nav-cta{margin-left:4px;padding:7px 10px}}
 @media (max-width:1140px){header.top nav.main > a.nav-cta{margin:8px 0 0;justify-content:center;color:#1e1e24}}
+.mob-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.mob-card{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.mob-card>a{flex:0 0 170px}
+.mob-card img{width:170px;height:auto;display:block;border:1px solid rgba(0,0,0,.15)}
+.mob-body{flex:1 1 220px;display:grid;gap:8px}
+.mob-langs{display:flex;flex-wrap:wrap;gap:8px}
+.mob-sub{display:grid;gap:12px}
 </style>
 </head>
 <body>
@@ -1224,6 +1231,7 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-act"><span data-i18n="grp_actualidad"></span></button>
         <div class="dd-menu" id="dd-act">
           <a href="#noticias" data-i18n="nav_noticias"></a>
+          <a href="#mobilitas" data-i18n="nav_mobilitas"></a>
           <a href="#blog" data-i18n="nav_blog"></a>
           <a href="#testimonios" data-i18n="nav_testimonios"></a>
         </div>
@@ -1332,6 +1340,25 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
           <ul class="mn-list" id="mnList"></ul>
           <p class="small"><a href="#participa" data-i18n="mn_send"></a></p>
         </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="v-mobilitas" data-view="mobilitas">
+    <div class="wrap">
+      <div class="head">
+        <div class="kicker" data-i18n="mob_kicker"></div>
+        <h1>Mobilitas</h1>
+      </div>
+      <div class="prose" id="mobIntro"></div>
+      <div class="sec" style="display:grid;gap:16px">
+        <h2 data-i18n="mob_nums"></h2>
+        <div class="mob-grid" id="mobList"></div>
+      </div>
+      <div class="sec box mob-sub">
+        <h2 data-i18n="mob_sub_h"></h2>
+        <p class="prose" data-i18n="mob_sub_p"></p>
+        <div><a class="btn primary" id="mobSub" href="#" data-i18n="mob_sub_btn"></a></div>
       </div>
     </div>
   </section>
@@ -1781,7 +1808,7 @@ header.top nav.main > a.nav-cta[aria-current="page"]{background:#fff;color:#1e1e
         <div class="foot-cols">
           <ul><li><a href="#red" data-i18n="nav_sobre"></a></li><li><a href="#paquetes" data-i18n="nav_paquetes"></a></li><li><a href="#impacto" data-i18n="nav_impacto"></a></li></ul>
           <ul><li><a href="#convocatorias" data-i18n="nav_convocatorias"></a></li><li><a href="#servicios" data-i18n="nav_serv_todos"></a></li><li><a href="#guia" data-i18n="nav_guia"></a></li></ul>
-          <ul><li><a href="#produccion" data-i18n="nav_produccion"></a></li><li><a href="#blog" data-i18n="nav_blog"></a></li><li><a href="#noticias" data-i18n="nav_noticias"></a></li></ul>
+          <ul><li><a href="#produccion" data-i18n="nav_produccion"></a></li><li><a href="#blog" data-i18n="nav_blog"></a></li><li><a href="#noticias" data-i18n="nav_noticias"></a></li><li><a href="#mobilitas" data-i18n="nav_mobilitas"></a></li></ul>
           <ul><li><a href="#observatorio" data-i18n="nav_cifras"></a></li><li><a href="#estudios" data-i18n="nav_estudios"></a></li><li><a href="#inclusion" data-i18n="nav_inclusion"></a></li><li><a href="#testimonios" data-i18n="nav_testimonios"></a></li></ul>
         </div>
       </nav>
@@ -1804,8 +1831,8 @@ window.goatcounter = {no_onload: true};
 window.CONTAR = /(^|\.)riudicc\.github\.io$|(^|\.)riudicc\.org$/.test(location.hostname);
 if (window.CONTAR){ var gc = document.createElement("script"); gc.async = true; gc.src = "https://gc.zgo.at/count.js"; gc.setAttribute("data-goatcounter", "https://riudicc.goatcounter.com/count"); document.head.appendChild(gc); }
 </script>
-<script src="data/interfaz.js?v=20261230a"></script>
-<script src="data/contenido.js?v=20261222b"></script>
+<script src="data/interfaz.js?v=20261230d"></script>
+<script src="data/contenido.js?v=20261230c"></script>
 <script src="data/ofertas.js?v=20261221"></script>
 <script src="data/comunidad.js?v=20261230a"></script>
 <script src="data/observatorio.js?v=20261109f"></script>
@@ -1884,7 +1911,7 @@ var limpiar = function(html){
   })(doc.body.firstChild);
   return doc.body.firstChild.innerHTML;
 };
-var chipPais = function(code, pais){ return '<span class="chip" style="--c:' + color(code) + '"><i></i>' + esc(nombrePais(code, pais)) + '</span>'; };
+var chipPais = function(code, pais){ return '<span class="chip" style="--c:' + color(code) + '"><i></i>' + esc(code ? nombrePais(code, pais) : t("chip_red")) + '</span>'; };
 var langAttr = function(x){ return x.__lang !== lang ? ' lang="' + x.__lang + '"' : ""; };
 
 /* ---------- Tarjetas ---------- */
@@ -2015,7 +2042,7 @@ document.addEventListener("click", function(e){ var b = e.target.closest("#mnTab
 var pintarNoticias = function(){
   pintarMenciones();
   var codigos = [];
-  noticias.forEach(function(n){ if (codigos.indexOf(n.paisCode) < 0) codigos.push(n.paisCode); });
+  noticias.forEach(function(n){ if (n.paisCode && codigos.indexOf(n.paisCode) < 0) codigos.push(n.paisCode); });
   $("#newsFilters").innerHTML = ['<button type="button" data-p="" aria-pressed="' + (!filtroPais) + '">' + esc(t("all")) + '</button>']
     .concat(codigos.map(function(c){ var n = noticias.filter(function(x){ return x.paisCode === c; })[0]; return '<button type="button" data-p="' + c + '" aria-pressed="' + (filtroPais === c) + '">' + esc(nombrePais(c, n.pais)) + '</button>'; })).join("");
   $("#newsList").innerHTML = noticias.filter(function(n){ return !filtroPais || n.paisCode === filtroPais; }).map(tarjetaNoticia).join("");
@@ -2122,7 +2149,7 @@ var cuenta = function(arr, f){ var o = {}; arr.forEach(function(x){ var k = f(x)
 var pintarObservatorio = function(){
   var pais = function(c){ var x = D.socios.concat(noticias).filter(function(y){ return y.paisCode === c; })[0]; return nombrePais(c, x ? x.pais : c); };
   $("#obsPartners").innerHTML = barras(cuenta(D.socios, function(s){ return s.paisCode; }), pais, color);
-  $("#obsNews").innerHTML = barras(cuenta(noticias, function(n){ return n.paisCode; }), pais, color);
+  $("#obsNews").innerHTML = barras(cuenta(noticias.filter(function(n){ return n.paisCode; }), function(n){ return n.paisCode; }), pais, color);
   $("#obsCalls").innerHTML = barras(cuenta(abiertas, function(o){ return o.nivel; }));
 };
 var pintarComunidad = function(){
@@ -2337,7 +2364,21 @@ var pintarGuia = function(){
   return ti.v;
 };
 $("#guToc").addEventListener("click", function(e){ var a = e.target.closest("a[data-sec]"); if (!a) return; e.preventDefault(); var el = document.getElementById(a.getAttribute("data-sec")); if (el) el.scrollIntoView({behavior: "smooth", block: "start"}); });
+var pintarMobilitas = function(){
+  $("#mobIntro").innerHTML = t("mob_p").map(function(p){ return "<p>" + esc(p) + "</p>"; }).join("");
+  var IDIOMAS = [["es", "Español"], ["en", "English"], ["it", "Italiano"], ["fr", "Français"]];
+  $("#mobList").innerHTML = (D.boletines || []).map(function(b){
+    var ti = enIdioma(b.titulo).v, base = "docs/mobilitas/mobilitas-" + b.numero + "-";
+    return '<article class="box mob-card"><a href="' + base + lang + '.pdf" target="_blank" rel="noopener"><img src="img/mobilitas/mobilitas-' + b.numero + '-' + lang + '.jpg" alt="' + esc("Mobilitas " + b.numero + ": " + ti) + '" loading="lazy"></a>' +
+      '<div class="mob-body"><div class="small muted">N.º ' + b.numero + ' · ' + esc(enIdioma(b.fecha).v) + '</div><h3>' + esc(ti) + '</h3><p>' + esc(enIdioma(b.resumen).v) + '</p>' +
+      '<div class="small muted">' + esc(t("mob_down")) + '</div><div class="mob-langs">' + IDIOMAS.map(function(i){
+        return '<a class="btn ' + (i[0] === lang ? "primary" : "ghost") + '" href="' + base + i[0] + '.pdf" download hreflang="' + i[0] + '" lang="' + i[0] + '">' + i[1] + '</a>';
+      }).join("") + '</div></div></article>';
+  }).join("");
+  $("#mobSub").setAttribute("href", "mailto:" + (C.correo_red || contacto) + "?subject=" + encodeURIComponent(t("mob_sub_subject")) + "&body=" + encodeURIComponent(t("mob_sub_body")));
+};
 var pintarTodo = function(){
+  pintarMobilitas();
   pintarEstaticos(); pintarAccesoConvocatorias(); pintarInicio(); pintarRed(); pintarNoticias(); pintarFiltrosConv(); pintarConvocatorias();
   pintarObservatorio(); pintarComunidad(); pintarFicha(); pintarSostenibilidad(); pintarProduccion(); pintarBlog(); pintarContacto(); pintarPrivacidad(); pintarServicios(); pintarImpacto(); pintarAsistente(); pintarInclusion(); pintarGuia(); pintarCreditos();
   aplicarTema(); pintarGlobo(); pintarListaEstudios(); pintarDatosMovilidad(); mostrar(true);
@@ -3211,9 +3252,9 @@ var LECTOR = (function(){
 })();
 
 /* ---------- Navegación por anclas ---------- */
-var VISTAS = ["inicio", "red", "paquetes", "impacto", "asistente", "noticias", "blog", "convocatorias", "observatorio", "estudios", "produccion", "testimonios", "contacto", "servicios", "inclusion", "guia", "terminos", "creditos", "privacidad", "sostenibilidad"];
+var VISTAS = ["mobilitas", "inicio", "red", "paquetes", "impacto", "asistente", "noticias", "blog", "convocatorias", "observatorio", "estudios", "produccion", "testimonios", "contacto", "servicios", "inclusion", "guia", "terminos", "creditos", "privacidad", "sostenibilidad"];
 var PADRE = {noticia: "noticias", entrada: "blog", testimonio: "testimonios", publicacion: "produccion"};
-var TITULOS = {sostenibilidad: "su_title", red: "nav_red", equipo: "nav_equipo", paquetes: "nav_paquetes", impacto: "nav_impacto", asistente: "as_title", noticias: "nav_noticias", blog: "nav_blog", convocatorias: "nav_convocatorias", observatorio: "grp_observatorio", estudios: "nav_estudios", produccion: "nav_produccion", testimonios: "nav_testimonios", redes: "nav_redes", participa: "nav_participa", contacto: "nav_contacto", servicios: "nav_servicios", inclusion: "nav_inclusion", guia: "nav_guia", terminos: "tm_title", creditos: "cr_title", privacidad: "nav_privacidad", noencontrada: "nf_title"};
+var TITULOS = {mobilitas: "nav_mobilitas", sostenibilidad: "su_title", red: "nav_red", equipo: "nav_equipo", paquetes: "nav_paquetes", impacto: "nav_impacto", asistente: "as_title", noticias: "nav_noticias", blog: "nav_blog", convocatorias: "nav_convocatorias", observatorio: "grp_observatorio", estudios: "nav_estudios", produccion: "nav_produccion", testimonios: "nav_testimonios", redes: "nav_redes", participa: "nav_participa", contacto: "nav_contacto", servicios: "nav_servicios", inclusion: "nav_inclusion", guia: "nav_guia", terminos: "tm_title", creditos: "cr_title", privacidad: "nav_privacidad", noencontrada: "nf_title"};
 function mostrar(sinScroll){
   var h = (location.hash || "#inicio").slice(1) || "inicio", vista = h, titulo = "", ancla = null;
   if (h === "equipo"){ vista = "contacto"; ancla = $("#ctCoord").hidden ? "ctObs" : "ctCoord"; }
