@@ -792,7 +792,7 @@ window.COMUNIDAD={
   }
  ],
  "entregables": {
-  "total": 24,
+  "total": 21,
   "corte": "diciembre 2026"
  },
  "creditos": {
