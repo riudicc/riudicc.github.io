@@ -540,7 +540,7 @@ window.COMUNIDAD={
  "texto": {
   "es": "<p>La participación en una movilidad depende de decisiones que la universidad toma mucho antes del viaje: cuándo publica la convocatoria, qué documentos pide, cómo selecciona y qué apoyo ofrece durante la estancia.</p><p>Hemos reunido en una guía visual prácticas para cada uno de esos momentos, opciones para adquirir experiencia internacional sin salir del país y una respuesta posible a las ocho barreras que identifica la estrategia de inclusión de Erasmus+.</p><p><a href=\"https://riudicc.github.io/buenas-practicas.html\">Ver la guía</a> · <a href=\"https://riudicc.github.io/docs/publicaciones/buenas-practicas-movilidad-inclusiva-riudicc.pdf\">Descargar en PDF</a></p>"
  },
- "permiso": true
+ "permiso": false
 },
   {
  "slug": "discapacidad-y-movilidad-universitaria",
