@@ -684,7 +684,7 @@ window.INTERFAZ={
     "chip_red": "Red RIUDICC",
     "mob_kicker": "Órgano de difusión de la Red RIUDICC",
     "mob_p": [
-      "Mobilitas es el boletín de la Red RIUDICC. Su nombre viene del latín mobilitas, que significa movilidad o capacidad de moverse, el asunto que reunió a las universidades de la red.",
+      "Mobilitas es el boletín de la Red RIUDICC. Su nombre viene del latín mobilitas, que significa movilidad o capacidad de moverse, el anhelo que unió a las universidades de la red.",
       "Nace para dar a conocer periódicamente los avances de la comunidad. Con él, la red se propone mantenerse conectada, activa y al día, y seguir creciendo después del proyecto."
     ],
     "mob_nums": "Números publicados",
@@ -1375,7 +1375,7 @@ window.INTERFAZ={
     "chip_red": "RIUDICC Network",
     "mob_kicker": "Bulletin of the RIUDICC Network",
     "mob_p": [
-      "Mobilitas is the bulletin of the RIUDICC Network. Its name comes from the Latin mobilitas, meaning mobility or the ability to move, the subject that brought the network’s universities together.",
+      "Mobilitas is the bulletin of the RIUDICC Network. Its name comes from the Latin mobilitas, meaning mobility or the ability to move, the aspiration that united the network’s universities.",
       "It was created to report periodically on the community’s progress. Through it, the network aims to stay connected, active and up to date, and to keep growing after the project."
     ],
     "mob_nums": "Published issues",
@@ -2066,7 +2066,7 @@ window.INTERFAZ={
     "chip_red": "Rete RIUDICC",
     "mob_kicker": "Organo di diffusione della Rete RIUDICC",
     "mob_p": [
-      "Mobilitas è il bollettino della Rete RIUDICC. Il nome viene dal latino mobilitas, che significa mobilità o capacità di muoversi, il tema che ha riunito le università della rete.",
+      "Mobilitas è il bollettino della Rete RIUDICC. Il nome viene dal latino mobilitas, che significa mobilità o capacità di muoversi, l’aspirazione che ha unito le università della rete.",
       "Nasce per far conoscere periodicamente i progressi della comunità. Con esso la rete intende restare connessa, attiva e aggiornata, e continuare a crescere dopo il progetto."
     ],
     "mob_nums": "Numeri pubblicati",
@@ -2757,7 +2757,7 @@ window.INTERFAZ={
     "chip_red": "Réseau RIUDICC",
     "mob_kicker": "Bulletin du réseau RIUDICC",
     "mob_p": [
-      "Mobilitas est le bulletin du réseau RIUDICC. Son nom vient du latin mobilitas, qui signifie mobilité ou capacité de se mouvoir, le sujet qui a réuni les universités du réseau.",
+      "Mobilitas est le bulletin du réseau RIUDICC. Son nom vient du latin mobilitas, qui signifie mobilité ou capacité de se mouvoir, l’aspiration qui a uni les universités du réseau.",
       "Il est né pour faire connaître périodiquement les avancées de la communauté. Avec lui, le réseau entend rester connecté, actif et à jour, et continuer de grandir après le projet."
     ],
     "mob_nums": "Numéros parus",
