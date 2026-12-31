@@ -688,12 +688,7 @@ window.INTERFAZ={
       "Nace para dar a conocer periódicamente los avances de la comunidad. Con él, la red se propone mantenerse conectada, activa y al día, y seguir creciendo después del proyecto."
     ],
     "mob_nums": "Números publicados",
-    "mob_down": "Descargar en PDF",
-    "mob_sub_h": "Recibir Mobilitas",
-    "mob_sub_p": "Si quiere recibir cada número y las novedades de la red, escríbanos desde su correo. El boletín también se enviará a los miembros de la comunidad RIUDICC.",
-    "mob_sub_btn": "Suscribirme por correo",
-    "mob_sub_subject": "Suscripción a Mobilitas",
-    "mob_sub_body": "Quiero recibir Mobilitas en este correo.\n\nNombre:\nUniversidad u organización:\nIdioma (es, en, it, fr):"
+    "mob_down": "Descargar en PDF"
   },
   "en": {
     "lang_name": "English",
@@ -1379,12 +1374,7 @@ window.INTERFAZ={
       "It was created to report periodically on the community’s progress. Through it, the network aims to stay connected, active and up to date, and to keep growing after the project."
     ],
     "mob_nums": "Published issues",
-    "mob_down": "Download as PDF",
-    "mob_sub_h": "Receive Mobilitas",
-    "mob_sub_p": "If you would like to receive each issue and the network’s news, write to us from your email. The bulletin will also be sent to members of the RIUDICC community.",
-    "mob_sub_btn": "Subscribe by email",
-    "mob_sub_subject": "Subscription to Mobilitas",
-    "mob_sub_body": "I would like to receive Mobilitas at this address.\n\nName:\nUniversity or organisation:\nLanguage (es, en, it, fr):"
+    "mob_down": "Download as PDF"
   },
   "it": {
     "lang_name": "Italiano",
@@ -2070,12 +2060,7 @@ window.INTERFAZ={
       "Nasce per far conoscere periodicamente i progressi della comunità. Con esso la rete intende restare connessa, attiva e aggiornata, e continuare a crescere dopo il progetto."
     ],
     "mob_nums": "Numeri pubblicati",
-    "mob_down": "Scarica in PDF",
-    "mob_sub_h": "Ricevere Mobilitas",
-    "mob_sub_p": "Se desidera ricevere ogni numero e le novità della rete, ci scriva dalla sua e-mail. Il bollettino sarà inviato anche ai membri della comunità RIUDICC.",
-    "mob_sub_btn": "Iscrivermi via e-mail",
-    "mob_sub_subject": "Iscrizione a Mobilitas",
-    "mob_sub_body": "Desidero ricevere Mobilitas a questo indirizzo.\n\nNome:\nUniversità o organizzazione:\nLingua (es, en, it, fr):"
+    "mob_down": "Scarica in PDF"
   },
   "fr": {
     "lang_name": "Français",
@@ -2761,11 +2746,6 @@ window.INTERFAZ={
       "Il est né pour faire connaître périodiquement les avancées de la communauté. Avec lui, le réseau entend rester connecté, actif et à jour, et continuer de grandir après le projet."
     ],
     "mob_nums": "Numéros parus",
-    "mob_down": "Télécharger en PDF",
-    "mob_sub_h": "Recevoir Mobilitas",
-    "mob_sub_p": "Pour recevoir chaque numéro et les nouvelles du réseau, écrivez-nous depuis votre messagerie. Le bulletin sera aussi envoyé aux membres de la communauté RIUDICC.",
-    "mob_sub_btn": "M’abonner par e-mail",
-    "mob_sub_subject": "Abonnement à Mobilitas",
-    "mob_sub_body": "Je souhaite recevoir Mobilitas à cette adresse.\n\nNom :\nUniversité ou organisation :\nLangue (es, en, it, fr) :"
+    "mob_down": "Télécharger en PDF"
   }
 };
